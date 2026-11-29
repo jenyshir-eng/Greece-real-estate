@@ -6660,3 +6660,9 @@ date,source_domain,url,reason
 2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/535935,sold / not available
 2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/546584,sold / not available
 2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/545495,sold / not available
+2026-11-29,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/c8784f71-40fb-4d74-b368-f808d0cd350a/kypselh-19000-93,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-29,realestateone.gr,https://realestateone.gr/el/property/861811,redirects to https://realestateone.gr/el/404
+2026-11-29,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=81103ccf-991a-4521-b415-1e2235a487b0,redirects to https://bee-realestate.gr/errorPage
+2026-11-29,irisrealestate.gr,https://irisrealestate.gr/property/%ce%b5%ce%bd%ce%bf%ce%af%ce%ba%ce%b9%ce%bf-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-4%ce%ac%cf%81%ce%b9-id-%ce%b54896/,http 404
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/530165,sold / not available
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/453572,sold / not available
