@@ -8606,3 +8606,49 @@ date,source_domain,url,reason
 2026-11-28,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12236?language=en,http 410
 2026-11-28,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12236?language=fr,http 410
 2026-11-28,goldenhome.gr,https://goldenhome.gr/property/view/526031,sold / not available
+2026-11-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/3e616b5c-3a47-4604-ab9d-4f84620596e4/ampelokhpoi-250-100,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-11-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/7422ad6b-217c-44f2-8499-7b7c3fa9640a/thessalonikh-kentro-1350-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-11-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/9b34affd-3948-487c-ad99-c4878236ed86/kalamaria-650-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-11-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0108e6e0-4cc7-49f1-be4a-1670025a803f/thessalonikh-pylaia-600-57,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-11-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/09a1777a-9af4-4111-858b-4f134bce9e70/nea-smyrnh-kentro-1500-142,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-11-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/126e2e3b-b99b-46e0-9178-99fb9137413b/thessalonikh-papafeio-500-35,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-11-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1d03eb9c-3401-4630-b713-a8d5dd639a73/thessalonikh-falhro-400-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-11-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/26ba6a98-bbf6-414a-b1cb-27a28b2fee54/thessalonikh-charilaoy-600-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-11-29,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/123451,http 404
+2026-11-29,hometarget.gr,https://hometarget.gr/el/property/4191,http 404
+2026-11-29,eliteps.gr,https://eliteps.gr/el/property/12417,http 404
+2026-11-29,bee-one.gr,https://bee-realestate.gr/property?lang=el&id=226d990b-5967-4526-b711-f93e909f8115,redirects to https://bee-realestate.gr/errorPage
+2026-11-29,bee-panoramic.gr,https://bee-realestate.gr/property?lang=el&id=178d2052-d06c-4553-8911-7f4a5ec254c9,redirects to https://bee-realestate.gr/errorPage
+2026-11-29,g-mas.gr,https://www.g-mas.gr/en/properties/thessaloniki-apartment-maisonette-1258/,http 404
+2026-11-29,g-mas.gr,https://www.g-mas.gr/en/properties/thessaloniki-apartment-1144/,http 404
+2026-11-29,g-mas.gr,https://www.g-mas.gr/en/properties/thessaloniki-apartment-1008/,http 404
+2026-11-29,gfrealestate.gr,https://www.gfrealestate.gr/property/862,http 410
+2026-11-29,rewize.com,https://rewize.com/akinito/6276,sold / not available
+2026-11-29,rewize.com,https://rewize.com/akinito/7655,sold / not available
+2026-11-29,rewize.com,https://rewize.com/en/property/2997,sold / not available
+2026-11-29,eightrealestate.gr,https://www.eightrealestate.gr/property/2710,http 404
+2026-11-29,smarthousegreece.gr,https://www.smarthousegreece.gr/property/1360,http 404
+2026-11-29,smarthousegreece.gr,https://www.smarthousegreece.gr/property/1363,http 404
+2026-11-29,smarthousegreece.gr,https://www.smarthousegreece.gr/property/1365,http 404
+2026-11-29,thesskatoikia.gr,https://www.thesskatoikia.gr/property/1179,http 410
+2026-11-29,mesitikodimou.gr,https://www.mesitikodimou.gr/property/451,http 410
+2026-11-29,thehacienda.gr,https://www.thehacienda.gr/property/7526,http 410
+2026-11-29,realestatepoint.gr,https://index.cy/sale/8447233-2-bedroom-apartment-for-sale-in-agios-nikolaos-larnaca-district/,http 404
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12236?language=de,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12236?language=se,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12236?language=bg,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12236?language=ru,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/print/12236,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12237?language=gr,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12237?language=en,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12222,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/11899,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/11898,http 410
+2026-11-29,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12223,http 410
+2026-11-29,skoreal.gr,https://skoreal.gr/property/27431/Grafeio-Malakopi,http 410
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/539561,sold / not available
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/542761,sold / not available
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/516070,sold / not available
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/544331,sold / not available
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/539753,sold / not available
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/542559,sold / not available
