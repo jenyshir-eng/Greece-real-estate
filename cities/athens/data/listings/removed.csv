@@ -6629,3 +6629,12 @@ date,source_domain,url,reason
 2026-11-29,connectionrealestate.gr,https://www.connectionrealestate.gr/property/508,http 410
 2026-11-29,enterhome.com.gr,https://enterhome.com.gr/property.php?id=1125,http 410
 2026-11-29,enterhome.com.gr,https://enterhome.com.gr/property.php?id=1120,http 410
+2026-11-29,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/b56ca6ae-9b6e-4e34-b092-44dee431b8c6/athhna-plateia-amerikhs-70000-121,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-29,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/b625579d-0e6c-4d48-8a9b-75408fc925b1/vyrwnas-neo-pagkrati-11000-30,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-29,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/b704c7d6-00f1-4eeb-ae26-85ba1ea87201/maroysi-agioi-anargyroi-2300000-1100,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-29,realestategalakoutis.gr,https://www.realestategalakoutis.gr/property/1239,http 404
+2026-11-29,realestateone.gr,https://realestateone.gr/el/property/1556405,redirects to https://realestateone.gr/el/404
+2026-11-29,goldenhome.gr,https://goldenhome.gr/property/view/538384,sold / not available
+2026-11-29,enterhome.com.gr,https://enterhome.com.gr/property.php?id=1002,http 410
+2026-11-29,enterhome.com.gr,https://enterhome.com.gr/property.php?id=800,http 410
+2026-11-29,enterhome.com.gr,https://enterhome.com.gr/property.php?id=993,http 410
