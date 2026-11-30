@@ -6755,3 +6755,25 @@ date,source_domain,url,reason
 2026-11-30,goldenhome.gr,https://goldenhome.gr/property/view/65800,sold / not available
 2026-11-30,goldenhome.gr,https://goldenhome.gr/property/view/542744,sold / not available
 2026-11-30,goldenhome.gr,https://goldenhome.gr/property/view/541030,sold / not available
+2026-11-30,remax.gr,https://www.remax.gr/property/412559-polisi-diamerisma-swros,not on result pages
+2026-11-30,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/f0e227c7-0faf-4433-aa81-60a601f72328/maroysi-anavryta-250000-94,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-30,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/f16279c1-9a32-4c96-93c2-fa363cd61971/nea-smyrnh-agios-swsths-1800000-550,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-30,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/f6c86b2c-2136-4cc3-b93f-29badb7675fa/ilion-agios-fanoyrios-370000-444,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-30,impr.gr,https://www.impr.gr/property/2557,http 410
+2026-11-30,lionrealestate.gr,https://www.lionrealestate.gr/property/11992,http 410
+2026-11-30,metroland.gr,https://metroland.gr/property/548455,http 410
+2026-11-30,bluecollection.villas,https://www.bluecollection.villas/properties/paros-villas-ref-180413128-code-prs-89/,http 404
+2026-11-30,bluecollection.villas,https://www.bluecollection.villas/properties/paros-villas-ref-180412915-code-prs-891/,http 404
+2026-11-30,bluecollection.villas,https://www.bluecollection.villas/properties/paros-villas-ref-180412792-code-prs-11/,http 404
+2026-11-30,bluecollection.villas,https://www.bluecollection.villas/properties/paros-villas-ref-180412789-code-prs-8/,http 404
+2026-11-30,bluecollection.villas,https://www.bluecollection.villas/properties/paros-villas-ref-180412791-code-prs-10/,http 404
+2026-11-30,realestateone.gr,https://realestateone.gr/el/property/1553362,redirects to https://realestateone.gr/el/404
+2026-11-30,realestateone.gr,https://realestateone.gr/el/property/1553044,redirects to https://realestateone.gr/el/404
+2026-11-30,realestateone.gr,https://realestateone.gr/el/property/1552239,redirects to https://realestateone.gr/el/404
+2026-11-30,realestateone.gr,https://realestateone.gr/el/property/1552226,redirects to https://realestateone.gr/el/404
+2026-11-30,in-c.gr,https://www.in-c.gr/akinito/oikopedo-pros-polisi-kifisia-2576,http 404
+2026-11-30,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=732bb4f3-e090-4c86-af27-e00c8c4fce71,redirects to https://bee-realestate.gr/errorPage
+2026-11-30,intercasa.gr,https://intercasa.gr/property/6163,http 410
+2026-11-30,neon-realestate.gr,https://neon-realestate.gr/property/2688911-studio-gkarsoniera-pros-enoikiasi-kolonaki-lykavittos-30-t-m-e550/,http 404
+2026-11-30,goldenhome.gr,https://goldenhome.gr/property/view/542235,sold / not available
+2026-11-30,goldenhome.gr,https://goldenhome.gr/property/view/483556,sold / not available
