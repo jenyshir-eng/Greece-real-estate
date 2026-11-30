@@ -6681,3 +6681,36 @@ date,source_domain,url,reason
 2026-11-30,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-591/,sold / not available
 2026-11-30,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-601/,sold / not available
 2026-11-30,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-546/,sold / not available
+2026-11-30,remax.gr,https://www.remax.gr/property/408149-enoikiasi-monokatoikia-fasiderh,not on result pages
+2026-11-30,remax.gr,https://www.remax.gr/property/412559-polisi-diamerisma-swros,not on result pages
+2026-11-30,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/boutique-hotel-for-sale-in-thissio-athens-id-a2-800,left the sitemap
+2026-11-30,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/commercial-building-for-sale-in-athens-city-center-id-ab-934,left the sitemap
+2026-11-30,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/8749,left the servicer marketplace
+2026-11-30,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/d066a56c-48a6-4e06-a74e-7bc1cf2f0834/athhna-kentro-315000-95,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-30,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/d2dc54b0-41d3-486c-901e-40b5079a2040/athhna-ippokratoys-200000-105,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-30,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/d60d166e-82c1-4cd4-95e5-fb2e253276f5/athhna-plateia-kaniggos-55000-40,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-30,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/dffd67b0-369f-462e-b5bc-a4d1eb3ac66b/argyroypolh-kentro-2000000-455,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-11-30,magnaestate.gr,https://www.magnaestate.gr/property/2639,http 404
+2026-11-30,terraproperty.gr,https://terraproperty.gr/akinita/athina-kentro-athina-kentro-ktirio-grafeion-1000-tm-pros-polisi-352101,redirects to https://terraproperty.gr/akinita/athina-kentro-ktirio-grafeion-1000-tm-pros-polisi-352101
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16311,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16402,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16360,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16355,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16354,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16371,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16372,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16118,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16117,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16116,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16115,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16113,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16112,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16111,http 404
+2026-11-30,tsrealestate.gr,https://tsrealestate.gr/el/property/16110,http 404
+2026-11-30,realestateone.gr,https://realestateone.gr/el/property/1553043,redirects to https://realestateone.gr/el/404
+2026-11-30,ktirioact.gr,https://www.ktirioact.gr/property/12369,http 410
+2026-11-30,giakoumidisproperties.gr,https://www.giakoumidisproperties.gr/property/528,http 410
+2026-11-30,giakoumidisproperties.gr,https://www.giakoumidisproperties.gr/property/515,http 410
+2026-11-30,planethomes.gr,https://www.planethomes.gr/akinito/45574-2/,http 404
+2026-11-30,projecthomerealestate.gr,https://www.projecthomerealestate.gr/property/24022,http 410
+2026-11-30,goldenhome.gr,https://goldenhome.gr/property/view/484617,sold / not available
