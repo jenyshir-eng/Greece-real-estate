@@ -6957,3 +6957,23 @@ date,source_domain,url,reason
 2026-12-01,goldenhome.gr,https://goldenhome.gr/property/view/544229,sold / not available
 2026-12-01,goldenhome.gr,https://goldenhome.gr/property/view/544380,sold / not available
 2026-12-01,goldenhome.gr,https://goldenhome.gr/property/view/544452,sold / not available
+2026-12-01,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/16ec81a9-b648-473b-af20-f6563283e908/plataria-69000-250,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-01,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/1861663e-888f-4d9b-97a4-92854acbb3cd/pallhnh-115000-360,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-01,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/18d91944-54dc-4d85-8a6e-aac35bb88ccd/khfisia-panorama-85000-388,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-01,grecahouse.com,https://grecahouse.com/el/properties/108287-rent-ktirio-epangelmatiko-chalandri-sidera-chalandriou-1040sqm,http 404
+2026-12-01,makeadeal.gr,https://makeadeal.gr/properties/paleo-psychiko-1130-plot/,http 404
+2026-12-01,makeadeal.gr,https://makeadeal.gr/el/properties/%cf%80%ce%b1%ce%bb%ce%b1%ce%b9%cf%8c-%cf%88%cf%85%cf%87%ce%b9%ce%ba%cf%8c-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-403m%c2%b2/,http 404
+2026-12-01,realestateone.gr,https://realestateone.gr/el/property/1553588,redirects to https://realestateone.gr/el/404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/19138/__(pros-polisi)-epaggelmatikos-choros-ktirio-athina-kentro-athina-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/17995/__(pros-polisi)-epaggelmatikos-choros-katastima-athina-kentro-bironas-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/14525/__(pros-polisi)-epaggelmatikos-choros-epaggelmatikos-choros-athina-kentro-athina-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/7774/__(pros-polisi)-epaggelmatikos-choros-katastima-athina-kentro-dafni-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/7772/__(pros-polisi)-epaggelmatikos-choros-katastima-athina-kentro-athina-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/7770/__(pros-polisi)-epaggelmatikos-choros-ktirio-athina-kentro-athina-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/7721/__(pros-polisi)-epaggelmatikos-choros-ktirio-athina-kentro-athina-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/103/__(pros-polisi)-epaggelmatikos-choros-ktirio-athina-kentro-athina-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/151/__(pros-polisi)-epaggelmatikos-choros-grafio-athina-kentro-athina-/estate.html,http 404
+2026-12-01,papavlasopoulos.gr,https://www.papavlasopoulos.gr/el-GR/id/3915/__(pros-polisi)-epaggelmatikos-choros-katastima-kiklades-siros/estate.html,http 404
+2026-12-01,goldenhome.gr,https://goldenhome.gr/property/view/462496,sold / not available
+2026-12-01,goldenhome.gr,https://goldenhome.gr/property/view/537964,sold / not available
+2026-12-01,goldenhome.gr,https://goldenhome.gr/property/view/535974,sold / not available
