@@ -7059,3 +7059,36 @@ date,source_domain,url,reason
 2026-12-02,enterhome.com.gr,https://enterhome.com.gr/property.php?id=1315,http 410
 2026-12-02,enterhome.com.gr,https://enterhome.com.gr/property.php?id=1401,http 410
 2026-12-02,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/3509,http 410
+2026-12-02,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/23273,left the servicer marketplace
+2026-12-02,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/26a34321-9a24-44a9-a544-bbc313053f54/glyka-nera-plagia-ymhttoy-225000-510,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-02,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/2a6d8b76-72e6-45f9-9ade-f24a21a56291/chalandri-katw-chalandri-260000-260,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-02,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/2c68a272-21c0-48bc-bb14-8c5795a1cb0f/kalyvia-thorikoy-lagonhsi-paralia-95000-400,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-02,ependytiki.gr,https://www.ependytiki.gr/property/27916,http 410
+2026-12-02,lionrealestate.gr,https://www.lionrealestate.gr/property/11993,http 410
+2026-12-02,tsrealestate.gr,https://tsrealestate.gr/el/property/16424,http 404
+2026-12-02,tsrealestate.gr,https://tsrealestate.gr/el/property/16385,http 404
+2026-12-02,tsrealestate.gr,https://tsrealestate.gr/el/property/16380,http 404
+2026-12-02,tsrealestate.gr,https://tsrealestate.gr/el/property/16377,http 404
+2026-12-02,realestateone.gr,https://realestateone.gr/el/property/1554024,redirects to https://realestateone.gr/el/404
+2026-12-02,mellonproperties.gr,https://www.mellonproperties.gr/property/3008?language=de,http 410
+2026-12-02,mellonproperties.gr,https://www.mellonproperties.gr/property/3008?language=se,http 410
+2026-12-02,in-c.gr,https://www.in-c.gr/akinito/monokatoikia-pros-enoikiasi-neo-psychiko-2060144,http 404
+2026-12-02,assosproperties.gr,https://www.assosproperties.gr/property/2173,http 410
+2026-12-02,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2359,http 410
+2026-12-02,intercasa.gr,https://intercasa.gr/property/6912,http 410
+2026-12-02,intercasa.gr,https://intercasa.gr/property/7135,http 410
+2026-12-02,vorilasrealestate.gr,https://www.vorilasrealestate.gr/property/683/Diamerisma-Kalubia%20Thorikou?language=gr,http 404
+2026-12-02,charokopos.gr,https://www.charokopos.gr/property/1144/Oikopedo-Ampelokipoi%20-%20Pentagono?language=en,http 410
+2026-12-02,charokopos.gr,https://www.charokopos.gr/property/1144/Oikopedo-Ampelokipoi%20-%20Pentagono?language=de,http 410
+2026-12-02,charokopos.gr,https://www.charokopos.gr/property/1144/Oikopedo-Ampelokipoi%20-%20Pentagono?language=ru,http 410
+2026-12-02,charokopos.gr,https://www.charokopos.gr/print/1144,http 410
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/509681,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/416122,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/456563,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/542180,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/505580,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/537639,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/114488,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/538054,sold / not available
+2026-12-02,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/4106,http 410
+2026-12-02,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/4161,http 410
