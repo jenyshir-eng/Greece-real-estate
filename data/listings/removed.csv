@@ -9149,3 +9149,73 @@ date,source_domain,url,reason
 2026-12-02,oikia-thess.gr,https://www.oikia-thess.gr/property/1147,http 404
 2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/536740,sold / not available
 2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/470936,sold / not available
+2026-12-02,intrum.gr,https://marketplace.intrum.gr/listings/1922,left the servicer marketplace
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1fe028e6-6756-4d5b-a4b8-30c97bbc821c/thessalonikh-anw-toympa-700-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/219c2154-0ce0-44fd-841d-149f3707c1b5/thessalonikh-falhro-800-100,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/26ef3999-47fe-48ca-87ab-6e58e6ed5b22/triandria-350-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/30ae6699-715e-4f0e-9da5-fc0bb19d8606/thessalonikh-kentro-430-36,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/42e7c263-dfb1-474e-a020-7f856816cd0b/kalamaria-550-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/439b6107-58f0-4f74-946a-87d997223731/triandria-anw-toympa-550-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/466dde56-4bd3-409b-94df-f63711b5bc3b/pylaia-1100-200,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/478fa850-fda6-40e7-9afc-9c7719ef7d94/thessalonikh-xhrokrhnh-400-30,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/47f2df51-d9f2-42a1-b40b-7f81a49c30f4/thessalonikh-analhpsh-930-83,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/483d14fb-3869-4fd9-8122-850418d2cdc8/thessalonikh-charilaoy-630-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/48f94670-7aff-4839-9977-dacf9624cb06/eykarpia-550-52,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-02,maddrealestate.gr,https://www.maddrealestate.gr/property/860,http 410
+2026-12-02,lamprakirealestate.gr,https://lamprakirealestate.gr/property/13211,http 410
+2026-12-02,monopoly.com.gr,https://monopoly.com.gr/el/property/TS1029,http 404
+2026-12-02,monopoly.com.gr,https://monopoly.com.gr/el/property/98070,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/26024,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/26023,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/25266,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/24283,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/24284,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/24282,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/25176,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/25172,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/25001,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/25021,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/22343,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/22216,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/26131,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/25273,http 404
+2026-12-02,thgr.gr,https://thgr.gr/el/property/26118,http 404
+2026-12-02,aenaossarealty.gr,https://aenaossarealty.gr/property/3118/Mezoneta-Boulgari%20-%20Agios%20Eleutherios?language=en,http 410
+2026-12-02,acb.gr,https://plrealestate.gr/property/8139,http 404
+2026-12-02,enterhome.com.gr,https://enterhome.com.gr/property.php?id=1401,http 410
+2026-12-02,enterhome.com.gr,https://enterhome.com.gr/property/1401,http 410
+2026-12-02,elysianestate.gr,https://www.elysianestate.gr/property/1722,http 410
+2026-12-02,gfrealestate.gr,https://www.gfrealestate.gr/property/769,http 410
+2026-12-02,idealproperties.gr,https://www.idealproperties.gr/property/1574,http 410
+2026-12-02,eightrealestate.gr,https://www.eightrealestate.gr/property/4064,http 404
+2026-12-02,onasishome.com,https://www.onasishome.com/property/879,http 410
+2026-12-02,progresorealestate.gr,https://www.progresorealestate.gr/property/5085,http 404
+2026-12-02,omikronestate.gr,https://www.omikronestate.gr/property/595,http 404
+2026-12-02,nore.gr,https://nore.gr/property/21051,http 410
+2026-12-02,pro-capital.gr,https://www.pro-capital.gr/property/5306,http 404
+2026-12-02,thesskatoikia.gr,https://www.thesskatoikia.gr/property/920,http 410
+2026-12-02,realestatepoint.gr,https://index.cy/sale/12851956-1-bedroom-apartment-for-sale-in-asomatos-limassol-district/,http 404
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12244,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12241,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12243,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12243?language=gr,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12243?language=en,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12243?language=fr,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12226,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12225,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12227,http 410
+2026-12-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12252,http 410
+2026-12-02,makedonika-akinita.gr,https://www.makedonika-akinita.gr/property/1606,http 410
+2026-12-02,mesitiki.gr,https://mesitiki.gr/property/1646,http 410
+2026-12-02,alemarestate.com,https://www.alemarestate.com/property/1644?language=ru,http 410
+2026-12-02,alemarestate.com,https://www.alemarestate.com/print/1644,http 410
+2026-12-02,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/7870,http 410
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/514594,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/418105,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/538808,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/519579,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/525916,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/545644,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/299221,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/514898,sold / not available
+2026-12-02,goldenhome.gr,https://goldenhome.gr/property/view/542226,sold / not available
