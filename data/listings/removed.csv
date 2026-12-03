@@ -9317,3 +9317,47 @@ date,source_domain,url,reason
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/482582,sold / not available
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/288052,sold / not available
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/422988,sold / not available
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/7b0856d8-6fae-41f3-99d6-90434fc58289/eyosmos-1000-130,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/934b28c4-b693-47c9-a667-7c2d99285a60/athhna-plateia-vathhs-350-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/b0566893-3678-4e99-8f5c-4809add9e3c7/thessalonikh-falhro-800-100,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/b8c294b0-f9ee-44e9-97fb-4ae873c232b4/eyosmos-1500-110,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/cdb2ffb0-0ed7-47d3-aacc-6933efa5bcf3/thessalonikh-falhro-550-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-03,hometarget.gr,https://hometarget.gr/el/property/4194,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2176epanomi,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2175epanomi,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2171epanomi,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2157neakallikrateia,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2158peraia,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2147epanomi,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2145drama,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2142mesimeri,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2125ierissos,http 404
+2026-12-03,mkrealhome.com,https://www.mkrealhome.com/properties/2121neakallikrateia,http 404
+2026-12-03,lamprakirealestate.gr,https://lamprakirealestate.gr/property/11754,http 410
+2026-12-03,mandraouhome.gr,https://www.mandraouhome.gr/portfolio-item/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-80%cf%84-%ce%bc-%ce%bd%ce%ad%ce%b1-%ce%bc%ce%b9%cf%87%ce%b1%ce%bd%ce%b9%cf%8e%ce%bd%ce%b1-e98-000/,http 404
+2026-12-03,thgr.gr,https://thgr.gr/el/property/88949,http 404
+2026-12-03,thgr.gr,https://thgr.gr/el/property/92988,http 404
+2026-12-03,agarealestate.gr,https://www.agarealestate.gr/property/2796,http 410
+2026-12-03,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122761,http 404
+2026-12-03,thessalonikirealestate.gr,https://www.thessaloniki-realestate.gr/property/%cf%83%cf%84%ce%bf%cf%8d%ce%bd%cf%84%ce%b9%ce%bf-%ce%ac%ce%b3%ce%b9%ce%bf%cf%82-%ce%b4%ce%b7%ce%bc%ce%ae%cf%84%cf%81%ce%b9%ce%bf%cf%82-1-24600/,http 404
+2026-12-03,thessalonikirealestate.gr,https://www.thessaloniki-realestate.gr/property/%ce%ba%ce%b1%cf%84%ce%ac%cf%83%cf%84%ce%b7%ce%bc%ce%b1-%ce%b2%ce%b5%ce%bd%ce%b9%ce%b6%ce%ad%ce%bb%ce%bf%cf%85-2-6409/,http 404
+2026-12-03,thessaloniki-realestate.gr,https://www.thessaloniki-realestate.gr/property/%cf%83%cf%84%ce%bf%cf%8d%ce%bd%cf%84%ce%b9%ce%bf-%ce%ac%ce%b3%ce%b9%ce%bf%cf%82-%ce%b4%ce%b7%ce%bc%ce%ae%cf%84%cf%81%ce%b9%ce%bf%cf%82-1-24600/,http 404
+2026-12-03,thessaloniki-realestate.gr,https://www.thessaloniki-realestate.gr/property/%ce%ba%ce%b1%cf%84%ce%ac%cf%83%cf%84%ce%b7%ce%bc%ce%b1-%ce%b2%ce%b5%ce%bd%ce%b9%ce%b6%ce%ad%ce%bb%ce%bf%cf%85-2-6409/,http 404
+2026-12-03,diamanti.realestate,https://diamanti.realestate/property/6742,http 410
+2026-12-03,enterhome.com.gr,https://enterhome.com.gr/property/1367,http 410
+2026-12-03,gfrealestate.gr,https://www.gfrealestate.gr/property/1017,http 404
+2026-12-03,gfrealestate.gr,https://www.gfrealestate.gr/property/868,http 410
+2026-12-03,grekodom.gr,https://www.grekodom.gr/realtyobject/14764-poleitai-ktirio-430-m2-stin-athina,http 404
+2026-12-03,grekodom.gr,https://www.grekodom.gr/realtyobject/37124-poleitai-ktirio-280-m2-stin-athina,http 404
+2026-12-03,liberty.com.gr,https://liberty.com.gr/property/3580,http 410
+2026-12-03,eightrealestate.gr,https://www.eightrealestate.gr/property/1947,http 404
+2026-12-03,oktorealestate.gr,https://www.oktorealestate.gr/property/289,http 410
+2026-12-03,oktorealestate.gr,https://www.oktorealestate.gr/property/307,http 410
+2026-12-03,pro-capital.gr,https://www.pro-capital.gr/property/5602,http 410
+2026-12-03,pro-capital.gr,https://www.pro-capital.gr/property/6401,http 404
+2026-12-03,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/7873,http 410
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/539550,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/511309,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/509454,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/545546,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/535974,sold / not available
