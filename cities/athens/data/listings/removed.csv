@@ -7384,3 +7384,21 @@ date,source_domain,url,reason
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/491082,sold / not available
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/193258,sold / not available
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/505974,sold / not available
+2026-12-03,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/luxury-apartment-in-alimos-for-sale-id-a4-9991,left the sitemap
+2026-12-03,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/5af47d10-82a0-4a5c-bddb-4e2ec23910aa/kea-750000-16637,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-03,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/5bd4b928-ce5a-4e95-8fd4-3af76f7f6f55/anavyssos-250000-300,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-03,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/5e1d1d06-f658-4d0e-9968-b8005c02b43f/nea-makrh-80000-416,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-03,metroland.gr,https://metroland.gr/property/548664,http 410
+2026-12-03,realestateone.gr,https://realestateone.gr/el/property/1556929,redirects to https://realestateone.gr/el/404
+2026-12-03,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=76942632-4621-4806-841c-e7e0827142f1,redirects to https://bee-realestate.gr/errorPage
+2026-12-03,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=125d395c-2f42-4a5c-bd41-38af60c54477,redirects to https://bee-realestate.gr/errorPage
+2026-12-03,irisrealestate.gr,https://irisrealestate.gr/property/%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bf%ce%b9%ce%ba%ce%bf%cf%80%ce%ad%ce%b4%ce%bf%cf%85-id-%cf%803443/,http 404
+2026-12-03,planethomes.gr,https://www.planethomes.gr/akinito/41947-2/,http 404
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/542567,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/293403,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/455320,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/450732,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/540273,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/535350,sold / not available
+2026-12-03,enterhome.com.gr,https://enterhome.com.gr/property/1386,http 410
+2026-12-03,enterhome.com.gr,https://enterhome.com.gr/property/1368,http 410
