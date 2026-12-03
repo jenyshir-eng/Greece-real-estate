@@ -7314,3 +7314,44 @@ date,source_domain,url,reason
 2026-12-03,re1.gr,https://www.re1.gr/property/61571/poleitai-sygrotima-diamerismaton-490-tm-sti-dasia-d-kerkyras-idaniko-gia-ependysi,http 404
 2026-12-03,re1.gr,https://www.re1.gr/property/63035/poleitai-monokatoikia-mezoneta-ston-ari-messinias,http 404
 2026-12-03,re1.gr,https://www.re1.gr/property/57722/efkairia-monokatoikia-93-tm-sto-palaio-karlovasi-idaniki-gia-ependysi,http 404
+2026-12-03,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/44bc087d-4a3e-492d-a07d-760a0415a2bf/athhna-agios-pantelehmonas-420000-212,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-03,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/4531f893-46af-4c8d-9b5a-510c470767a2/ekalh-435000-860,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-03,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/45341244-4a96-43f6-8060-2fbf2ad10b38/chalandri-pathma-215000-210,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-03,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/48001695-fe91-4abc-aa66-97538ec61456/peiraias-kokkinia-200000-166,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-03,brokerhouse.gr,https://www.brokerhouse.gr/property/7624,http 410
+2026-12-03,ependytiki.gr,https://www.ependytiki.gr/property/27304,http 410
+2026-12-03,magnaestate.gr,https://www.magnaestate.gr/property/2191,sold / not available
+2026-12-03,magnaestate.gr,https://www.magnaestate.gr/property/2185,sold / not available
+2026-12-03,lionrealestate.gr,https://www.lionrealestate.gr/property/11121,http 410
+2026-12-03,metroland.gr,https://metroland.gr/property/548442,http 410
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16176,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16485,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16397,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16198,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16196,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16175,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16174,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16152,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16150,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16148,http 404
+2026-12-03,tsrealestate.gr,https://tsrealestate.gr/el/property/16393,http 404
+2026-12-03,ktirioact.gr,https://www.ktirioact.gr/property/13042,http 410
+2026-12-03,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19240,http 410
+2026-12-03,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/18865,http 410
+2026-12-03,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-chalandri-3029,http 404
+2026-12-03,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-kifisia-2901,http 404
+2026-12-03,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-kifisia-2900,http 404
+2026-12-03,irisrealestate.gr,https://irisrealestate.gr/property/%ce%b5%ce%bd%ce%bf%ce%af%ce%ba%ce%b9%ce%bf-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-3%ce%ac%cf%81%ce%b9-id-%cf%84-163/,http 404
+2026-12-03,grekodom.com,https://www.grekodom.com/realtyobject/14764-for-sale-building-430-m2-in-athens,http 404
+2026-12-03,re1.gr,https://www.re1.gr/property/63484/ktirio-epaggelmatikon-xoron-1150-tm-ston-lofo-sikelias-kallithea-idaniko-gia-epixeiriseis,http 404
+2026-12-03,re1.gr,https://www.re1.gr/property/63797/goniaki-monokatoikia-70-tm-me-kipo-sto-loutraki,http 404
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/545862,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/526834,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/338824,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/369747,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/540718,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/533272,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/538021,sold / not available
+2026-12-03,enterhome.com.gr,https://enterhome.com.gr/property/779,http 410
+2026-12-03,enterhome.com.gr,https://enterhome.com.gr/property/774,http 410
+2026-12-03,enterhome.com.gr,https://enterhome.com.gr/property/1367,http 410
