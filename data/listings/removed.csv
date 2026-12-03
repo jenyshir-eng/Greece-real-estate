@@ -9403,3 +9403,38 @@ date,source_domain,url,reason
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/543212,sold / not available
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/546339,sold / not available
 2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/547272,sold / not available
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/41acd948-a95a-48a0-8988-cc7d4857579b/thermh-550-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/45dc0cf2-afc3-44ae-9f72-729e93fc7c31/thessalonikh-vardarh-600-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/4f1d55c8-7b7e-4b05-a88b-7c2803374288/thessalonikh-analhpsh-630-95,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/53fd6e69-cc15-4752-a8eb-4a92b8e1826b/pylaia-500-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/5af80a06-5d39-4a7c-962d-7103197e663a/sykies-350-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6290cf60-dbf5-47a9-8b3c-cf5af3e344ab/thessalonikh-ntepw-670-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/679f85ae-19d3-4d51-9b68-239815f5bdaa/thessalonikh-katw-toympa-600-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6c889d64-50be-438f-9836-e6995a0c8a46/thessalonikh-vardarh-680-40,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6ca1fa38-cafe-4513-87b1-f9006982350d/thessalonikh-papafeio-400-30,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/77cb27b5-37cd-4bd9-843a-d5de434dd8be/pylaia-1200-110,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/81fca24f-0656-4286-ad6f-5015c3c21511/stayroypolh-600-95,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-03,best-house.gr,https://www.best-house.gr/akinito/512-diamerisma-78tm-l7589,http 404
+2026-12-03,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14420,http 410
+2026-12-03,thgr.gr,https://thgr.gr/el/property/94298,http 404
+2026-12-03,bee-panoramic.gr,https://bee-realestate.gr/property?lang=el&id=76942632-4621-4806-841c-e7e0827142f1,redirects to https://bee-realestate.gr/errorPage
+2026-12-03,bee-panoramic.gr,https://bee-realestate.gr/property?lang=el&id=125d395c-2f42-4a5c-bd41-38af60c54477,redirects to https://bee-realestate.gr/errorPage
+2026-12-03,g-mas.gr,https://www.g-mas.gr/el/akinita/thessaloniki-diamerisma-1008/,http 404
+2026-12-03,grekostarproperties.com,https://www.grekostarproperties.com/property/372,http 410
+2026-12-03,enterhome.com.gr,https://enterhome.com.gr/property/1386,http 410
+2026-12-03,enterhome.com.gr,https://enterhome.com.gr/property/1368,http 410
+2026-12-03,eightrealestate.gr,https://www.eightrealestate.gr/property/3247,http 404
+2026-12-03,papastefanou.gr,https://www.papastefanou.gr/property/1768,http 410
+2026-12-03,nore.gr,https://nore.gr/property/21221,http 410
+2026-12-03,nore.gr,https://nore.gr/property/21274,http 410
+2026-12-03,villaingr.com,https://www.villaingr.com/property/7407,http 410
+2026-12-03,realestatepoint.gr,https://index.cy/rent/12801264-3-bedroom-apartment-for-rent-in-larnaca-agios-nikolaos-limassol-district/,http 404
+2026-12-03,realestatepoint.gr,https://index.cy/el/sale/8447233-2-bedroom-apartment-for-sale-in-agios-nikolaos-larnaca-district/,http 404
+2026-12-03,realestatepoint.gr,https://index.cy/iw/sale/8447233-2-bedroom-apartment-for-sale-in-agios-nikolaos-larnaca-district/,http 404
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/531668,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/453548,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/479679,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/517394,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/524859,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/539649,sold / not available
+2026-12-03,goldenhome.gr,https://goldenhome.gr/property/view/545921,sold / not available
