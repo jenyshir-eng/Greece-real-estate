@@ -9536,3 +9536,47 @@ date,source_domain,url,reason
 2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/495680,sold / not available
 2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/541407,sold / not available
 2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/65800,sold / not available
+2026-12-04,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/d98ddef3-707f-4d16-b5c6-b8d502741788/thessalonikh-kentro-650-42,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-04,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/e10f4ac6-05e1-4633-9ec0-ddd6055a825f/eyosmos-650-77,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-04,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/e7d675c1-2902-4b38-8c0c-2cafc92dc4d3/eyosmos-550-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-04,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/ee41c3e5-2e6c-466f-8425-a3a3abc4fbde/thessalonikh-charilaoy-580-44,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-04,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/ef1f22d2-a79d-49b9-8ff4-a0c126152a2a/thessalonikh-papafeio-500-35,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-04,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/f2ec0c75-2f09-406a-be22-ed2be6f55e13/polichnh-thessalonikhs-780-104,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-04,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/f5a3f1f7-db4d-499c-8b87-3e64535edbf4/thessalonikh-anw-toympa-520-57,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-04,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/492f4a87-3652-4484-aeb4-8bd3fed40ada/thessalonikh-kentro-600000-218,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-04,greekexclusiveproperties.com,https://www.greekexclusiveproperties.com/property/hotel-for-sale-caldera-santorini-with-21-rooms-can-be-sold-either-25-49-100-of-the-hotel,sold / not available
+2026-12-04,elgrekorealestate.com,https://www.elgrekorealestate.com/gr/property/show/2741096/,http 404
+2026-12-04,monopoly.com.gr,https://monopoly.com.gr/el/property/TS677,http 404
+2026-12-04,agarealestate.gr,https://www.agarealestate.gr/property/2810,http 410
+2026-12-04,agarealestate.gr,https://www.agarealestate.gr/property/2823,http 410
+2026-12-04,agarealestate.gr,https://www.agarealestate.gr/property/2815,http 410
+2026-12-04,agarealestate.gr,https://www.agarealestate.gr/property/2818,http 410
+2026-12-04,greishome.com,https://greishome.com/property/apollonii-plot-2900-sq-m/,http 404
+2026-12-04,greishome.com,https://greishome.com/property/apollonii-plot-4200-sq-m/,http 404
+2026-12-04,greishome.com,https://greishome.com/property/apolpena-villa-320-sq-m/,http 404
+2026-12-04,thgr.gr,https://thgr.gr/el/property/96855,http 404
+2026-12-04,thgr.gr,https://thgr.gr/el/property/96376,http 404
+2026-12-04,thgr.gr,https://thgr.gr/el/property/43905,http 404
+2026-12-04,bee-panoramic.gr,https://bee-realestate.gr/property?lang=el&id=918a8a6a-b1a9-4749-8600-ea4eee59c829,redirects to https://bee-realestate.gr/errorPage
+2026-12-04,delta-akinita.gr,https://www.delta-akinita.gr/property/711,http 404
+2026-12-04,enterhome.com.gr,https://enterhome.com.gr/print/1401,http 410
+2026-12-04,enterhome.com.gr,https://enterhome.com.gr/property/1287,http 410
+2026-12-04,gfrealestate.gr,https://www.gfrealestate.gr/property/965,http 410
+2026-12-04,gfrealestate.gr,https://www.gfrealestate.gr/property/932,http 410
+2026-12-04,grekodom.gr,https://www.grekodom.gr/realtyobject/22898-poleitai-gi-6000-m2-sta-ionia-nisia,http 404
+2026-12-04,grekodom.gr,https://www.grekodom.gr/realtyobject/31449-poleitai-diamerisma-76-m2-stin-attiki,http 404
+2026-12-04,mproperties.gr,https://www.mproperties.gr/property/7991,http 410
+2026-12-04,progresorealestate.gr,https://www.progresorealestate.gr/property/5388,http 410
+2026-12-04,progresorealestate.gr,https://www.progresorealestate.gr/property/5281,http 404
+2026-12-04,nore.gr,https://nore.gr/property/21008,http 410
+2026-12-04,quantapro.gr,https://www.quantapro.gr/property/2237,http 410
+2026-12-04,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12339,http 410
+2026-12-04,pro-capital.gr,https://www.pro-capital.gr/property/6484,http 404
+2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/497154,sold / not available
+2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/484617,sold / not available
+2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/542524,sold / not available
+2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/492949,sold / not available
+2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/455320,sold / not available
+2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/450732,sold / not available
+2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/544240,sold / not available
+2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/540586,sold / not available
