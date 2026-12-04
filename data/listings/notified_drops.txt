@@ -90,6 +90,7 @@ https://www.best-house.gr/akinito/502-diamerisma-67tm-z7579	85000
 https://www.best-house.gr/akinito/502-diamerisma-67tm-z7579	90000
 https://www.bluestonerealty.gr/el/akinito/17338870	240000
 https://www.citybuild.gr/property/2190	160000
+https://www.citybuild.gr/property/2207	87000
 https://www.citybuild.gr/property/2207	90000
 https://www.citybuild.gr/property/2251	145000
 https://www.citybuild.gr/property/2281	370000
@@ -131,6 +132,8 @@ https://www.greenandgrey.gr/property/3001	93000
 https://www.greenandgrey.gr/property/3034	165000
 https://www.greenandgrey.gr/property/3061	245000
 https://www.greenandgrey.gr/property/3067	97000
+https://www.greenandgrey.gr/property/3243	130000
+https://www.ikima.gr/el/properties/2541568	64000
 https://www.ikima.gr/el/properties/2718010	124000
 https://www.ikima.gr/el/properties/2718014	124000
 https://www.istosproperties.com/el/properties/2519358	97000
@@ -182,6 +185,7 @@ https://www.pasalidis-realestate.gr/property/7944	96000
 https://www.pazartzis.gr/property/1445	170000
 https://www.pazartzis.gr/property/1467	90000
 https://www.pro-capital.gr/property/6267	93000
+https://www.progresorealestate.gr/property/5206	130000
 https://www.rbproperties.gr/property/521	69000
 https://www.remax-today.eu/property/21925/Gkarsoniera-Michaniona	90000
 https://www.remax.gr/property/348789-polisi-gkarsoniera-studio-3hrokrhnh	62000
