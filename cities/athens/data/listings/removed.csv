@@ -7617,3 +7617,57 @@ date,source_domain,url,reason
 2026-12-04,enterhome.com.gr,https://enterhome.com.gr/property/1208,http 410
 2026-12-04,enterhome.com.gr,https://enterhome.com.gr/property/366,http 410
 2026-12-04,enterhome.com.gr,https://enterhome.com.gr/property/374,http 410
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/75dcee69-bcbe-4c53-b423-5d367099ac94/mykonos-1020000-2060,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/873d0f65-af0d-4c27-a8ec-6e36ea2cf0cd/ellhniko-katw-soyrmena-1200000-717,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/87cbb2d6-71fa-4d8e-90ba-c0b14168fc44/gytheio-145000-806,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/8a921391-c7ab-49bf-8452-0242cbd9e002/chalandri-anw-pathma-620000-560,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,connectproperty.gr,https://www.connectproperty.gr/property/547,http 410
+2026-12-05,impr.gr,https://www.impr.gr/property/2500,http 410
+2026-12-05,rep.gr,https://www.rep.gr/property/12896,http 410
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16425,http 404
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16423,http 404
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16422,http 404
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16421,http 404
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16513,http 404
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16420,http 404
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16419,http 404
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16418,http 404
+2026-12-05,tsrealestate.gr,https://tsrealestate.gr/el/property/16516,http 404
+2026-12-05,stratton.gr,https://www.stratton.gr/property/4006,http 404
+2026-12-05,stratton.gr,https://www.stratton.gr/property/4007,http 404
+2026-12-05,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-kifisia-2899,http 404
+2026-12-05,alfa-realestate.gr,https://www.alfa-realestate.gr/property/3663,http 410
+2026-12-05,alfa-realestate.gr,https://www.alfa-realestate.gr/property/3697,http 410
+2026-12-05,alfa-realestate.gr,https://www.alfa-realestate.gr/property/3684,http 410
+2026-12-05,alfa-realestate.gr,https://www.alfa-realestate.gr/property/3673,http 410
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1%cf%82-%cf%83%cf%84%ce%b7%ce%bd-%ce%b5%ce%ba%ce%ac%ce%bb%ce%b7_id_%ce%b5%ce%ba2013-4/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%ce%b5%ce%ba%ce%ac%ce%bb%ce%b7-%ce%b4%ce%b5%ce%be%ce%b9%ce%ac-450-%cf%84-%ce%bc-%ce%b5%ce%ba%ce%bc028/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-405-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%b5%ce%ba%ce%ac%ce%bb%ce%b7-3/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-480-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%b5%ce%ba%ce%ac%ce%bb%ce%b7-3/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%ce%b5%ce%ba%ce%ac%ce%bb%ce%b7-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b5%ce%bc%ce%ba012/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-420-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf-%ce%b4%ce%b9%cf%8c%ce%bd%cf%85%cf%83%ce%bf-3/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%ba%ce%b5%cf%86%ce%b1%ce%bb%ce%ac%cf%81%ce%b9-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%b4%ce%ba%ce%b5620/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%ba108/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%ce%bd%ce%ad%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bc%ce%bd%ce%ba165/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%b5%cf%81%ce%af%cf%83%ce%bc%ce%b1%cf%84%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-%ce%b4%ce%bc%ce%ba125/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-500-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf-%ce%ba%ce%b5%cf%86%ce%b1%ce%bb%ce%ac%cf%81%ce%b9-%ce%bc%ce%ba150/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-480-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf-%ce%ba%ce%b5%cf%86%ce%b1%ce%bb%ce%ac%cf%81%ce%b9/,http 404
+2026-12-05,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%ba%ce%b7149/,http 404
+2026-12-05,vmproperties.gr,https://vmproperties.gr/property/86-1905,http 404
+2026-12-05,giakoumidisproperties.gr,https://www.giakoumidisproperties.gr/property/503,http 410
+2026-12-05,planethomes.gr,https://www.planethomes.gr/akinito/51956-2/,http 404
+2026-12-05,planethomes.gr,https://www.planethomes.gr/akinito/45799-2/,http 404
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/523661,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/449937,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/502876,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/245800,sold / not available
+2026-12-05,akinitalachanas.gr,https://akinitalachanas.gr/property/3244,http 410
+2026-12-05,re1.gr,https://www.re1.gr/property/67398/efryxori-mezoneta-150-tm-pros-polisi-stin-eretria-agioi-asomatoi-konta-sti-thalassa,http 404
+2026-12-05,re1.gr,https://www.re1.gr/property/67397/efryxori-monokatoikia-165-tm-pros-polisi-sti-malakonta-eretria-anesi-kai-poiotita-zois,http 404
+2026-12-05,re1.gr,https://www.re1.gr/property/67393/katastima-145-tm-stin-kentriki-plateia-agnanterou-monadiki-efkairia,http 404
+2026-12-05,re1.gr,https://www.re1.gr/property/67392/efkairia-agoras-ktiriou-268-tm-stin-peristera-idaniko-gia-touristiki-ekmetallefsi,http 404
+2026-12-05,re1.gr,https://www.re1.gr/property/67389/epaggelmatikos-xoros-799-tm-me-misthotiries-symvaseis-sta-trikala,http 404
+2026-12-05,re1.gr,https://www.re1.gr/property/67391/exairetiko-akinito-696-tm-stin-kato-sotiritsa-brosta-sti-thalassa-kai-etoimo-pros-ekmetallefsi,http 404
+2026-12-05,re1.gr,https://www.re1.gr/property/67398/efryxori-mezoneta-150-tm-stin-eretria-me-thea-thalassa-poleitai,http 404
+2026-12-05,re1.gr,https://www.re1.gr/property/67397/efryxori-monokatoikia-165-tm-se-oikopedo-1000-tm-sti-malakonta-eretrias,http 404
+2026-12-05,terra-greca.gr,https://terra-greca.gr/akinita/2357927-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b7%ce%bb%ce%b9%ce%bf%cf%8d%cf%80%ce%bf%ce%bb%ce%b7-38-%cf%84/,http 404
