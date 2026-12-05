@@ -9619,3 +9619,57 @@ date,source_domain,url,reason
 2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/547418,sold / not available
 2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/545677,sold / not available
 2026-12-04,goldenhome.gr,https://goldenhome.gr/property/view/547510,sold / not available
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/077ae62c-e792-4f4f-9b1b-8a13e38ed97e/thessalonikh-kentro-148000-35,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/555d8e8c-8830-403a-bfca-4b0ed0876d97/kalamaria-660000-141,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/572f046f-e39e-48c6-8297-76ed606c01c2/thessalonikh-anw-polh-128000-40,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-05,greekexclusiveproperties.com,https://www.greekexclusiveproperties.com/property/3-bedroom-maisonette-for-rent-voula-kalymniotika-155-sqm,redirects to https://www.greekexclusiveproperties.com/property-city/athens/
+2026-12-05,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14417,http 410
+2026-12-05,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14367,http 410
+2026-12-05,maddrealestate.gr,https://www.maddrealestate.gr/property/1017,http 410
+2026-12-05,residencepro.gr,https://www.residencepro.gr/property/2530188,http 404
+2026-12-05,monopoly.com.gr,https://monopoly.com.gr/el/property/76692,http 404
+2026-12-05,monopoly.com.gr,https://monopoly.com.gr/el/property/98058,http 404
+2026-12-05,agarealestate.gr,https://www.agarealestate.gr/property/2804,http 410
+2026-12-05,agarealestate.gr,https://www.agarealestate.gr/property/2730,http 410
+2026-12-05,antoniouhome.gr,https://www.antoniouhome.gr/property/433,http 410
+2026-12-05,alfa-realestate.gr,https://www.alfa-realestate.gr/property/3663,http 410
+2026-12-05,alfa-realestate.gr,https://www.alfa-realestate.gr/property/3564,http 410
+2026-12-05,diamanti.realestate,https://diamanti.realestate/property/6725,http 410
+2026-12-05,grekodom.gr,https://www.grekodom.gr/realtyobject/13375-poleitai-epiheirisi-900-m2-sti-halkidik,http 404
+2026-12-05,houseland-estate.gr,https://www.houseland-estate.gr/property/6567,http 410
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N110?language=gr,http 404
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N110?language=en,http 404
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N110?language=de,http 404
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N110?language=se,http 404
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N110?language=bg,http 404
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N110?language=ru,http 404
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N109?language=gr,http 404
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N109?language=en,http 404
+2026-12-05,onasishome.com,https://www.onasishome.com/listings/areas/N109?language=de,http 404
+2026-12-05,panorama.estate,https://www.panorama.estate/property/211,http 410
+2026-12-05,nore.gr,https://nore.gr/property/21113,http 410
+2026-12-05,nore.gr,https://nore.gr/property/21328,http 410
+2026-12-05,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12257,http 410
+2026-12-05,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12258,http 410
+2026-12-05,bitsimis-real-homes.gr,https://www.bitsimis-real-homes.gr/property/2951,http 410
+2026-12-05,alemarestate.com,https://www.alemarestate.com/property/1630,http 404
+2026-12-05,xrimainvestments.gr,https://www.xrimainvestments.gr/property/1339,http 410
+2026-12-05,skoreal.gr,https://skoreal.gr/property/22479,http 410
+2026-12-05,skoreal.gr,https://skoreal.gr/property/23133,http 410
+2026-12-05,skoreal.gr,https://skoreal.gr/property/24625,http 410
+2026-12-05,skoreal.gr,https://skoreal.gr/property/25538,http 410
+2026-12-05,skoreal.gr,https://skoreal.gr/property/23583,http 410
+2026-12-05,invista.gr,https://invista.gr/62191/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9C%CF%80%CF%8C%CF%84%CF%83%CE%B1%CF%81%CE%B7,http 404
+2026-12-05,invista.gr,https://invista.gr/62191/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9C%CF%80%CF%8C%CF%84%CF%83%CE%B1%CF%81%CE%B7?locale=en_US,http 404
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/523467,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/547191,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/546827,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/501253,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/181338,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/539285,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/542644,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/529755,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/496780,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/536744,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/493586,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/516747,sold / not available
