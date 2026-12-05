@@ -7671,3 +7671,29 @@ date,source_domain,url,reason
 2026-12-05,re1.gr,https://www.re1.gr/property/67398/efryxori-mezoneta-150-tm-stin-eretria-me-thea-thalassa-poleitai,http 404
 2026-12-05,re1.gr,https://www.re1.gr/property/67397/efryxori-monokatoikia-165-tm-se-oikopedo-1000-tm-sti-malakonta-eretrias,http 404
 2026-12-05,terra-greca.gr,https://terra-greca.gr/akinita/2357927-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b7%ce%bb%ce%b9%ce%bf%cf%8d%cf%80%ce%bf%ce%bb%ce%b7-38-%cf%84/,http 404
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/8cbcec5a-1cf4-4b66-842d-73884c2529f5/nhes-25000-6221,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/8d22e351-2436-46ad-95b8-115401801755/chalandri-pathma-420000-332,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/8f3cd71f-7100-439f-8fd8-744505e67ee1/kypri-130000-9728,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/8f7864d3-1e7c-4ce2-93ad-1fca6065c466/ymhttos-kentro-280000-144,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/90d6789d-0ed0-4f8b-8a1a-e2714fd5bd13/artemis-89000-253,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/9109087f-bf99-4d9c-a994-a55272701f27/voyla-panorama-1380000-708,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-05,magnaestate.gr,https://www.magnaestate.gr/property/2185?language=en,sold / not available
+2026-12-05,planethomes.gr,https://www.planethomes.gr/akinito/36835-2/,http 404
+2026-12-05,rep.gr,https://www.rep.gr/property/12056,http 410
+2026-12-05,stratton.gr,https://www.stratton.gr/property/4011,http 404
+2026-12-05,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-chalandri-3194,http 404
+2026-12-05,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-chalandri-3118,http 404
+2026-12-05,mellonproperties.gr,https://www.mellonproperties.gr/property/3007?language=fr,http 410
+2026-12-05,mellonproperties.gr,https://www.mellonproperties.gr/print/3007,http 410
+2026-12-05,mellonproperties.gr,https://www.mellonproperties.gr/property/3007?language=se,http 410
+2026-12-05,mellonproperties.gr,https://www.mellonproperties.gr/property/3007?language=bg,http 410
+2026-12-05,mellonproperties.gr,https://www.mellonproperties.gr/property/3007?language=ru,http 410
+2026-12-05,mellonproperties.gr,https://www.mellonproperties.gr/property/3007?language=de,http 410
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/527832,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/452105,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/544404,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/507349,sold / not available
+2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/546893,sold / not available
+2026-12-05,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/1856/Oikopedo-Serres,http 410
+2026-12-05,enterhome.com.gr,https://enterhome.com.gr/property/391,http 410
+2026-12-05,enterhome.com.gr,https://enterhome.com.gr/print/1367,http 410
