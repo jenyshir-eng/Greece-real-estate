@@ -7743,3 +7743,19 @@ date,source_domain,url,reason
 2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/524255,sold / not available
 2026-12-06,projecthomerealestate.gr,https://www.projecthomerealestate.gr/property/24168,http 410
 2026-12-06,grekodom.com,https://www.grekodom.com/realtyobject/31449-for-sale-flat-76-m2-in-attica,http 404
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/a37df1fe-f20d-4086-b713-0930a93e92d0/schinias-60000-750,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/a5d3df4c-6f82-4fa5-9f74-bf5c51c56d07/agios-dhmhtrios-attikhs-asyrmatos-220000-170,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-06,connectproperty.gr,https://www.connectproperty.gr/property/631,http 410
+2026-12-06,rep.gr,https://www.rep.gr/property/12906,http 410
+2026-12-06,tsrealestate.gr,https://tsrealestate.gr/el/property/16525,http 404
+2026-12-06,mellonproperties.gr,https://www.mellonproperties.gr/property/3007?language=en,http 410
+2026-12-06,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-600-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%b5%ce%ba%ce%ac%ce%bb%ce%b7/,http 404
+2026-12-06,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-1-380-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf-%cf%80%ce%b1%ce%bb%ce%b1%ce%b9%cf%8c-%cf%88%cf%85%cf%87%ce%b9%ce%ba%cf%8c/,http 404
+2026-12-06,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b1%cf%85%cf%84%cf%8c%ce%bd%ce%bf%ce%bc%ce%b7-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%cf%83%cf%84%ce%bf%ce%bd-%ce%b4%ce%b9%cf%8c%ce%bd%cf%85%cf%83%ce%bf-340-%cf%84-%ce%bc-%ce%b4%ce%b9/,http 404
+2026-12-06,planethomes.gr,https://www.planethomes.gr/akinito/34754-2/,http 404
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/519249,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/541218,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/542251,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/546827,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/526031,sold / not available
+2026-12-06,vorilasrealestate.gr,https://www.vorilasrealestate.gr/property/1160,http 404
