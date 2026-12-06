@@ -7759,3 +7759,16 @@ date,source_domain,url,reason
 2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/546827,sold / not available
 2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/526031,sold / not available
 2026-12-06,vorilasrealestate.gr,https://www.vorilasrealestate.gr/property/1160,http 404
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/ad625650-02d7-4b26-964c-84e722e08b9f/nea-iwnia-saframpolh-128000-276,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/aeb7c40b-e654-4747-bb6c-d313d0159f92/glyfada-terpsithea-650000-467,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-06,grecahouse.com,https://grecahouse.com/el/properties/108431-diamerisma-marousi-anavryta-115sqm,http 404
+2026-12-06,metroland.gr,https://metroland.gr/property/548615,http 410
+2026-12-06,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19254,http 410
+2026-12-06,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19228,http 410
+2026-12-06,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19241,http 410
+2026-12-06,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-180/,http 404
+2026-12-06,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%83%cf%84%ce%b7-%ce%bd%ce%ad%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-%ce%b4%ce%bd%ce%ba025/,http 404
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/542226,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/264883,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/544851,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/209576,sold / not available
