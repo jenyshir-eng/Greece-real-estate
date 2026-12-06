@@ -9769,3 +9769,38 @@ date,source_domain,url,reason
 2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/542180,sold / not available
 2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/492083,sold / not available
 2026-12-05,goldenhome.gr,https://goldenhome.gr/property/view/505580,sold / not available
+2026-12-06,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/cd08d1c5-967f-431e-b9ee-398337d5a809/ampelokhpoi-600-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-06,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/d46232e7-1ec5-4d0d-b165-a5e5f0b17094/thessalonikh-charilaoy-580-44,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-06,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/e21c41ac-cf68-4021-b0ab-87ebeddd6ad5/thessalonikh-charilaoy-450-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-06,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/eb8d8415-759d-4454-a107-d1f0f50c8652/thessalonikh-panepisthmia-750-62,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/218e3901-8cfd-4b35-8d09-38d29cfe897e/thessalonikh-kentro-750000-250,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/4d0d6664-fabe-461a-aa51-8d1b6fbeed78/thessalonikh-anw-toympa-120000-170,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/4f84e977-5fa7-4e7b-8dc0-19632337dddb/stayroypolh-100000-140,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/6d64b984-211c-4667-9a3e-a26441334b74/stayroypolh-100000-145,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/7bbeae9e-e18a-4979-9cbe-196bc15051b8/thessalonikh-katw-toympa-100000-178,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/8577590a-46ae-4610-8dfc-6f7acbf932c9/ampelokhpoi-45000-30,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-06,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/dff4d096-dc24-4d32-9618-4c5f085c7236/aylwna-550000-480,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-06,maddrealestate.gr,https://www.maddrealestate.gr/property/1131,http 410
+2026-12-06,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14419,http 410
+2026-12-06,agarealestate.gr,https://www.agarealestate.gr/property/2772,http 410
+2026-12-06,rewize.com,https://rewize.com/akinito/8117,sold / not available
+2026-12-06,rewize.com,https://rewize.com/akinito/3833,sold / not available
+2026-12-06,rewize.com,https://rewize.com/akinito/8184,sold / not available
+2026-12-06,houseland-estate.gr,https://www.houseland-estate.gr/property/6658,http 410
+2026-12-06,oktorealestate.gr,https://www.oktorealestate.gr/property/144/Mezoneta-Euosmos,http 404
+2026-12-06,progresorealestate.gr,https://www.progresorealestate.gr/property/5434,http 410
+2026-12-06,nore.gr,https://nore.gr/property/19749,http 410
+2026-12-06,remaxaxis.gr,https://www.remaxaxis.gr/property/307,http 410
+2026-12-06,invista.gr,https://invista.gr/60862/%CE%91%CE%BD%CE%B1%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-%CE%A0%CE%BB%CE%AE%CF%81%CF%89%CF%82-%CE%95%CF%80%CE%B9%CF%80%CE%BB%CF%89%CE%BC%CE%AD%CE%BD%CE%BF-%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9A%CE%B1%CE%BB%CE%B1%CE%BC%CE%B1%CF%81%CE%B9%CE%AC-%CE%9A%CE%B1%CF%81%CE%B1%CE%BC%CF%80%CE%BF%CF%85%CF%81%CE%BD%CE%AC%CE%BA%CE%B9,http 404
+2026-12-06,invista.gr,https://invista.gr/60862/%CE%91%CE%BD%CE%B1%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-%CE%A0%CE%BB%CE%AE%CF%81%CF%89%CF%82-%CE%95%CF%80%CE%B9%CF%80%CE%BB%CF%89%CE%BC%CE%AD%CE%BD%CE%BF-%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9A%CE%B1%CE%BB%CE%B1%CE%BC%CE%B1%CF%81%CE%B9%CE%AC-%CE%9A%CE%B1%CF%81%CE%B1%CE%BC%CF%80%CE%BF%CF%85%CF%81%CE%BD%CE%AC%CE%BA%CE%B9?locale=en_US,http 404
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/489964,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/489979,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/541563,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/541564,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/484102,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/547338,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/547340,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/547172,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/507349,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/545412,sold / not available
+2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/546893,sold / not available
