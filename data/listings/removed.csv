@@ -9915,3 +9915,54 @@ date,source_domain,url,reason
 2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/545883,sold / not available
 2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/527682,sold / not available
 2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/543368,sold / not available
+2026-12-07,intrum.gr,https://marketplace.intrum.gr/listings/1114,left the servicer marketplace
+2026-12-07,intrum.gr,https://marketplace.intrum.gr/listings/2442,left the servicer marketplace
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/9dd777ec-6341-41b1-9207-679119b922fd/athhna-doyrgoyti-830-87,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f3bc6875-b4fa-4fe4-8070-de139c880f98/thessalonikh-kentro-350-23,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/02161e32-a0c6-4ee0-be68-520cae166416/thessaloniki-xhrokrhnh-300-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0d4e1a18-6fd3-404e-82ed-806d93cb507e/thessalonikh-kentro-580-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/17f20861-100e-4188-8366-eacb1531d860/kalamaria-750-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/256358a0-a857-4f89-8be2-252517cf4d7b/kalamaria-700-86,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2750ab69-de1c-4e12-840e-13601c77b484/thessalonikh-falhro-600-72,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2994b32c-55ff-4436-8650-f5493d6c37a7/thessalonikh-pylaia-600-57,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/3388b947-a328-419a-91e3-86dcb8058c88/thessalonikh-katw-toympa-500-60,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-07,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/3606253a-d3f0-4e38-82e7-832c845a52cf/thessalonikh-papafeio-700-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-07,casanova.com.gr,https://casanova.com.gr/el/property/545063,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/123367,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/123319,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/123247,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/123021,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/117030,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122917,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122859,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122858,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122777,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122723,http 404
+2026-12-07,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/123638,http 404
+2026-12-07,elgrekorealestate.com,https://www.elgrekorealestate.com/ru/property/show/2113246/,http 404
+2026-12-07,monopoly.com.gr,https://monopoly.com.gr/el/property/TS1065,http 404
+2026-12-07,thgr.gr,https://thgr.gr/el/property/26322,http 404
+2026-12-07,akinita-kosmidis.gr,https://www.akinita-kosmidis.gr/property/697,http 404
+2026-12-07,antoniouhome.gr,https://www.antoniouhome.gr/property/436,http 410
+2026-12-07,thessalonikirealestate.gr,https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%81%ce%bf%cf%84%cf%8c%ce%bd%cf%84%ce%b1-1-24598/,http 404
+2026-12-07,thessaloniki-realestate.gr,https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%81%ce%bf%cf%84%cf%8c%ce%bd%cf%84%ce%b1-1-24598/,http 404
+2026-12-07,houseland-estate.gr,https://www.houseland-estate.gr/property/6746,http 410
+2026-12-07,grekodom.gr,https://www.grekodom.gr/realtyobject/31721-poleitai-gi-4100-m2-stin-kerkura,http 404
+2026-12-07,grekodom.gr,https://www.grekodom.gr/realtyobject/36699-poleitai-ktirio-340-m2-stin-athina,http 404
+2026-12-07,mproperties.gr,https://www.mproperties.gr/property/8024,http 410
+2026-12-07,mproperties.gr,https://www.mproperties.gr/property/8029,http 410
+2026-12-07,papastefanou.gr,https://www.papastefanou.gr/property/4488,http 410
+2026-12-07,realestatepoint.gr,https://index.cy/sale/8806731-2-bedroom-apartment-for-sale-in-nicosia-agios-antonios-limassol-district/,http 404
+2026-12-07,pro-capital.gr,https://www.pro-capital.gr/property/6113,http 404
+2026-12-07,mesitiki.gr,https://mesitiki.gr/property/8542,http 410
+2026-12-07,thehacienda.gr,https://www.thehacienda.gr/property/5595,http 410
+2026-12-07,thehacienda.gr,https://www.thehacienda.gr/property/6061,http 410
+2026-12-07,xrimainvestments.gr,https://www.xrimainvestments.gr/property/1570,http 410
+2026-12-07,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/6862,http 410
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/498967,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/547802,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/338154,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/546731,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/539634,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/537578,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/462127,sold / not available
