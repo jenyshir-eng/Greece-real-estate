@@ -7892,3 +7892,23 @@ date,source_domain,url,reason
 2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/523088,sold / not available
 2026-12-07,luxliving.gr,https://www.luxliving.gr/property/2521,http 404
 2026-12-07,luxliving.gr,https://www.luxliving.gr/property/2520,http 404
+2026-12-07,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/cc667bb4-02b2-49df-a14a-2e7e2b8ec3ec/voyla-dikhgorika-1390000-732,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-07,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/cda32c30-7484-4515-be3d-49ecc680dd4d/preveza-300000-601,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-07,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/d10d04df-b68f-433a-90fc-d95b27876579/salamina-28000-251,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-07,politia.com.gr,https://politia.com.gr/property/11047,http 410
+2026-12-07,rep.gr,https://www.rep.gr/property/12730,http 410
+2026-12-07,tsrealestate.gr,https://tsrealestate.gr/el/property/16222,http 404
+2026-12-07,tsrealestate.gr,https://tsrealestate.gr/el/property/16220,http 404
+2026-12-07,realestateone.gr,https://realestateone.gr/el/property/1555520,redirects to https://realestateone.gr/el/404
+2026-12-07,in-c.gr,https://www.in-c.gr/akinito/oikopedo-pros-polisi-filothei-2702,http 404
+2026-12-07,in-c.gr,https://www.in-c.gr/akinito/oikopedo-pros-polisi-maroysi-2418,http 404
+2026-12-07,in-c.gr,https://www.in-c.gr/akinito/monokatoikia-pros-polisi-filothei-2545,http 404
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/535707,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/529027,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/503946,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/513377,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/546733,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/413975,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/544869,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/544884,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/546752,sold / not available
