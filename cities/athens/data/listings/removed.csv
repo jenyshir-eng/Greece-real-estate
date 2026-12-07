@@ -7793,3 +7793,42 @@ date,source_domain,url,reason
 2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/546289,sold / not available
 2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/545537,sold / not available
 2026-12-07,projecthomerealestate.gr,https://www.projecthomerealestate.gr/property/24167,http 410
+2026-12-07,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/apartment-for-sale-in-athens-pagrati-id-a4-13851,left the sitemap
+2026-12-07,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/two-bedroom-loft-for-sale-in-acharnes-athens-id-a4-13483,left the sitemap
+2026-12-07,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/27318,left the servicer marketplace
+2026-12-07,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/c6a800fb-dc9d-46f3-8d1b-f271ad26349f/aigina-140000-1026,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-07,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/c71c9fe7-0055-4ffc-adbe-9d44a94ac25c/nea-peramos-220000-1494,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-07,connectproperty.gr,https://www.connectproperty.gr/property/674,http 410
+2026-12-07,rep.gr,https://www.rep.gr/property/12903,http 410
+2026-12-07,metroland.gr,https://metroland.gr/property/548580,http 410
+2026-12-07,ambassador.estate,https://www.ambassador.estate/property/3601,http 410
+2026-12-07,realestateone.gr,https://realestateone.gr/el/property/1554020,redirects to https://realestateone.gr/el/404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%cf%85%cf%80%cf%8c-%ce%ba%ce%b1%cf%84%ce%b1%cf%83%ce%ba%ce%b5%cf%85%ce%ae-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-149-%cf%84-%ce%bc-%ce%b4%ce%b2%cf%81470/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bd%ce%b5%cf%8c%ce%b4%ce%bc%ce%b7%cf%84%ce%bf-%cf%81%ce%b5%cf%84%ce%b9%cf%81%ce%ad-%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83%cf%83%ce%b9%ce%b1-%cf%81%ce%b2%cf%81001/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b5%ce%be%ce%b1%ce%b9%cf%81%ce%b5%cf%84%ce%b9%ce%ba%ce%ae-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba-%cf%83%cf%84%ce%b7-%ce%b4%cf%81%ce%bf%cf%83%ce%b9%ce%b1-%ce%bc%ce%bf%ce%bd293/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%bf%ce%bd%ce%b1%ce%b4%ce%b9%ce%ba%cf%8c-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-98-%cf%84%ce%bc-%ce%b2%cf%81%ce%b9%ce%bb-%ce%b2%cf%81198/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83%cf%83%ce%b9%ce%b1-%ce%b2%cf%81%ce%b9122/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-179-%cf%84-%ce%bc-%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83%cf%83%ce%b9%ce%b1-%ce%b2%cf%81179/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%cf%83%cf%84%ce%b1-%ce%b2%cf%81%ce%b9%ce%bb-%ce%b2%cf%81253/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83%cf%83%ce%b9%ce%b1-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b2%cf%81155/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83%cf%83%ce%b9%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb-%ce%b4%cf%81%ce%b2330/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%cf%83%cf%84%ce%b1-%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83-%ce%bc%ce%b2%cf%81002/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bd%ce%b5%ce%bf%ce%b4%ce%bc%ce%b7%cf%84%ce%b1-%ce%b4%ce%b9%ce%b1%ce%bc%ce%b5%cf%81%ce%b9%cf%83%ce%bc%ce%b1%cf%84%ce%b1-%ce%b2%cf%81%ce%b9%ce%bb%ce%b7%cf%83%cf%83%ce%b9%ce%b1-%ce%b4%ce%b2%cf%81005/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83%cf%83%ce%b9%ce%b1-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bc%ce%b2%cf%81145/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83%cf%83%ce%b9%ce%b1-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b2%cf%81700/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b2%cf%81%ce%b9%ce%bb%ce%ae%cf%83%cf%83%ce%b9%ce%b1-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bc%ce%b2%cf%81001/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%83%cf%84%ce%bf-%cf%87%ce%b1%ce%bb%ce%ac%ce%bd%ce%b4%cf%81%ce%b9-%ce%b4%cf%87490/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%cf%83%cf%84%ce%bf-%cf%87%ce%b1%ce%bb%ce%ac%ce%bd%ce%b4%cf%81%ce%b9-%ce%bc%cf%87280/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-117-%cf%84-%ce%bc-%cf%87%ce%b1%ce%bb%ce%ac%ce%bd%ce%b4%cf%81%ce%b9-%cf%87%ce%b1%ce%bb117/,http 404
+2026-12-07,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-143-%cf%84-%ce%bc-%cf%87%ce%b1%ce%bb%ce%ac%ce%bd%ce%b4%cf%81%ce%b9-%ce%b4%cf%87%ce%b1001/,http 404
+2026-12-07,planethomes.gr,https://www.planethomes.gr/akinito/43205-2/,http 404
+2026-12-07,irisrealestate.gr,https://irisrealestate.gr/property/%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-4%ce%b1%cf%81%ce%b9-%cf%83%ce%b5-%cf%80%ce%bf%ce%bb%cf%85%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-id-%cf%84-146/,http 404
+2026-12-07,intercasa.gr,https://intercasa.gr/property/7542,http 410
+2026-12-07,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-605/,sold / not available
+2026-12-07,charokopos.gr,https://www.charokopos.gr/property/1431,http 410
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/84656,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/523806,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/479433,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/330698,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/539028,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/542739,sold / not available
