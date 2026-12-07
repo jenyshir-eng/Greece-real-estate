@@ -7781,3 +7781,15 @@ date,source_domain,url,reason
 2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/546731,sold / not available
 2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/537578,sold / not available
 2026-12-06,goldenhome.gr,https://goldenhome.gr/property/view/511309,sold / not available
+2026-12-07,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/b9cdff81-60b2-45aa-a901-3dcc521f53e2/stoypa-450000-1000,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-07,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/bcd378dd-374a-4eb9-896b-1e1d4e695d4f/kalyvia-thorikoy-135000-6000,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-07,brokerhouse.gr,https://www.brokerhouse.gr/property/7705,http 410
+2026-12-07,tsrealestate.gr,https://tsrealestate.gr/el/property/16446,http 404
+2026-12-07,tsrealestate.gr,https://tsrealestate.gr/el/property/16520,http 404
+2026-12-07,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=624974b1-1c95-4861-b55c-42a076e858e1,redirects to https://bee-realestate.gr/errorPage
+2026-12-07,planethomes.gr,https://www.planethomes.gr/akinito/50653-2/,http 404
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/543692,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/498381,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/546289,sold / not available
+2026-12-07,goldenhome.gr,https://goldenhome.gr/property/view/545537,sold / not available
+2026-12-07,projecthomerealestate.gr,https://www.projecthomerealestate.gr/property/24167,http 410
