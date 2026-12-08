@@ -6579,6 +6579,7 @@ https://remax-evolution.com/en/properties/apartment-chambly/1441-rue-zotique-gia
 https://remax-evolution.com/en/properties/apartment-chambly/82-rue-joseph-bresse-26892070
 https://remax-evolution.com/en/properties/apartment-delson/180-rue-de-l-harmonie-19616944
 https://remax-evolution.com/en/properties/apartment-farnham/1392-rue-stevens-27066074
+https://remax-evolution.com/en/properties/apartment-farnham/147-rue-des-peupliers-11895872
 https://remax-evolution.com/en/properties/apartment-farnham/307-rue-william-25006970
 https://remax-evolution.com/en/properties/apartment-longueuil-le-vieux-longueuil/537-boul-jacques-cartier-e-26174249
 https://remax-evolution.com/en/properties/apartment-longueuil-saint-hubert/3040-rue-pierre-thomas-hurteau-17813181
@@ -6587,6 +6588,7 @@ https://remax-evolution.com/en/properties/apartment-magog/659-rue-de-hatley-2748
 https://remax-evolution.com/en/properties/apartment-marieville/1980-rue-des-roseaux-28284328
 https://remax-evolution.com/en/properties/apartment-montreal-le-plateau-mont-royal/4741-rue-pontiac-16486335
 https://remax-evolution.com/en/properties/apartment-montreal-mercier-hochelaga-maisonneuve/1673-av-d-orleans-28100259
+https://remax-evolution.com/en/properties/apartment-montreal-mercier-hochelaga-maisonneuve/2420-rue-honore-beaugrand-22323480
 https://remax-evolution.com/en/properties/apartment-montreal-mercier-hochelaga-maisonneuve/2663-rue-louis-veuillot-18357829
 https://remax-evolution.com/en/properties/apartment-montreal-mercier-hochelaga-maisonneuve/7700-rue-de-lavaltrie-27240961
 https://remax-evolution.com/en/properties/apartment-montreal-outremont/1490-av-bernard-21467279
@@ -6675,6 +6677,8 @@ https://remax-evolution.com/en/properties/commercial-building-office-saint-jean-
 https://remax-evolution.com/en/properties/commercial-building-office-saint-jean-sur-richelieu/500d-boul-du-seminaire-n-16778084
 https://remax-evolution.com/en/properties/commercial-building-office-saint-jean-sur-richelieu/665-1re-rue-24777697
 https://remax-evolution.com/en/properties/commercial-building-office-saint-paul-de-l-ile-aux-noix/6-60e-avenue-19833767
+https://remax-evolution.com/en/properties/commercial-condo-saint-jean-sur-richelieu/167-rue-richelieu-10478386
+https://remax-evolution.com/en/properties/commercial-condo-saint-jean-sur-richelieu/167-rue-richelieu-21655765
 https://remax-evolution.com/en/properties/commercial-rental-space-office-les-iles-de-la-madeleine/225-ch-principal-24713064
 https://remax-evolution.com/en/properties/commercial-rental-space-office-saint-jean-sur-richelieu/1055-boul-du-seminaire-n-15168344
 https://remax-evolution.com/en/properties/commercial-rental-space-office-sainte-julie/1999-rue-nobel-11898664
@@ -8687,6 +8691,7 @@ https://www.fidelityrealestate.com/property/disney-vacation-club/disneys-boulder
 https://www.fidelityrealestate.com/property/disney-vacation-club/disneys-boulder-ridge-villas-at-wilderness-lodge/9000832
 https://www.fidelityrealestate.com/property/disney-vacation-club/disneys-boulder-ridge-villas-at-wilderness-lodge/9000837
 https://www.fidelityrealestate.com/property/disney-vacation-club/disneys-grand-floridian-resort-spa/668311
+https://www.fidelityrealestate.com/property/disney-vacation-club/disneys-grand-floridian-resort-spa/747688
 https://www.fidelityrealestate.com/property/disney-vacation-club/disneys-grand-floridian-resort-spa/768160
 https://www.fidelityrealestate.com/property/disney-vacation-club/disneys-grand-floridian-resort-spa/806926
 https://www.fidelityrealestate.com/property/disney-vacation-club/disneys-grand-floridian-resort-spa/840304
@@ -8937,6 +8942,7 @@ https://www.fidelityrealestate.com/property/hilton-grand-vacations-club/the-gran
 https://www.fidelityrealestate.com/property/hilton-grand-vacations-club/valdoro-mountain-lodge-a-hgvc-resort/785772
 https://www.fidelityrealestate.com/property/hilton-grand-vacations-club/valdoro-mountain-lodge-a-hgvc-resort/838075
 https://www.fidelityrealestate.com/property/hilton-grand-vacations-club/valdoro-mountain-lodge-a-hgvc-resort/849221
+https://www.fidelityrealestate.com/property/hilton-grand-vacations-club/valdoro-mountain-lodge-a-hgvc-resort/852485
 https://www.fidelityrealestate.com/property/hilton-grand-vacations-club/west-57th-street-by-hilton-club-a-hgvc-resort/143656
 https://www.fidelityrealestate.com/property/hilton-grand-vacations-club/west-57th-street-by-hilton-club-a-hgvc-resort/414749
 https://www.fidelityrealestate.com/property/hilton-grand-vacations-club/west-57th-street-by-hilton-club-a-hgvc-resort/414750
@@ -8979,6 +8985,7 @@ https://www.fidelityrealestate.com/property/hyatt-residence-club/hyatt-kaanapali
 https://www.fidelityrealestate.com/property/hyatt-residence-club/hyatt-kaanapali-beach/9000099
 https://www.fidelityrealestate.com/property/hyatt-residence-club/hyatt-main-street-station/672052
 https://www.fidelityrealestate.com/property/hyatt-residence-club/hyatt-main-street-station/672053
+https://www.fidelityrealestate.com/property/hyatt-residence-club/hyatt-mountain-lodge/226421
 https://www.fidelityrealestate.com/property/hyatt-residence-club/hyatt-mountain-lodge/233749
 https://www.fidelityrealestate.com/property/hyatt-residence-club/hyatt-mountain-lodge/805744
 https://www.fidelityrealestate.com/property/hyatt-residence-club/hyatt-pinon-pointe/528432
