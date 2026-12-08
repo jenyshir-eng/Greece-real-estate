@@ -10086,3 +10086,51 @@ date,source_domain,url,reason
 2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/495521,sold / not available
 2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/496454,sold / not available
 2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/497350,sold / not available
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/20a66159-9549-4600-b4bc-45f451eda385/thessalonikh-katw-toympa-80000-35,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/35e2cdf9-4c80-4387-b7b0-fa99a06cac4c/triandria-55000-45,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3e78ba19-a2e4-4aa5-a374-120e318007db/agia-paraskeyh-200000-201,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/60b70465-ce38-4862-a1a3-3e0b85dd8d2c/thessalonikh-vardarh-130000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/64946f45-fe67-4da3-9a50-884bd104a83a/thessalonikh-papafeio-70000-27,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/66255081-c9f2-4f7c-b253-616141e431b2/thermh-285000-95,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/71c7aed3-6f59-4870-8608-6c3f245f17cf/pylaia-360000-120,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/74500e47-d267-4ae1-9198-274b029eabd4/thessalonikh-anw-toympa-285000-103,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/7707a168-81e5-490b-a24b-64842ee110a8/thessalonikh-anw-toympa-250000-114,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/77d80184-d8a7-4c23-b456-9679478185d6/thessalonikh-kentro-122000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/855d2af4-ed27-4e77-8314-f8cc993fd575/thessalonikh-anw-polh-95000-28,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/90b8986f-7216-4362-a80d-d102a819f8b7/thermh-245000-125,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/a72411a3-677d-4a66-ba8a-644cfb0fab75/thessalonikh-ntepw-700000-220,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/a81aac06-36b9-4f7e-87b1-0e9bd2ff223f/stayroypolh-400000-130,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-08,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14422,http 410
+2026-12-08,aki-nito.gr,https://aki-nito.gr/el/property/5069,http 404
+2026-12-08,grekodom.gr,https://www.grekodom.gr/realtyobject/33466-poleitai-epiheirisi-1200-m2-stin-kerkur,http 404
+2026-12-08,eightrealestate.gr,https://www.eightrealestate.gr/property/3635,http 404
+2026-12-08,greenandgrey.gr,https://www.greenandgrey.gr/property/3008,http 410
+2026-12-08,greenandgrey.gr,https://www.greenandgrey.gr/property/3430,http 410
+2026-12-08,greenandgrey.gr,https://www.greenandgrey.gr/property/3052,http 410
+2026-12-08,gandjrealestate.gr,https://www.gandjrealestate.gr/property/1318,http 404
+2026-12-08,gandjrealestate.gr,https://www.gandjrealestate.gr/property/1319,http 404
+2026-12-08,gandjrealestate.gr,https://www.gandjrealestate.gr/property/1320,http 404
+2026-12-08,mproperties.gr,https://www.mproperties.gr/property/7313,http 410
+2026-12-08,mproperties.gr,https://www.mproperties.gr/property/8031,http 410
+2026-12-08,mesitiko-filon.gr,https://www.mesitiko-filon.gr/property/567?language=bg,http 410
+2026-12-08,mesitiko-filon.gr,https://www.mesitiko-filon.gr/property/567?language=ru,http 410
+2026-12-08,mesitiko-filon.gr,https://www.mesitiko-filon.gr/print/567,http 410
+2026-12-08,nore.gr,https://nore.gr/property/21348,http 410
+2026-12-08,nore.gr,https://nore.gr/property/21349,http 410
+2026-12-08,nore.gr,https://nore.gr/property/21350,http 410
+2026-12-08,nore.gr,https://nore.gr/property/21351,http 410
+2026-12-08,nore.gr,https://nore.gr/property/21352,http 410
+2026-12-08,thehacienda.gr,https://www.thehacienda.gr/property/7365,http 410
+2026-12-08,realestatepoint.gr,https://index.cy/sale/9773636-2-bedroom-apartment-for-sale-in-agia-triada-limassol-district/,http 404
+2026-12-08,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12281,http 410
+2026-12-08,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12277,http 410
+2026-12-08,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12261,http 410
+2026-12-08,villaingr.com,https://www.villaingr.com/property/7185,http 410
+2026-12-08,mesitiki.gr,https://mesitiki.gr/property/8514,http 410
+2026-12-08,citybuild.gr,https://www.citybuild.gr/property/2387,http 410
+2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/485542,sold / not available
+2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/445906,sold / not available
+2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/546733,sold / not available
+2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/538113,sold / not available
+2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/413975,sold / not available
+2026-12-08,goldenhome.gr,https://goldenhome.gr/property/view/546752,sold / not available
