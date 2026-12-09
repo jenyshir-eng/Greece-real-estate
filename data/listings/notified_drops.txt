@@ -26,6 +26,8 @@ https://diamanti.realestate/property/6630	199000
 https://diamanti.realestate/property/6710	355000
 https://diamanti.realestate/property/6723	335000
 https://diamanti.realestate/property/6727	127000
+https://diamondgroup5.com/el/property-details/31577	95000
+https://domisisproperties.gr/property/3017	52000
 https://domisisproperties.gr/property/3019	98000
 https://edmaestate.gr/property.php?id=1744	100000
 https://eliteps.gr/el/property/12771	118000
@@ -62,6 +64,7 @@ https://mesitiki.net/el/property/3086	305000
 https://monopoly.com.gr/el/property/97445	70000
 https://monopoly.com.gr/el/property/97445	72000
 https://monopoly.com.gr/el/property/98282	125000
+https://monopoly.com.gr/el/property/mc6774	125000
 https://nore.gr/property/20496	70000
 https://nore.gr/property/20496	72000
 https://nore.gr/property/20852	59000
@@ -98,6 +101,7 @@ https://www.best-house.gr/akinito/484-gkarsoniera-55tm-a7562	56000
 https://www.best-house.gr/akinito/501-garsoniera-40tm-l7577	48000
 https://www.best-house.gr/akinito/502-diamerisma-67tm-z7579	85000
 https://www.best-house.gr/akinito/502-diamerisma-67tm-z7579	90000
+https://www.bitsimis-real-homes.gr/property/2695	95000
 https://www.bluestonerealty.gr/el/akinito/17338870	240000
 https://www.casa-dk.gr/property/777	105000
 https://www.citybuild.gr/property/2190	160000
@@ -154,6 +158,7 @@ https://www.ikima.gr/el/properties/2718010	124000
 https://www.ikima.gr/el/properties/2718014	124000
 https://www.istosproperties.com/el/properties/2519358	97000
 https://www.keramidogatosrealestate.gr/el/properties/2321772	180000
+https://www.keramidogatosrealestate.gr/el/properties/2540855	80000
 https://www.keramidogatosrealestate.gr/el/properties/2596955	95000
 https://www.keyland.gr/property/5997	90000
 https://www.ktimatoependitiki.gr//faliro%2Dthessalonikis-diamerisma-pros%2Dpolisi_%CE%A4%2D1288.html	85000
@@ -208,6 +213,7 @@ https://www.pazartzis.gr/property/1467	90000
 https://www.pro-capital.gr/property/6267	110000
 https://www.pro-capital.gr/property/6267	93000
 https://www.progresorealestate.gr/property/5206	130000
+https://www.progresorealestate.gr/property/5613	70000
 https://www.rbproperties.gr/property/521	69000
 https://www.realestateprofessionals.gr/property/1086	98000
 https://www.remax-today.eu/property/21925/Gkarsoniera-Michaniona	90000
@@ -301,6 +307,7 @@ https://www.thessaloniki-realestate.gr/property/%cf%83%cf%84%ce%bf%cf%8d%ce%bd%c
 https://www.thesskatoikia.gr/property/1101	126000
 https://www.thesskatoikia.gr/property/1105	95000
 https://www.tospitimou.gr/akinito/21056675	84000
+https://www.viestate.gr/el/akinito/21065810	112000
 https://www.viestate.gr/el/akinito/21305608	375000
 https://www.villaingr.com/property/7464	320000
 https://www.xe.gr/property/d/poliseis-katoikion/10e95036-4194-461a-a6ca-3e13b8c8c2f6/thessalonikh-xhrokrhnh-75000-46	69000
