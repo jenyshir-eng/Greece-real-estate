@@ -8159,3 +8159,41 @@ date,source_domain,url,reason
 2026-12-09,connectionrealestate.gr,https://www.connectionrealestate.gr/property/509,http 410
 2026-12-09,skproperties4u.gr,https://skproperties4u.gr/el/akinito/19716379,http 404
 2026-12-09,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/4146,http 410
+2026-12-09,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/acropolis-view-apartment-for-sale-in-athens-city-center-id-a4-5999,left the sitemap
+2026-12-09,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/fd5cce6a-a3ab-46ed-9d1a-2685672ca2ca/aigina-297500-3500,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-09,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/00614c31-ea95-4675-8f16-c46eab01bf20/glyfada-anw-glyfada-1151735-136,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-09,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/012978b1-dbf5-4a87-8498-92fc30f0a420/vrilhssia-kentro-440000-111,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-09,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/01e88a3f-c043-4c4b-8b98-2ea6323f2648/vyrwnas-zwodochos-phgh-195000-143,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-09,impr.gr,https://www.impr.gr/property/2601,http 410
+2026-12-09,magnaestate.gr,https://www.magnaestate.gr/property/2625,http 410
+2026-12-09,magnaestate.gr,https://www.magnaestate.gr/property/2164?language=gr,sold / not available
+2026-12-09,magnaestate.gr,https://www.magnaestate.gr/property/2164?language=en,sold / not available
+2026-12-09,magnaestate.gr,https://www.magnaestate.gr/property/2165,sold / not available
+2026-12-09,magnaestate.gr,https://www.magnaestate.gr/property/2170?language=gr,sold / not available
+2026-12-09,magnaestate.gr,https://www.magnaestate.gr/property/2170?language=en,sold / not available
+2026-12-09,lionrealestate.gr,https://www.lionrealestate.gr/property/11037,http 410
+2026-12-09,lionrealestate.gr,https://www.lionrealestate.gr/property/11038,http 410
+2026-12-09,lionrealestate.gr,https://www.lionrealestate.gr/property/12033,http 410
+2026-12-09,lionrealestate.gr,https://www.lionrealestate.gr/property/11985,http 410
+2026-12-09,lionrealestate.gr,https://www.lionrealestate.gr/property/12003,http 410
+2026-12-09,lionrealestate.gr,https://www.lionrealestate.gr/property/11036,http 410
+2026-12-09,metroland.gr,https://metroland.gr/property/548551,http 410
+2026-12-09,tsrealestate.gr,https://tsrealestate.gr/el/property/16491,http 404
+2026-12-09,tsrealestate.gr,https://tsrealestate.gr/el/property/16490,http 404
+2026-12-09,tsrealestate.gr,https://tsrealestate.gr/el/property/16489,http 404
+2026-12-09,tsrealestate.gr,https://tsrealestate.gr/el/property/16486,http 404
+2026-12-09,tsrealestate.gr,https://tsrealestate.gr/el/property/16521,http 404
+2026-12-09,tsrealestate.gr,https://tsrealestate.gr/el/property/16553,http 404
+2026-12-09,ellika.gr,https://www.ellika.gr/el/katoikia/kentro-athinas/mets-mezoneta-170tm-enoikiazetai,redirects to https://www.ellika.gr/el/epikoinonia
+2026-12-09,stratton.gr,https://www.stratton.gr/property/3813,http 404
+2026-12-09,realestateone.gr,https://realestateone.gr/el/property/1552016,redirects to https://realestateone.gr/el/404
+2026-12-09,realestateone.gr,https://realestateone.gr/el/property/1552979,redirects to https://realestateone.gr/el/404
+2026-12-09,grekodom.com,https://www.grekodom.com/realtyobject/12029-for-sale-detached-house-312-m2-on-the-e,http 404
+2026-12-09,grekodom.com,https://www.grekodom.com/realtyobject/12032-for-sale-flat-80-m2-on-the-euboea-islan,http 404
+2026-12-09,invistarealestate.gr,https://www.invistarealestate.gr/el-GR/id/26668/__(pros-enikiasi)-katikia-diamerisma-anatoliki-attiki-boila/estate.html,redirects to https://www.invistarealestate.gr/
+2026-12-09,re1.gr,https://www.re1.gr/property/57870/anakalypste-to-katastima-88-tm-stin-antigonidon-thessaloniki-poleitai,http 404
+2026-12-09,goldenhome.gr,https://goldenhome.gr/property/view/544369,sold / not available
+2026-12-09,goldenhome.gr,https://goldenhome.gr/property/view/546668,sold / not available
+2026-12-09,goldenhome.gr,https://goldenhome.gr/property/view/539059,sold / not available
+2026-12-09,goldenhome.gr,https://goldenhome.gr/property/view/285312,sold / not available
+2026-12-09,goldenhome.gr,https://goldenhome.gr/property/view/503869,sold / not available
