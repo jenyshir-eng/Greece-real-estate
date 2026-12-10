@@ -8347,3 +8347,29 @@ date,source_domain,url,reason
 2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/530550,sold / not available
 2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/492949,sold / not available
 2026-12-10,luxliving.gr,https://www.luxliving.gr/property/1789,http 404
+2026-12-10,intrum.gr,https://marketplace.intrum.gr/listings/1797,left the servicer marketplace
+2026-12-10,intrum.gr,https://marketplace.intrum.gr/listings/2385,left the servicer marketplace
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/1460e952-8bfa-4021-84c4-cbdbbed54b12/palaio-falhro-kentro-340000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/151d5692-5782-4e0e-a4a8-76388184869e/chalandri-pathma-430000-107,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/15616552-9cd0-4114-a56a-408f3a326635/athhna-plateia-attikhs-90000-62,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/1755b23b-6e91-46da-8955-27de018c8813/maroysi-neo-terma-140000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/189f265b-9637-488a-86b3-b87e8ea71b3f/athhna-nea-kypselh-122000-55,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/18d57ebb-97cd-4383-a0fb-6e5c54601c55/athhna-exarcheia-480000-190,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,ependytiki.gr,https://www.ependytiki.gr/property/27923,http 410
+2026-12-10,ependytiki.gr,https://www.ependytiki.gr/property/27868,http 410
+2026-12-10,buy2greece.com,https://www.buy2greece.com/properties/1609712-plot-of-land-for-sale-lichada-2-000-sq-m-140-000-2329377,http 404
+2026-12-10,buy2greece.com,https://www.buy2greece.com/properties/1612816-villa-for-sale-ermioni-341-sq-m-2-500-000-1612816,http 404
+2026-12-10,magnaestate.gr,https://www.magnaestate.gr/property/2191,sold / not available
+2026-12-10,magnaestate.gr,https://www.magnaestate.gr/property/2185,sold / not available
+2026-12-10,attikahome.com,https://attikahome.com/property.php?id=920,http 410
+2026-12-10,attikahome.com,https://attikahome.com/property.php?id=1465,http 410
+2026-12-10,rep.gr,https://www.rep.gr/property/12869,http 410
+2026-12-10,lionrealestate.gr,https://www.lionrealestate.gr/property/10328,http 410
+2026-12-10,metroland.gr,https://metroland.gr/property/548593,http 410
+2026-12-10,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-agia-paraskeyi-1509585,http 404
+2026-12-10,planethomes.gr,https://www.planethomes.gr/akinito/46598-2/,http 404
+2026-12-10,invistarealestate.gr,https://www.invistarealestate.gr/el-GR/id/26867/__(pros-enikiasi)-epaggelmatikos-choros-grafio-athina-notia-glifada/estate.html,redirects to https://www.invistarealestate.gr/
+2026-12-10,re1.gr,https://www.re1.gr/property/69498/poleitai-diamerisma-triari-87tm-messinia-dimos-kalamatas-bargiamaga,http 404
+2026-12-10,charokopos.gr,https://www.charokopos.gr/property/1133/Mezoneta-Neo%20Psuchiko,http 410
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/530984,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/489278,sold / not available
