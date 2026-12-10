@@ -10522,3 +10522,50 @@ date,source_domain,url,reason
 2026-12-10,citybuild.gr,https://www.citybuild.gr/property/2251,http 410
 2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/544299,sold / not available
 2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/300410,sold / not available
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/91b1f039-c270-475f-9571-2ca02ddc9c2e/pylaia-1400-125,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/b4541f75-1de1-405b-bde4-b826ce2c25a9/thessalonikh-pylaia-1100-235,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/bc518b34-079b-45b7-a8d1-c4210449df3d/thessalonikh-falhro-900-114,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/d21666df-54d2-47ad-b609-0d15752d451b/pylaia-10000-1263,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/fdb09b30-a113-4eb5-906f-5dd5f851c037/thessalonikh-kentro-2500-250,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0152089d-d508-4255-8906-8a320218047d/thessalonikh-analhpsh-590-65,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/04599727-291e-4233-8344-e4875d89ca8b/thessalonikh-kentro-470-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/078f4c5c-393c-48b1-959a-0a5604c024e3/thessalonikh-kentro-600-20,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/081aec28-c5f0-4314-9105-558d3f1aa805/thessalonikh-kentro-700-40,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0b041cee-9e3e-4ae0-9329-03ccdfd10929/thessalonikh-ntepw-700-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0fdb4136-4e55-47b3-a651-35f1ffaccbdb/eyosmos-490-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/10223810-9e8b-4698-8750-4f716a5ed844/thessalonikh-40-ekklhsies-400-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-10,four-walls.gr,https://four-walls.gr/properties/1994900,http 404
+2026-12-10,eliteps.gr,https://eliteps.gr/el/property/12866,http 404
+2026-12-10,eliteps.gr,https://eliteps.gr/sq/property/12866,http 404
+2026-12-10,mesitiki.net,https://mesitiki.net/el/property/2980,http 404
+2026-12-10,maddrealestate.gr,https://www.maddrealestate.gr/property/1094,http 410
+2026-12-10,monopoly.com.gr,https://monopoly.com.gr/el/property/6779,http 404
+2026-12-10,monopoly.com.gr,https://monopoly.com.gr/el/property/6606,http 404
+2026-12-10,monopoly.com.gr,https://monopoly.com.gr/el/property/6842,http 404
+2026-12-10,g-mas.gr,https://www.g-mas.gr/el/akinita/thessaloniki-diamerisma-1247/,http 404
+2026-12-10,g-mas.gr,https://www.g-mas.gr/el/akinita/thessaloniki-diamerisma-mezoneta-847/,http 404
+2026-12-10,ademisrealestate.gr,https://www.ademisrealestate.gr/property/575,http 410
+2026-12-10,abitazione.gr,https://www.abitazione.gr/property/2621,http 410
+2026-12-10,thessaloniki-realestate.gr,https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%cf%87%ce%b1%cf%81%ce%b9%ce%bb%ce%ac%ce%bf%cf%85-1-24413/,http 404
+2026-12-10,elegancerealestate.gr,https://www.elegancerealestate.gr/property/3013,http 410
+2026-12-10,thessalonikirealestate.gr,https://www.thessaloniki-realestate.gr/en/property/flatlet-harilaou-1-24413/,http 404
+2026-12-10,thessalonikirealestate.gr,https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%cf%87%ce%b1%cf%81%ce%b9%ce%bb%ce%ac%ce%bf%cf%85-1-24413/,http 404
+2026-12-10,enterhome.com.gr,https://enterhome.com.gr/property/1381,http 410
+2026-12-10,mproperties.gr,https://www.mproperties.gr/property/7972,http 404
+2026-12-10,mproperties.gr,https://www.mproperties.gr/property/8005,http 410
+2026-12-10,georgakos.com,https://www.georgakos.com/property/40944,http 410
+2026-12-10,papastefanou.gr,https://www.papastefanou.gr/property/4651,http 410
+2026-12-10,nore.gr,https://nore.gr/property/21301,http 410
+2026-12-10,pro-capital.gr,https://www.pro-capital.gr/property/6849,http 404
+2026-12-10,pro-capital.gr,https://www.pro-capital.gr/property/6851,http 404
+2026-12-10,gougleri.eu,https://gougleri.eu/property/631,http 410
+2026-12-10,gougleri.eu,https://gougleri.eu/property/680,http 410
+2026-12-10,thehacienda.gr,https://www.thehacienda.gr/property/7528,http 410
+2026-12-10,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12378,http 410
+2026-12-10,rethess.com,https://rethess.com/property/963,http 410
+2026-12-10,citybuild.gr,https://www.citybuild.gr/property/2394,http 410
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/287460,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/544851,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/496287,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/530503,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/452105,sold / not available
