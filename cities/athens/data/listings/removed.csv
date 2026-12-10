@@ -8298,3 +8298,52 @@ date,source_domain,url,reason
 2026-12-10,re1.gr,https://www.re1.gr/property/68848/poleitai-diamerisma-triari-85tm-messinia-dimos-kalamatas-bargiamaga,http 404
 2026-12-10,re1.gr,https://www.re1.gr/property/68851/poleitai-diamerisma-triari-79tm-messinia-dimos-kalamatas-bargiamaga,http 404
 2026-12-10,re1.gr,https://www.re1.gr/property/69425/poleitai-diamerisma-dyari-55tm-messinia-dimos-kalamatas-bargiamaga,http 404
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/11517eb8-e83e-412b-be90-ac6ee4bdab9d/nea-iwnia-alsoypolh-175000-95,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/11a7cf8a-0ea4-4611-84c6-7006991805cd/glyfada-paniwnia-1000000-127,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/128ab2b9-dc9a-4a29-ac81-ee3ba157625d/kallithea-ote-119000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/12d6a937-f7e2-416b-b726-f849cc221393/gerakas-garghttos-i-315000-85,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/13355fe0-88f8-423d-b546-36ed00542f20/palaio-falhro-trokantero-665000-143,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/139e5a3e-ae0b-4d48-a901-d0092320f01d/acharnes-lathea-220000-141,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/13dd7456-52d7-4206-8357-578504f64659/nikaia-mhtropolh-200000-150,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-10,magnaestate.gr,https://www.magnaestate.gr/property/2706,http 410
+2026-12-10,magnaestate.gr,https://www.magnaestate.gr/property/2599,http 410
+2026-12-10,tsrealestate.gr,https://tsrealestate.gr/el/property/16546,http 404
+2026-12-10,tsrealestate.gr,https://tsrealestate.gr/el/property/16562,http 404
+2026-12-10,tsrealestate.gr,https://tsrealestate.gr/el/property/16449,http 404
+2026-12-10,tsrealestate.gr,https://tsrealestate.gr/el/property/16448,http 404
+2026-12-10,tsrealestate.gr,https://tsrealestate.gr/el/property/16447,http 404
+2026-12-10,tsrealestate.gr,https://tsrealestate.gr/el/property/16248,http 404
+2026-12-10,attikahome.com,https://attikahome.com/property.php?id=1457,http 410
+2026-12-10,attikahome.com,https://attikahome.com/property.php?id=1419,http 410
+2026-12-10,attikahome.com,https://attikahome.com/property.php?id=1450,http 410
+2026-12-10,attikahome.com,https://attikahome.com/property.php?id=1429,http 410
+2026-12-10,attikahome.com,https://attikahome.com/property.php?id=1320,http 410
+2026-12-10,realestateone.gr,https://realestateone.gr/el/property/1556372,redirects to https://realestateone.gr/el/404
+2026-12-10,realestateone.gr,https://realestateone.gr/el/property/1556380,redirects to https://realestateone.gr/el/404
+2026-12-10,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-agia-paraskeyi-1509596,http 404
+2026-12-10,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-agia-paraskeyi-1509594,http 404
+2026-12-10,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-agia-paraskeyi-1509593,http 404
+2026-12-10,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-agia-paraskeyi-1509592,http 404
+2026-12-10,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-agia-paraskeyi-1509591,http 404
+2026-12-10,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-agia-paraskeyi-1509590,http 404
+2026-12-10,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-agia-paraskeyi-1509589,http 404
+2026-12-10,ktirioact.gr,https://www.ktirioact.gr/property/13187,http 410
+2026-12-10,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%cf%83%cf%84%ce%b7%ce%bd-%ce%b1%ce%bd%ce%ac%ce%b2%cf%85%cf%83%cf%83%ce%bf-%ce%bc%ce%b1%ce%bd978/,http 404
+2026-12-10,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=444f7cd6-f779-44b6-b194-5113185638be,redirects to https://bee-realestate.gr/errorPage
+2026-12-10,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2369,http 410
+2026-12-10,planethomes.gr,https://www.planethomes.gr/akinito/40930-2/,http 404
+2026-12-10,planethomes.gr,https://www.planethomes.gr/akinito/39352-2/,http 404
+2026-12-10,intercasa.gr,https://intercasa.gr/property/5843,http 410
+2026-12-10,grekodom.com,https://www.grekodom.com/realtyobject/24826-for-sale-land-5300-m2-in-corfu,http 404
+2026-12-10,grekodom.com,https://www.grekodom.com/realtyobject/26946-for-sale-land-6000-m2-in-corfu,http 404
+2026-12-10,grekodom.com,https://www.grekodom.com/realtyobject/9975-for-sale-maisonette-220-m2-in-athens,http 404
+2026-12-10,re1.gr,https://www.re1.gr/property/60741/efryxoro-diamerisma-54-tm-me-anakainisi-to-2026-konta-se-sygoinonies,http 404
+2026-12-10,re1.gr,https://www.re1.gr/property/60736/poleitai-mezoneta-130-tm-stin-kassandra-konta-se-paralia-kai-fysi,http 404
+2026-12-10,re1.gr,https://www.re1.gr/property/60735/efryxoro-diamerisma-73-tm-sti-sykies-konta-ston-iero-nao-agiou-dimitriou,http 404
+2026-12-10,re1.gr,https://www.re1.gr/property/60737/poleitai-diamerisma-74-tm-stin-ano-touba-konta-se-sygoinonies,http 404
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/518267,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/364920,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/516766,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/530550,sold / not available
+2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/492949,sold / not available
+2026-12-10,luxliving.gr,https://www.luxliving.gr/property/1789,http 404
