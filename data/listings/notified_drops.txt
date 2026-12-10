@@ -30,6 +30,7 @@ https://diamondgroup5.com/el/property-details/31577	95000
 https://domisisproperties.gr/property/3017	52000
 https://domisisproperties.gr/property/3019	98000
 https://edmaestate.gr/property.php?id=1744	100000
+https://edmaestate.gr/property.php?id=1764	100000
 https://eliteps.gr/el/property/12771	118000
 https://georgiadourealestate.gr/property/973	106000
 https://gougleri.eu/property/693	70000
@@ -117,6 +118,7 @@ https://www.domino-estate.gr/property/7951	215000
 https://www.domino-estate.gr/property/8141	89500
 https://www.domino-estate.gr/property/8246	270000
 https://www.domino-estate.gr/property/8313	188000
+https://www.domino-estate.gr/property/8319	69000
 https://www.domino-estate.gr/property/8356	97000
 https://www.domino-estate.gr/property/8361	120000
 https://www.eightrealestate.gr/property/3379	70000
@@ -297,8 +299,10 @@ https://www.spitogatos.gr/aggelia/1121247125	99000
 https://www.spitogatos.gr/aggelia/1121251616	140000
 https://www.spitogatos.gr/aggelia/1121256011	146000
 https://www.spitogatos.gr/aggelia/1121257341	85000
+https://www.spitogatos.gr/aggelia/1121271641	90000
 https://www.spitogatos.gr/aggelia/1121272032	105000
 https://www.spitogatos.gr/aggelia/1121283371	300000
+https://www.spitogatos.gr/aggelia/1121309160	85000
 https://www.spitogatos.gr/aggelia/1121332275	100000
 https://www.spitogatos.gr/aggelia/1121332317	102000
 https://www.spitogatos.gr/aggelia/1121339655	300000
@@ -312,6 +316,7 @@ https://www.thesskatoikia.gr/property/1105	95000
 https://www.tospitimou.gr/akinito/21056675	84000
 https://www.viestate.gr/el/akinito/21065810	112000
 https://www.viestate.gr/el/akinito/21305608	375000
+https://www.viestate.gr/el/akinito/21333329	112000
 https://www.villaingr.com/property/7464	320000
 https://www.xe.gr/property/d/poliseis-katoikion/10e95036-4194-461a-a6ca-3e13b8c8c2f6/thessalonikh-xhrokrhnh-75000-46	69000
 https://www.xe.gr/property/d/poliseis-katoikion/1f06c2fd-bd53-41d0-9398-17c4de2167cb/thessalonikh-analhpsh-99000-40	85000
