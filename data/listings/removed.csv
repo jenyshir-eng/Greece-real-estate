@@ -10569,3 +10569,55 @@ date,source_domain,url,reason
 2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/496287,sold / not available
 2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/530503,sold / not available
 2026-12-10,goldenhome.gr,https://goldenhome.gr/property/view/452105,sold / not available
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1308839e-b58c-4b7f-be0d-cbe5a6986658/thessalonikh-anw-toympa-520-57,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/13633359-88ed-4b04-ace4-351eb38a0ab2/thessalonikh-kentro-470-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1dd2dce4-9343-4569-908f-927c824c5c5d/pylaia-1100-200,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1f6e9831-5d65-489b-a4f8-e0c697ee8c68/thessalonikh-kentro-700-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2c1b079f-dd64-486b-abf5-61c4749b0fea/kavala-500-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/308a18a5-b3aa-48b6-9fe5-89a7d4d4587c/pylaia-1100-200,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/35bc8959-7474-4c37-a95e-9e4b40fb0eeb/thessalonikh-kentro-1000-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/35f5e4ab-33cf-4bda-b1d2-00e16d941b2e/kalamaria-750-112,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/3936d519-7d9e-4bfd-ae98-6f9b1c5f307e/pylaia-1100-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/39f66658-451c-47ed-9e17-d4e5ceef990f/peraia-550-54,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/3adc53ee-42f4-4b7c-b986-1fe094449ee3/peraia-850-120,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/402df400-948d-4aa9-ade5-f268fac5509f/thessalonikh-anw-polh-250-20,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/4b0c6bb7-4c24-4e20-acb6-afbc3cd67038/thessalonikh-papafeio-650-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/558869a9-bef6-4112-a2bd-5712f75aaccf/pylaia-1300-126,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-11,four-walls.gr,https://four-walls.gr/en/properties/1994900,http 404
+2026-12-11,best-house.gr,https://www.best-house.gr/akinito/509-diamerisma-80tm-l7586,http 404
+2026-12-11,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/123293,http 404
+2026-12-11,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122524,http 404
+2026-12-11,bee-one.gr,https://bee-realestate.gr/property?lang=el&id=444f7cd6-f779-44b6-b194-5113185638be,redirects to https://bee-realestate.gr/errorPage
+2026-12-11,bee-panoramic.gr,https://bee-realestate.gr/property?lang=el&id=444f7cd6-f779-44b6-b194-5113185638be,redirects to https://bee-realestate.gr/errorPage
+2026-12-11,aki-nito.gr,https://aki-nito.gr/el/property/4811,http 404
+2026-12-11,akinita-kosmidis.gr,https://www.akinita-kosmidis.gr/property/625,http 410
+2026-12-11,akinita-kosmidis.gr,https://www.akinita-kosmidis.gr/property/674,http 404
+2026-12-11,grekodom.gr,https://www.grekodom.gr/realtyobject/37298-poleitai-mezoneta-300-m2-stin-athina,http 404
+2026-12-11,grekodom.gr,https://www.grekodom.gr/realtyobject/36599-poleitai-gi-780-m2-stin-pieria,http 404
+2026-12-11,rewize.com,https://rewize.com/akinito/8022,sold / not available
+2026-12-11,rewize.com,https://rewize.com/akinito/8139,sold / not available
+2026-12-11,rewize.com,https://rewize.com/akinito/4792,sold / not available
+2026-12-11,rewize.com,https://rewize.com/akinito/8011,sold / not available
+2026-12-11,libra-properties.gr,https://libra-properties.gr/property/942,http 410
+2026-12-11,mproperties.gr,https://www.mproperties.gr/property/7968,http 410
+2026-12-11,eightrealestate.gr,https://www.eightrealestate.gr/property/4012,http 404
+2026-12-11,georgakos.com,https://www.georgakos.com/property/39979,http 410
+2026-12-11,magdalinos.gr,https://www.magdalinos.gr/property/4599,http 404
+2026-12-11,magdalinos.gr,https://www.magdalinos.gr/property/3856,http 404
+2026-12-11,smarthousegreece.gr,https://www.smarthousegreece.gr/property/1378,http 404
+2026-12-11,pro-capital.gr,https://www.pro-capital.gr/property/6187,http 404
+2026-12-11,thehacienda.gr,https://www.thehacienda.gr/property/7659,http 404
+2026-12-11,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12280,http 410
+2026-12-11,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12279,http 410
+2026-12-11,ependisis-akiniton.gr,https://www.ependisis-akiniton.gr/property/1313,http 410
+2026-12-11,oikia-thess.gr,https://www.oikia-thess.gr/property/1143,http 410
+2026-12-11,skoreal.gr,https://skoreal.gr/property/20366,http 410
+2026-12-11,skoreal.gr,https://skoreal.gr/property/21447,http 410
+2026-12-11,skoreal.gr,https://skoreal.gr/property/23335,http 410
+2026-12-11,skoreal.gr,https://skoreal.gr/property/17373,http 410
+2026-12-11,skoreal.gr,https://skoreal.gr/property/23337,http 410
+2026-12-11,skoreal.gr,https://skoreal.gr/property/21101,http 410
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/508886,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/546668,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/493871,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/350192,sold / not available
