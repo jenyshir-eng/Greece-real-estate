@@ -8449,3 +8449,67 @@ date,source_domain,url,reason
 2026-12-11,re1.gr,https://www.re1.gr/property/51286/poleitai-oikopedo-idaniko-gia-katoikia-i-ependysi-perdika-thesprotias,http 404
 2026-12-11,re1.gr,https://www.re1.gr/property/54637/poleitai-diamerisma-triari-58tm-thesprotia-dimos-igoumenitsis-syvota,http 404
 2026-12-11,homezyrealestate.gr,https://homezyrealestate.gr/el/akinito/21206882,http 404
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/231f92fa-1ac7-4d6d-bc38-0a2709e07799/kallithea-charokopoy-200000-96,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2435256d-d9cc-45cd-83fb-90df257dd45e/palaio-falhro-plateia-ntavarh-368000-110,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/252d5c43-4c73-4796-9b56-4e4b5a98d8e1/hlioypolh-katw-hlioypolh-165000-69,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/257eb1ff-87ee-4cdb-95d3-e85ea12dec51/athhna-kypselh-95000-55,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/259eb32f-3361-4929-87e6-6f271234a72c/voyla-katw-voyla-750000-133,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/263090d7-0a02-4a98-afa4-e43f90bd5597/athhna-treis-gefyres-125000-95,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/27b8ad9a-a330-4d8d-bd95-c4cda5751794/nea-erythraia-kastri-1500000-580,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/28a94757-8dc6-4062-84ce-8b9c803e5d6b/dafnh-attikhs-oria-ymhttoy-305000-77,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/28d7553d-5cbc-48c3-ac5b-f33a8769ef04/kallithea-charokopoy-205000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2a0b9b84-f630-4777-9d02-b4c1733fb22d/neo-psychiko-plateia-eleytherias-195000-82,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,connectproperty.gr,https://www.connectproperty.gr/property/676,http 410
+2026-12-11,brokerhouse.gr,https://www.brokerhouse.gr/property/7627,http 410
+2026-12-11,brokerhouse.gr,https://www.brokerhouse.gr/property/7506,http 410
+2026-12-11,magnaestate.gr,https://www.magnaestate.gr/property/2666,http 404
+2026-12-11,magnaestate.gr,https://www.magnaestate.gr/property/2186,sold / not available
+2026-12-11,magnaestate.gr,https://www.magnaestate.gr/property/2178,sold / not available
+2026-12-11,magnaestate.gr,https://www.magnaestate.gr/property/2164,sold / not available
+2026-12-11,magnaestate.gr,https://www.magnaestate.gr/property/2191?language=gr,sold / not available
+2026-12-11,magnaestate.gr,https://www.magnaestate.gr/property/2191?language=en,sold / not available
+2026-12-11,magnaestate.gr,https://www.magnaestate.gr/property/2170,sold / not available
+2026-12-11,politia.com.gr,https://politia.com.gr/property/11076,http 410
+2026-12-11,politia.com.gr,https://politia.com.gr/property/11077,http 410
+2026-12-11,remax-fb.gr,https://remax-fb.gr/property/5045,http 410
+2026-12-11,remax-fb.gr,https://remax-fb.gr/property/6375,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12849,http 410
+2026-12-11,infinityproperty.gr,https://www.infinityproperty.gr/property/for-rent-office-athens-north-marousi-1200-%e3%8e%a1-e-30000/5343/,http 404
+2026-12-11,leondoradoinvestments.com,https://www.leondoradoinvestments.com/property/1417,http 410
+2026-12-11,lionrealestate.gr,https://www.lionrealestate.gr/property/12129,http 410
+2026-12-11,lionrealestate.gr,https://www.lionrealestate.gr/property/11834,http 404
+2026-12-11,tsrealestate.gr,https://tsrealestate.gr/el/property/16272,http 404
+2026-12-11,tsrealestate.gr,https://tsrealestate.gr/el/property/16260,http 404
+2026-12-11,realestateone.gr,https://realestateone.gr/el/property/1552831,redirects to https://realestateone.gr/el/404
+2026-12-11,realestateone.gr,https://realestateone.gr/el/property/1552452,redirects to https://realestateone.gr/el/404
+2026-12-11,dedesrealestate.gr,https://dedesrealestates.gr/akinito/monokatoikia-190t-m-korinthos/,http 404
+2026-12-11,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19291,http 410
+2026-12-11,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19276,http 410
+2026-12-11,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19282,http 410
+2026-12-11,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19280,http 410
+2026-12-11,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19278,http 410
+2026-12-11,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19277,http 410
+2026-12-11,planethomes.gr,https://www.planethomes.gr/akinito/45790-2/,http 404
+2026-12-11,planethomes.gr,https://www.planethomes.gr/akinito/51127-2/,http 404
+2026-12-11,planethomes.gr,https://www.planethomes.gr/akinito/46779-2/,http 404
+2026-12-11,planethomes.gr,https://www.planethomes.gr/akinito/51125-2/,http 404
+2026-12-11,akinitalachanas.gr,https://akinitalachanas.gr/property/4824?language=bg,http 410
+2026-12-11,akinitalachanas.gr,https://akinitalachanas.gr/property/4824?language=ru,http 410
+2026-12-11,akinitalachanas.gr,https://akinitalachanas.gr/print/4824,http 410
+2026-12-11,akinitalachanas.gr,https://akinitalachanas.gr/property/4824,http 410
+2026-12-11,grekodom.com,https://www.grekodom.com/realtyobject/9102-for-sale-flat-130-m2-on-the-euboea-islan,http 404
+2026-12-11,neon-realestate.gr,https://neon-realestate.gr/property/2707888-diamerisma-pros-enoikiasi-gkazi-metaxourgeio-votanikos-70-t-m-e700-2/,http 404
+2026-12-11,neon-realestate.gr,https://neon-realestate.gr/property/2565834-diamerisma-pros-enoikiasi-palaio-faliro-35-t-m-e450/,http 404
+2026-12-11,neon-realestate.gr,https://neon-realestate.gr/property/2345230-mezoneta-pros-enoikiasi-dafni-120-t-m-e1-200/,http 404
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/526186,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/546282,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/537064,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/547263,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/544172,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/547947,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/539100,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/445563,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/546233,sold / not available
+2026-12-11,horizonrealestate.gr,https://horizonrealestate.gr/buy/136-kalogreza-oikopedo-300-m,http 404
+2026-12-11,horizonrealestate.gr,https://horizonrealestate.gr/buy/151-kalogreza-diamerisma-67-t-m,http 404
+2026-12-11,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-3-%cf%85%cf%80%ce%bd%ce%bf%ce%b4%cf%89%ce%bc%ce%b1%cf%84%ce%af%cf%89%ce%bd-%cf%83%cf%84%ce%bf-%ce%ba%ce%b1%ce%bb%ce%bb%ce%b9%cf%84%ce%ad/1656/,http 404
