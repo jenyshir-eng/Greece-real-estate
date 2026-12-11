@@ -8561,3 +8561,44 @@ date,source_domain,url,reason
 2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/363466,sold / not available
 2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/289405,sold / not available
 2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/423094,sold / not available
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2dbb9534-663c-4079-a95d-92f57919c9f0/zwgrafoy-ilisia-155000-47,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2df40157-424f-4353-a5f8-cc6c15515cca/zwgrafoy-ilisia-271000-64,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2e51b7e1-5f5c-4881-b5b8-5b9132760acf/athhna-plateia-papadiamanth-125000-30,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2e943add-713e-43ab-a43a-6afa6b3f93c0/nikaia-mhtropolh-150000-102,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2f06b8e4-7b23-4217-aa00-5798217f5834/vyrwnas-kareas-488000-144,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/30153418-ae60-49b1-bbd8-a4fd641fb379/metamorfwsh-kanapitsa-50000-25,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-11,rep.gr,https://www.rep.gr/property/12920,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12860,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12860?language=gr,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12059,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12061,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12057,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12869?language=gr,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12869?language=en,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12869?language=fr,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12869?language=de,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/12869?language=se,http 410
+2026-12-11,rep.gr,https://www.rep.gr/property/11319?language=fr,http 410
+2026-12-11,tsrealestate.gr,https://tsrealestate.gr/el/property/16466,http 404
+2026-12-11,lionrealestate.gr,https://www.lionrealestate.gr/property/10379,http 410
+2026-12-11,lionrealestate.gr,https://www.lionrealestate.gr/property/11941,http 410
+2026-12-11,metroland.gr,https://metroland.gr/property/548539,http 410
+2026-12-11,realestateone.gr,https://realestateone.gr/el/property/1552443,redirects to https://realestateone.gr/el/404
+2026-12-11,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19248,http 410
+2026-12-11,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19249,http 410
+2026-12-11,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2481,http 404
+2026-12-11,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2482,http 404
+2026-12-11,intercasa.gr,https://intercasa.gr/property/7134,http 410
+2026-12-11,neon-realestate.gr,https://neon-realestate.gr/property/2656879-diamerisma-pros-enoikiasi-petralona-52-t-m-e700/,http 404
+2026-12-11,neon-realestate.gr,https://neon-realestate.gr/property/1848678-diamerisma-pros-polisi-kallithea-81-t-m-e260-000/,http 404
+2026-12-11,neon-realestate.gr,https://neon-realestate.gr/property/2714068-diamerisma-pros-enoikiasi-ilion-90-t-m-e650/,http 404
+2026-12-11,neon-realestate.gr,https://neon-realestate.gr/property/2637229-diamerisma-pros-polisi-kallithea-82-t-m-e235-000-2/,http 404
+2026-12-11,neon-realestate.gr,https://neon-realestate.gr/property/2420377-diamerisma-pros-polisi-kastella-pasalimani-59-t-m-e118-000/,http 404
+2026-12-11,re1.gr,https://www.re1.gr/property/69488/anakalypste-ti-mezoneta-115-tm-sto-neo-psyxiko,http 404
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/518927,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/547600,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/514223,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/514224,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/533188,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/502747,sold / not available
+2026-12-11,goldenhome.gr,https://goldenhome.gr/property/view/392509,sold / not available
