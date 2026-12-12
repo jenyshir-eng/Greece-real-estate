@@ -8648,3 +8648,25 @@ date,source_domain,url,reason
 2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2108692-diamerisma-pros-enoikiasi-palaio-faliro-90-t-m-e1-250/,http 404
 2026-12-12,vorilasrealestate.gr,https://www.vorilasrealestate.gr/property/1149,http 404
 2026-12-12,leonprimeestates.gr,https://leonprimeestates.gr/property/%cf%86%cf%89%cf%84%ce%b5%ce%b9%ce%bd%cf%8c-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-57%cf%84%ce%bc-%ce%ba%ce%bf%ce%bd%cf%84%ce%ac-%cf%83%cf%84%ce%bf-%ce%b1%cf%81%cf%87%ce%b1%ce%b9/1423/,http 404
+2026-12-12,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/house-for-sale-in-alimos-athens-id-a4-3249,left the sitemap
+2026-12-12,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/three-bedroom-apartment-for-sale-in-athens-center-id-a4-5094,left the sitemap
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3995928a-22a8-4fd5-a82e-8a14fe076a6c/khfisia-profhths-hlias-530000-155,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/39c26373-9781-450c-9a98-78f6d2f8f7f2/athhna-panormoy-165000-65,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3ad56438-5100-44e4-9326-59211146a074/nikaia-agios-iwannhs-chrysostomos-199000-77,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3b1ac6e4-f63a-4b5f-a85f-9c08d47b8e14/nea-makrh-180000-105,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,connectproperty.gr,https://www.connectproperty.gr/property/632,http 410
+2026-12-12,realestateone.gr,https://realestateone.gr/el/property/1556098,redirects to https://realestateone.gr/el/404
+2026-12-12,vmproperties.gr,https://vmproperties.gr/property/86-3261,http 404
+2026-12-12,vmproperties.gr,https://vmproperties.gr/property/87-3446,http 404
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/547093,sold / not available
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/260968,sold / not available
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/541361,sold / not available
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/547135,sold / not available
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/547496,sold / not available
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/547821,sold / not available
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2700078-diamerisma-pros-enoikiasi-agios-ioannis-rentis-85-t-m-e720-2/,http 404
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/1618664-duplex-pros-polisi-tavros-120-t-m-e260-000/,http 404
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2134228-diamerisma-pros-polisi-agios-ioannis-rentis-68-t-m-e140-000/,http 404
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/1812632-diamerisma-pros-polisi-korydallos-122-t-m-e240-000/,http 404
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2719579-diamerisma-pros-enoikiasi-neo-faliro-60-t-m-e700-2/,http 404
+2026-12-12,enterhome.com.gr,https://enterhome.com.gr/property.php?id=1348,http 410
