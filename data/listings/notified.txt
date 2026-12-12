@@ -3106,6 +3106,7 @@ https://civilhome.gr/akinito/vila-350-t-m-sani/
 https://daskalakiproperties.gr/el/property-details/100
 https://daskalakiproperties.gr/el/property-details/103
 https://daskalakiproperties.gr/el/property-details/104
+https://daskalakiproperties.gr/el/property-details/106
 https://diamanti.realestate/property/5737
 https://diamanti.realestate/property/5750
 https://diamanti.realestate/property/5763/Agrotemachio-Kallikrateia
@@ -3621,6 +3622,7 @@ https://dovile.gr/el/property/1035
 https://dovile.gr/el/property/1038
 https://dovile.gr/el/property/1039
 https://dovile.gr/el/property/1045
+https://dovile.gr/el/property/1052
 https://dovile.gr/el/property/1054
 https://dovile.gr/el/property/105484
 https://dovile.gr/el/property/1056
@@ -3628,6 +3630,7 @@ https://dovile.gr/el/property/1058
 https://dovile.gr/el/property/1061
 https://dovile.gr/el/property/1063
 https://dovile.gr/el/property/1065
+https://dovile.gr/el/property/1067
 https://dovile.gr/el/property/1068
 https://dovile.gr/el/property/1072
 https://dovile.gr/el/property/1073
@@ -4816,6 +4819,9 @@ https://eliteps.gr/el/property/12948
 https://eliteps.gr/el/property/12949
 https://eliteps.gr/el/property/12950
 https://eliteps.gr/el/property/12951
+https://eliteps.gr/el/property/12952
+https://eliteps.gr/el/property/12953
+https://eliteps.gr/el/property/12954
 https://eliteps.gr/el/property/3363
 https://eliteps.gr/el/property/4933
 https://eliteps.gr/el/property/5535
@@ -5163,6 +5169,8 @@ https://eliteps.gr/sq/property/12948
 https://eliteps.gr/sq/property/12949
 https://eliteps.gr/sq/property/12950
 https://eliteps.gr/sq/property/12951
+https://eliteps.gr/sq/property/12952
+https://eliteps.gr/sq/property/12954
 https://eliteps.gr/sq/property/4933
 https://eliteps.gr/sq/property/5535
 https://eliteps.gr/sq/property/5635
@@ -5809,6 +5817,7 @@ https://goldenhome.gr/property/view/185987
 https://goldenhome.gr/property/view/186017
 https://goldenhome.gr/property/view/186472
 https://goldenhome.gr/property/view/187557
+https://goldenhome.gr/property/view/187878
 https://goldenhome.gr/property/view/188520
 https://goldenhome.gr/property/view/188752
 https://goldenhome.gr/property/view/189306
@@ -6075,6 +6084,7 @@ https://goldenhome.gr/property/view/262517
 https://goldenhome.gr/property/view/262994
 https://goldenhome.gr/property/view/263456
 https://goldenhome.gr/property/view/263611
+https://goldenhome.gr/property/view/264017
 https://goldenhome.gr/property/view/264256
 https://goldenhome.gr/property/view/264478
 https://goldenhome.gr/property/view/264650
@@ -7049,6 +7059,7 @@ https://goldenhome.gr/property/view/406709
 https://goldenhome.gr/property/view/406743
 https://goldenhome.gr/property/view/406860
 https://goldenhome.gr/property/view/407086
+https://goldenhome.gr/property/view/407155
 https://goldenhome.gr/property/view/407176
 https://goldenhome.gr/property/view/407194
 https://goldenhome.gr/property/view/407270
@@ -7201,6 +7212,7 @@ https://goldenhome.gr/property/view/418800
 https://goldenhome.gr/property/view/418993
 https://goldenhome.gr/property/view/419067
 https://goldenhome.gr/property/view/419108
+https://goldenhome.gr/property/view/419386
 https://goldenhome.gr/property/view/419466
 https://goldenhome.gr/property/view/419550
 https://goldenhome.gr/property/view/419583
@@ -7369,6 +7381,7 @@ https://goldenhome.gr/property/view/430562
 https://goldenhome.gr/property/view/430584
 https://goldenhome.gr/property/view/430614
 https://goldenhome.gr/property/view/430738
+https://goldenhome.gr/property/view/430790
 https://goldenhome.gr/property/view/430794
 https://goldenhome.gr/property/view/430873
 https://goldenhome.gr/property/view/430874
@@ -7423,6 +7436,7 @@ https://goldenhome.gr/property/view/434329
 https://goldenhome.gr/property/view/434363
 https://goldenhome.gr/property/view/434407
 https://goldenhome.gr/property/view/434446
+https://goldenhome.gr/property/view/434555
 https://goldenhome.gr/property/view/434600
 https://goldenhome.gr/property/view/434611
 https://goldenhome.gr/property/view/434674
@@ -7536,6 +7550,7 @@ https://goldenhome.gr/property/view/440272
 https://goldenhome.gr/property/view/440293
 https://goldenhome.gr/property/view/440322
 https://goldenhome.gr/property/view/440328
+https://goldenhome.gr/property/view/440372
 https://goldenhome.gr/property/view/440377
 https://goldenhome.gr/property/view/440507
 https://goldenhome.gr/property/view/440603
@@ -7745,6 +7760,7 @@ https://goldenhome.gr/property/view/452218
 https://goldenhome.gr/property/view/452243
 https://goldenhome.gr/property/view/452289
 https://goldenhome.gr/property/view/452376
+https://goldenhome.gr/property/view/452422
 https://goldenhome.gr/property/view/452556
 https://goldenhome.gr/property/view/452603
 https://goldenhome.gr/property/view/452618
@@ -8649,6 +8665,7 @@ https://goldenhome.gr/property/view/490783
 https://goldenhome.gr/property/view/490799
 https://goldenhome.gr/property/view/490801
 https://goldenhome.gr/property/view/490823
+https://goldenhome.gr/property/view/490857
 https://goldenhome.gr/property/view/490879
 https://goldenhome.gr/property/view/490895
 https://goldenhome.gr/property/view/490904
@@ -8783,6 +8800,7 @@ https://goldenhome.gr/property/view/494772
 https://goldenhome.gr/property/view/494826
 https://goldenhome.gr/property/view/494854
 https://goldenhome.gr/property/view/494855
+https://goldenhome.gr/property/view/494876
 https://goldenhome.gr/property/view/494935
 https://goldenhome.gr/property/view/494944
 https://goldenhome.gr/property/view/494970
@@ -9014,6 +9032,7 @@ https://goldenhome.gr/property/view/501676
 https://goldenhome.gr/property/view/501696
 https://goldenhome.gr/property/view/501731
 https://goldenhome.gr/property/view/501794
+https://goldenhome.gr/property/view/501856
 https://goldenhome.gr/property/view/501866
 https://goldenhome.gr/property/view/501873
 https://goldenhome.gr/property/view/501875
@@ -10502,6 +10521,7 @@ https://goldenhome.gr/property/view/528198
 https://goldenhome.gr/property/view/528203
 https://goldenhome.gr/property/view/528210
 https://goldenhome.gr/property/view/528212
+https://goldenhome.gr/property/view/528234
 https://goldenhome.gr/property/view/528239
 https://goldenhome.gr/property/view/528244
 https://goldenhome.gr/property/view/528272
@@ -10685,6 +10705,7 @@ https://goldenhome.gr/property/view/530511
 https://goldenhome.gr/property/view/530550
 https://goldenhome.gr/property/view/530551
 https://goldenhome.gr/property/view/530586
+https://goldenhome.gr/property/view/530588
 https://goldenhome.gr/property/view/530603
 https://goldenhome.gr/property/view/530643
 https://goldenhome.gr/property/view/530644
@@ -11243,6 +11264,7 @@ https://goldenhome.gr/property/view/536461
 https://goldenhome.gr/property/view/536464
 https://goldenhome.gr/property/view/536465
 https://goldenhome.gr/property/view/536469
+https://goldenhome.gr/property/view/536478
 https://goldenhome.gr/property/view/536486
 https://goldenhome.gr/property/view/536490
 https://goldenhome.gr/property/view/536492
@@ -13952,6 +13974,7 @@ https://goldenhome.gr/property/view/546133
 https://goldenhome.gr/property/view/546134
 https://goldenhome.gr/property/view/546135
 https://goldenhome.gr/property/view/546136
+https://goldenhome.gr/property/view/546137
 https://goldenhome.gr/property/view/546140
 https://goldenhome.gr/property/view/546142
 https://goldenhome.gr/property/view/546152
@@ -14042,6 +14065,8 @@ https://goldenhome.gr/property/view/546406
 https://goldenhome.gr/property/view/546418
 https://goldenhome.gr/property/view/546424
 https://goldenhome.gr/property/view/546432
+https://goldenhome.gr/property/view/546433
+https://goldenhome.gr/property/view/546439
 https://goldenhome.gr/property/view/546445
 https://goldenhome.gr/property/view/546449
 https://goldenhome.gr/property/view/546451
@@ -14487,6 +14512,7 @@ https://goldenhome.gr/property/view/547867
 https://goldenhome.gr/property/view/547869
 https://goldenhome.gr/property/view/547875
 https://goldenhome.gr/property/view/547877
+https://goldenhome.gr/property/view/547879
 https://goldenhome.gr/property/view/547884
 https://goldenhome.gr/property/view/547889
 https://goldenhome.gr/property/view/547890
@@ -14495,6 +14521,7 @@ https://goldenhome.gr/property/view/547895
 https://goldenhome.gr/property/view/547902
 https://goldenhome.gr/property/view/547907
 https://goldenhome.gr/property/view/547912
+https://goldenhome.gr/property/view/547914
 https://goldenhome.gr/property/view/547916
 https://goldenhome.gr/property/view/547918
 https://goldenhome.gr/property/view/547922
@@ -14692,6 +14719,7 @@ https://goldenhome.gr/property/view/548722
 https://goldenhome.gr/property/view/548723
 https://goldenhome.gr/property/view/548725
 https://goldenhome.gr/property/view/548726
+https://goldenhome.gr/property/view/548731
 https://goldenhome.gr/property/view/548734
 https://goldenhome.gr/property/view/548735
 https://goldenhome.gr/property/view/548738
@@ -14778,7 +14806,9 @@ https://goldenhome.gr/property/view/548965
 https://goldenhome.gr/property/view/548977
 https://goldenhome.gr/property/view/548978
 https://goldenhome.gr/property/view/548979
+https://goldenhome.gr/property/view/548983
 https://goldenhome.gr/property/view/548984
+https://goldenhome.gr/property/view/548987
 https://goldenhome.gr/property/view/548989
 https://goldenhome.gr/property/view/548990
 https://goldenhome.gr/property/view/548992
@@ -14789,6 +14819,7 @@ https://goldenhome.gr/property/view/549001
 https://goldenhome.gr/property/view/549002
 https://goldenhome.gr/property/view/549017
 https://goldenhome.gr/property/view/549028
+https://goldenhome.gr/property/view/549034
 https://goldenhome.gr/property/view/549042
 https://goldenhome.gr/property/view/549044
 https://goldenhome.gr/property/view/549045
@@ -14826,6 +14857,8 @@ https://goldenhome.gr/property/view/549176
 https://goldenhome.gr/property/view/549177
 https://goldenhome.gr/property/view/549179
 https://goldenhome.gr/property/view/549180
+https://goldenhome.gr/property/view/549189
+https://goldenhome.gr/property/view/549191
 https://goldenhome.gr/property/view/549197
 https://goldenhome.gr/property/view/549198
 https://goldenhome.gr/property/view/549206
@@ -14866,10 +14899,14 @@ https://goldenhome.gr/property/view/549340
 https://goldenhome.gr/property/view/549345
 https://goldenhome.gr/property/view/549347
 https://goldenhome.gr/property/view/549348
+https://goldenhome.gr/property/view/549355
 https://goldenhome.gr/property/view/549359
 https://goldenhome.gr/property/view/549388
+https://goldenhome.gr/property/view/549394
+https://goldenhome.gr/property/view/549396
 https://goldenhome.gr/property/view/549413
 https://goldenhome.gr/property/view/549416
+https://goldenhome.gr/property/view/549428
 https://goldenhome.gr/property/view/549455
 https://goldenhome.gr/property/view/549464
 https://goldenhome.gr/property/view/549465
@@ -14879,6 +14916,7 @@ https://goldenhome.gr/property/view/549484
 https://goldenhome.gr/property/view/549487
 https://goldenhome.gr/property/view/549492
 https://goldenhome.gr/property/view/549503
+https://goldenhome.gr/property/view/549522
 https://goldenhome.gr/property/view/549523
 https://goldenhome.gr/property/view/549529
 https://goldenhome.gr/property/view/549534
@@ -14892,6 +14930,7 @@ https://goldenhome.gr/property/view/549561
 https://goldenhome.gr/property/view/549586
 https://goldenhome.gr/property/view/549603
 https://goldenhome.gr/property/view/549654
+https://goldenhome.gr/property/view/549679
 https://goldenhome.gr/property/view/5646
 https://goldenhome.gr/property/view/65800
 https://goldenhome.gr/property/view/65973
@@ -14944,11 +14983,13 @@ https://goldenhome.gr/property/view/83399
 https://goldenhome.gr/property/view/83522
 https://goldenhome.gr/property/view/8386
 https://goldenhome.gr/property/view/83874
+https://goldenhome.gr/property/view/84320
 https://goldenhome.gr/property/view/84412
 https://goldenhome.gr/property/view/84492
 https://goldenhome.gr/property/view/84659
 https://goldenhome.gr/property/view/84835
 https://goldenhome.gr/property/view/84866
+https://goldenhome.gr/property/view/84887
 https://goldenhome.gr/property/view/85053
 https://goldenhome.gr/property/view/85319
 https://goldenhome.gr/property/view/85349
@@ -15450,6 +15491,7 @@ https://hometarget.gr/el/property/4202
 https://hometarget.gr/el/property/4204
 https://hometarget.gr/el/property/4206
 https://hometarget.gr/el/property/4207
+https://hometarget.gr/el/property/4208
 https://hpr.gr/page/greek-real-estate-market-2026
 https://hpr.gr/page/greek_property_in_2024_investment_trends
 https://hpr.gr/poliseis-katoikies/synoikismos_nomou_751
@@ -16426,6 +16468,7 @@ https://index.cy/el/sale/6922692-2-bedroom-apartment-for-sale-in-larnaca-distric
 https://index.cy/el/sale/6928942-3-bedroom-apartment-for-sale-in-trachoni-lemesou-limassol-district/
 https://index.cy/el/sale/6929336-4-bedroom-house-for-sale-in-pissouri-limassol-district/
 https://index.cy/el/sale/6929790-2-bedroom-apartment-for-sale-in-pyrgos-lemesou-limassol-district/
+https://index.cy/el/sale/6932956-3-bedroom-apartment-for-sale-in-agios-tychonas-limassol-district/
 https://index.cy/el/sale/6947228-3-bedroom-apartment-for-sale-in-agios-tychonas-limassol-district/
 https://index.cy/el/sale/6954095-1-bedroom-apartment-for-sale-in-larnaca-agios-nikolaos-limassol-district/
 https://index.cy/el/sale/6974575-2-bedroom-apartment-for-sale-in-limassol-district/
@@ -16721,6 +16764,7 @@ https://index.cy/iw/sale/12353971-5-bedroom-house-for-sale-in-tala-paphos-distri
 https://index.cy/iw/sale/12354403-3-bedroom-house-for-sale-in-tala-paphos-district/
 https://index.cy/iw/sale/12354468-2-bedroom-apartment-for-sale-in-agios-tychonas-limassol-district/
 https://index.cy/iw/sale/12355247-2-bedroom-apartment-for-sale-in-tombs-of-the-kings-paphos-district/
+https://index.cy/iw/sale/12355314-2-bedroom-apartment-for-sale-in-konia-paphos-district/
 https://index.cy/iw/sale/12355628-3-bedroom-apartment-for-sale-in-larnaca-makenzy/
 https://index.cy/iw/sale/12355762-2-bedroom-apartment-for-sale-in-paphos-universal/
 https://index.cy/iw/sale/12355832-3-bedroom-apartment-for-sale-in-larnaca-makenzy/
@@ -16732,6 +16776,7 @@ https://index.cy/iw/sale/12356833-2-bedroom-apartment-for-sale-in-livadia-larnak
 https://index.cy/iw/sale/12356967-1-bedroom-apartment-for-sale-in-limassol-zakaki/
 https://index.cy/iw/sale/12356978-1-bedroom-apartment-for-sale-in-limassol-zakaki/
 https://index.cy/iw/sale/12357055-1-bedroom-apartment-for-sale-in-limassol-zakaki/
+https://index.cy/iw/sale/12357124-1-bedroom-apartment-for-sale-in-limassol-zakaki/
 https://index.cy/iw/sale/12357377-2-bedroom-apartment-for-sale-in-paphos-anavargos/
 https://index.cy/iw/sale/12357518-3-bedroom-apartment-for-sale-in-ypsonas-limassol-district/
 https://index.cy/iw/sale/12358302-3-bedroom-apartment-for-sale-in-limassol-district/
@@ -16960,6 +17005,7 @@ https://index.cy/iw/sale/9822622-3-bedroom-house-for-sale-in-geroskipou-paphos-d
 https://index.cy/iw/sale/9824685-2-bedroom-apartment-for-sale-in-drosia-larnaca-district/
 https://index.cy/iw/sale/9827625-2-bedroom-apartment-for-sale-in-limassol-omonoia/
 https://index.cy/iw/sale/9833931-3-bedroom-apartment-for-sale-in-ypsonas-limassol-district/
+https://index.cy/iw/sale/9845909-3-bedroom-apartment-for-sale-in-limassol-agia-fyla/
 https://index.cy/iw/sale/9852155-2-bedroom-apartment-for-sale-in-limassol-zakaki/
 https://index.cy/iw/sale/9853088-2-bedroom-apartment-for-sale-in-larnaca-kokkines/
 https://index.cy/iw/sale/9854360-2-bedroom-apartment-for-sale-in-paphos-moutallos/
@@ -17444,6 +17490,7 @@ https://index.cy/rent/12956400-3-bedroom-house-for-rent-in-limassol-district/
 https://index.cy/rent/12956563-3-bedroom-house-for-rent-in-engomi-nicosia-district/
 https://index.cy/rent/12959842-5-bedroom-house-for-rent-in-limassol-district/
 https://index.cy/rent/12970928-2-bedroom-apartment-for-rent-in-agia-varvara-paphos-district/
+https://index.cy/rent/12973590-2-bedroom-apartment-for-rent-in-limassol-neapolis/
 https://index.cy/sale/10025545-1-bedroom-apartment-for-sale-in-livadia-larnakas-larnaca-district/
 https://index.cy/sale/10025831-4-bedroom-house-for-sale-in-coral-bay-paphos-district/
 https://index.cy/sale/10027148-42sqm-apartment-for-sale-in-chlorakas-paphos-district/
@@ -19304,6 +19351,7 @@ https://index.cy/sale/12349947-3-bedroom-apartment-for-sale-in-livadia-larnakas-
 https://index.cy/sale/12350082-3-bedroom-apartment-for-sale-in-livadia-larnakas-larnaca-district/
 https://index.cy/sale/12350083-3-bedroom-apartment-for-sale-in-livadia-larnakas-larnaca-district/
 https://index.cy/sale/12350257-3-bedroom-house-for-sale-in-geroskipou-paphos-district/
+https://index.cy/sale/12350298-2-bedroom-apartment-for-sale-in-potamos-germasogeias-limassol-district/
 https://index.cy/sale/12350519-3-bedroom-apartment-for-sale-in-limassol-old-town/
 https://index.cy/sale/12350550-3-bedroom-apartment-for-sale-in-livadia-larnakas-larnaca-district/
 https://index.cy/sale/12350567-2-bedroom-apartment-for-sale-in-livadia-larnakas-larnaca-district/
@@ -19393,6 +19441,7 @@ https://index.cy/sale/12354923-1-bedroom-apartment-for-sale-in-chlorakas-paphos-
 https://index.cy/sale/12355017-3-bedroom-house-for-sale-in-paphos-district/
 https://index.cy/sale/12355176-2-bedroom-house-for-sale-in-konia-paphos-district/
 https://index.cy/sale/12355247-2-bedroom-apartment-for-sale-in-tombs-of-the-kings-paphos-district/
+https://index.cy/sale/12355286-2-bedroom-apartment-for-sale-in-konia-paphos-district/
 https://index.cy/sale/12355290-2-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
 https://index.cy/sale/12355314-2-bedroom-apartment-for-sale-in-konia-paphos-district/
 https://index.cy/sale/12355343-2-bedroom-apartment-for-sale-in-kato-polemidia-limassol-district/
@@ -21545,6 +21594,7 @@ https://index.cy/sale/12951080-2-bedroom-apartment-for-sale-in-limassol-district
 https://index.cy/sale/12951138-3-bedroom-house-for-sale-in-empa-paphos-district/
 https://index.cy/sale/12951277-1-bedroom-apartment-for-sale-in-kato-paphos/
 https://index.cy/sale/12951285-3-bedroom-house-for-sale-in-limassol-district/
+https://index.cy/sale/12951514-1-bedroom-apartment-for-sale-in-larnaca/
 https://index.cy/sale/12951850-2-bedroom-apartment-for-sale-in-larnaca/
 https://index.cy/sale/12951860-1-bedroom-apartment-for-sale-in-larnaca/
 https://index.cy/sale/12952261-2-bedroom-apartment-for-sale-in-paphos-anavargos/
@@ -21556,6 +21606,7 @@ https://index.cy/sale/12955367-1-bedroom-apartment-for-sale-in-larnaca-sotiros/
 https://index.cy/sale/12955383-2-bedroom-apartment-for-sale-in-limassol-zakaki/
 https://index.cy/sale/12955392-1-bedroom-apartment-for-sale-in-limassol-zakaki/
 https://index.cy/sale/12955401-2-bedroom-apartment-for-sale-in-limassol-omonoia/
+https://index.cy/sale/12955576-2-bedroom-apartment-for-sale-in-larnaca-kamares/
 https://index.cy/sale/12955583-2-bedroom-apartment-for-sale-in-larnaca-kamares/
 https://index.cy/sale/12955590-2-bedroom-apartment-for-sale-in-larnaca-kamares/
 https://index.cy/sale/12955613-3-bedroom-house-for-sale-in-kato-paphos/
@@ -21569,6 +21620,7 @@ https://index.cy/sale/12956963-2-bedroom-apartment-for-sale-in-potamos-germasoge
 https://index.cy/sale/12957036-1-bedroom-apartment-for-sale-in-mesogi-paphos-district/
 https://index.cy/sale/12957058-2-bedroom-apartment-for-sale-in-mesogi-paphos-district/
 https://index.cy/sale/12957081-3-bedroom-apartment-for-sale-in-limassol-agios-spyridon/
+https://index.cy/sale/12957092-2-bedroom-apartment-for-sale-in-larnaca-district/
 https://index.cy/sale/12957115-2-bedroom-apartment-for-sale-in-paphos-universal/
 https://index.cy/sale/12957138-2-bedroom-apartment-for-sale-in-paphos-universal/
 https://index.cy/sale/12957149-2-bedroom-apartment-for-sale-in-paphos-universal/
@@ -21615,6 +21667,7 @@ https://index.cy/sale/12959461-1-bedroom-apartment-for-sale-in-limassol-agia-nap
 https://index.cy/sale/12959493-2-bedroom-apartment-for-sale-in-larnaca-district/
 https://index.cy/sale/12959526-2-bedroom-apartment-for-sale-in-germasogeia-limassol-district/
 https://index.cy/sale/12959536-3-bedroom-apartment-for-sale-in-germasogeia-limassol-district/
+https://index.cy/sale/12960179-3-bedroom-apartment-for-sale-in-larnaca-district/
 https://index.cy/sale/12960218-2-bedroom-apartment-for-sale-in-mesogi-paphos-district/
 https://index.cy/sale/12960492-1-bedroom-apartment-for-sale-in-paphos-universal/
 https://index.cy/sale/12960579-1-bedroom-apartment-for-sale-in-limassol-zakaki/
@@ -21647,6 +21700,7 @@ https://index.cy/sale/12963582-3-bedroom-house-for-sale-in-limassol-district/
 https://index.cy/sale/12963809-3-bedroom-apartment-for-sale-in-mandria-pafou-paphos-district/
 https://index.cy/sale/12964111-3-bedroom-apartment-for-sale-in-paphos-agios-theodoros/
 https://index.cy/sale/12964304-3-bedroom-house-for-sale-in-paphos-agios-theodoros/
+https://index.cy/sale/12964383-2-bedroom-apartment-for-sale-in-kiti-larnaca-district/
 https://index.cy/sale/12964412-2-bedroom-apartment-for-sale-in-limassol-neapolis/
 https://index.cy/sale/12970347-1-bedroom-apartment-for-sale-in-limassol/
 https://index.cy/sale/12970408-2-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
@@ -21662,6 +21716,51 @@ https://index.cy/sale/12970661-3-bedroom-apartment-for-sale-in-pyrgos-lemesou-li
 https://index.cy/sale/12970666-3-bedroom-apartment-for-sale-in-pyrgos-lemesou-limassol-district/
 https://index.cy/sale/12970686-1-bedroom-apartment-for-sale-in-pyrgos-lemesou-limassol-district/
 https://index.cy/sale/12970691-2-bedroom-apartment-for-sale-in-pyrgos-lemesou-limassol-district/
+https://index.cy/sale/12970740-2-bedroom-apartment-for-sale-in-larnaca-chrysopolitissa/
+https://index.cy/sale/12970895-1-bedroom-apartment-for-sale-in-larnaca-chrysopolitissa/
+https://index.cy/sale/12970906-1-bedroom-apartment-for-sale-in-larnaca-chrysopolitissa/
+https://index.cy/sale/12970917-2-bedroom-apartment-for-sale-in-larnaca-chrysopolitissa/
+https://index.cy/sale/12971471-3-bedroom-apartment-for-sale-in-chlorakas-paphos-district/
+https://index.cy/sale/12971735-1-bedroom-apartment-for-sale-in-paphos-agios-pavlos/
+https://index.cy/sale/12972212-1-bedroom-apartment-for-sale-in-asomatos-limassol-district/
+https://index.cy/sale/12972513-1-bedroom-apartment-for-sale-in-limassol-neapolis/
+https://index.cy/sale/12972571-1-bedroom-apartment-for-sale-in-limassol-petrou-kai-pavlou/
+https://index.cy/sale/12972636-1-bedroom-apartment-for-sale-in-limassol-zakaki/
+https://index.cy/sale/12972646-1-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
+https://index.cy/sale/12972772-1-bedroom-apartment-for-sale-in-moni-limassol-district/
+https://index.cy/sale/12972784-2-bedroom-apartment-for-sale-in-moni-limassol-district/
+https://index.cy/sale/12973014-1-bedroom-house-for-sale-in-geroskipou-paphos-district/
+https://index.cy/sale/12973261-1-bedroom-apartment-for-sale-in-geroskipou-paphos-district/
+https://index.cy/sale/12973275-3-bedroom-house-for-sale-in-pegeia-paphos-district/
+https://index.cy/sale/12973355-3-bedroom-apartment-for-sale-in-paphos-agios-theodoros/
+https://index.cy/sale/12973364-3-bedroom-apartment-for-sale-in-geroskipou-paphos-district/
+https://index.cy/sale/12973430-1-bedroom-apartment-for-sale-in-kato-polemidia-limassol-district/
+https://index.cy/sale/12973481-1-bedroom-apartment-for-sale-in-limassol-zakaki/
+https://index.cy/sale/12973523-2-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
+https://index.cy/sale/12973559-3-bedroom-apartment-for-sale-in-limassol-agiatriada/
+https://index.cy/sale/12973657-2-bedroom-apartment-for-sale-in-limassol-petrou-kai-pavlou/
+https://index.cy/sale/12973671-2-bedroom-apartment-for-sale-in-limassol-petrou-kai-pavlou/
+https://index.cy/sale/12973934-2-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
+https://index.cy/sale/12973959-1-bedroom-apartment-for-sale-in-limassol-neapolis/
+https://index.cy/sale/12974186-2-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
+https://index.cy/sale/12974671-1-bedroom-apartment-for-sale-in-germasogeia-limassol-district/
+https://index.cy/sale/12974841-1-bedroom-apartment-for-sale-in-chlorakas-paphos-district/
+https://index.cy/sale/12974868-2-bedroom-apartment-for-sale-in-chlorakas-paphos-district/
+https://index.cy/sale/12974887-56sqm-apartment-for-sale-in-paphos-district/
+https://index.cy/sale/12975099-2-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
+https://index.cy/sale/12975221-3-bedroom-apartment-for-sale-in-paphos-anavargos/
+https://index.cy/sale/12975235-2-bedroom-apartment-for-sale-in-ypsonas-limassol-district/
+https://index.cy/sale/12975345-2-bedroom-apartment-for-sale-in-paphos-anavargos/
+https://index.cy/sale/12975389-46sqm-apartment-for-sale-in-geroskipou-paphos-district/
+https://index.cy/sale/12975405-2-bedroom-apartment-for-sale-in-limassol-apostolos-andreas/
+https://index.cy/sale/12976585-3-bedroom-apartment-for-sale-in-mandria-pafou-paphos-district/
+https://index.cy/sale/12976874-1-bedroom-apartment-for-sale-in-asomatos-limassol-district/
+https://index.cy/sale/12976903-2-bedroom-apartment-for-sale-in-paphos-district/
+https://index.cy/sale/12976913-2-bedroom-apartment-for-sale-in-limassol-panthea/
+https://index.cy/sale/12978704-2-bedroom-apartment-for-sale-in-geroskipou-paphos-district/
+https://index.cy/sale/12978720-2-bedroom-apartment-for-sale-in-geroskipou-paphos-district/
+https://index.cy/sale/12980302-3-bedroom-house-for-sale-in-konia-paphos-district/
+https://index.cy/sale/12982995-2-bedroom-apartment-for-sale-in-aradippou-larnaca-district/
 https://index.cy/sale/1307621-2-bedroom-apartment-for-sale-in-germasogeia-tourist-area-limassol-district/
 https://index.cy/sale/1379431-3-bedroom-apartment-for-sale-in-larnaca/
 https://index.cy/sale/1380997-3-bedroom-apartment-for-sale-in-larnaca/
@@ -22047,6 +22146,10 @@ https://index.cy/sale/8584869-2-bedroom-apartment-for-sale-in-chlorakas-paphos-d
 https://index.cy/sale/8584881-3-bedroom-apartment-for-sale-in-chlorakas-paphos-district/
 https://index.cy/sale/8584905-3-bedroom-house-for-sale-in-chlorakas-paphos-district/
 https://index.cy/sale/8586094-3-bedroom-house-for-sale-in-chlorakas-paphos-district/
+https://index.cy/sale/8589490-2-bedroom-apartment-for-sale-in-konia-paphos-district/
+https://index.cy/sale/8589556-2-bedroom-apartment-for-sale-in-konia-paphos-district/
+https://index.cy/sale/8589567-2-bedroom-apartment-for-sale-in-konia-paphos-district/
+https://index.cy/sale/8589600-2-bedroom-apartment-for-sale-in-konia-paphos-district/
 https://index.cy/sale/8611246-1-bedroom-apartment-for-sale-in-agios-nikolaos-larnaca-district/
 https://index.cy/sale/8618907-1-bedroom-apartment-for-sale-in-paralimni-famagusta-district/
 https://index.cy/sale/8618938-2-bedroom-apartment-for-sale-in-paralimni-famagusta-district/
@@ -22069,6 +22172,7 @@ https://index.cy/sale/8735766-90sqm-commercial-for-sale-in-limassol-agios-athana
 https://index.cy/sale/8751958-2-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
 https://index.cy/sale/8752096-1-bedroom-apartment-for-sale-in-limassol-agios-athanasios/
 https://index.cy/sale/8806731-2-bedroom-apartment-for-sale-in-nicosia-agios-antonios-limassol-district/
+https://index.cy/sale/8841561-2-bedroom-apartment-for-sale-in-konia-paphos-district/
 https://index.cy/sale/8861429-2-bedroom-apartment-for-sale-in-famagusta-agia-napa/
 https://index.cy/sale/8864440-3-bedroom-house-for-sale-in-anarita-paphos-district/
 https://index.cy/sale/8872893-4-bedroom-apartment-for-sale-in-agios-tychonas-limassol-district/
@@ -22301,6 +22405,7 @@ https://index.cy/sale/9845120-2-bedroom-apartment-for-sale-in-tersefanou-larnaca
 https://index.cy/sale/9845491-3-bedroom-house-for-sale-in-kolossi-limassol-district/
 https://index.cy/sale/9845497-3-bedroom-house-for-sale-in-kolossi-limassol-district/
 https://index.cy/sale/9845517-3-bedroom-apartment-for-sale-in-kolossi-limassol-district/
+https://index.cy/sale/9845909-3-bedroom-apartment-for-sale-in-limassol-agia-fyla/
 https://index.cy/sale/9846050-3-bedroom-apartment-for-sale-in-limassol-district/
 https://index.cy/sale/9848212-2-bedroom-apartment-for-sale-in-agios-nikolaos-larnaca-district/
 https://index.cy/sale/9848411-1-bedroom-apartment-for-sale-in-germasogeia-limassol-district/
@@ -23515,6 +23620,8 @@ https://info-x.gr/property/18963
 https://info-x.gr/property/18964
 https://info-x.gr/property/18965
 https://info-x.gr/property/18968
+https://info-x.gr/property/18971
+https://info-x.gr/property/18972
 https://info-x.gr/property/7318
 https://info-x.gr/property/7573
 https://info-x.gr/property/7651
@@ -23693,6 +23800,7 @@ https://invista.gr/57666/%CE%A3%CF%85%CE%B3%CE%BA%CF%81%CF%8C%CF%84%CE%B7%CE%BC%
 https://invista.gr/57688/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%86%CE%BD%CF%89-%CE%A0%CF%8C%CE%BB%CE%B7
 https://invista.gr/57746/%CE%9A%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B7%CE%BC%CE%B1-%CE%86%CE%B3%CE%B9%CE%BF%CF%82-%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7%CF%82
 https://invista.gr/57752/%CE%9A%CF%84%CE%AF%CF%81%CE%B9%CE%BF-%CE%95%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
+https://invista.gr/57752/%CE%9A%CF%84%CE%AF%CF%81%CE%B9%CE%BF-%CE%95%CF%80%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF?locale=en_US
 https://invista.gr/57757/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%91%CE%B3%CE%AF%CE%B1-%CE%A4%CF%81%CE%B9%CE%AC%CE%B4%CE%B1
 https://invista.gr/57799/%CE%98%CE%AD%CE%B1-%CE%B8%CE%AC%CE%BB%CE%B1%CF%83%CF%83%CE%B1
 https://invista.gr/57814/%CE%91%CE%B3%CF%81%CE%BF%CF%84%CE%B5%CE%BC%CE%AC%CF%87%CE%B9%CE%BF-%CE%A3%CE%AF%CE%B2%CE%B7%CF%81%CE%B7
@@ -23754,6 +23862,7 @@ https://invista.gr/59681/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-%CE%86
 https://invista.gr/59715/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-%CE%86%CE%B3%CE%B9%CE%BF%CF%82-%CE%A0%CE%B1%CE%BD%CF%84%CE%B5%CE%BB%CE%B5%CE%AE%CE%BC%CF%89%CE%BD
 https://invista.gr/59745/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%86%CE%B3%CE%B9%CE%BF%CF%82-%CE%A0%CE%B1%CE%BD%CF%84%CE%B5%CE%BB%CE%B5%CE%AE%CE%BC%CF%89%CE%BD
 https://invista.gr/59766/%CE%91%CE%BD%CE%AC%CE%BB%CE%B7%CF%88%CE%B7-%CE%9D%CE%B5%CF%8C%CE%B4%CE%BC%CE%B7%CF%84%CE%BF-%CE%99%CF%83%CF%8C%CE%B3%CE%B5%CE%B9%CE%BF-%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%94%CF%8D%CE%BF-%CE%95%CF%80%CE%B9%CF%80%CE%AD%CE%B4%CF%89%CE%BD-%CE%BC%CE%B5-2-%CE%A5-%CE%94-%CE%91%CE%BD%CE%B5%CE%BE%CE%AC%CF%81%CF%84%CE%B7%CF%84%CE%B7-%CE%91%CF%80%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7
+https://invista.gr/59790/%CE%A0%CF%89%CE%BB%CE%B5%CE%AF%CF%84%CE%B1%CE%B9-%CF%80%CE%BF%CE%BB%CF%85%CF%84%CE%B5%CE%BB%CE%AE%CF%82-%CE%BC%CE%BF%CE%BD%CE%BF%CE%BA%CE%B1%CF%84%CE%BF%CE%B9%CE%BA%CE%AF%CE%B1-370-%CF%84.%CE%BC.-%CF%83%CE%B5-%CE%BF%CE%B9%CE%BA%CF%8C%CF%80%CE%B5%CE%B4%CE%BF-5-7-%CF%83%CF%84%CF%81%CE%B5%CE%BC%CE%BC%CE%AC%CF%84%CF%89%CE%BD-%CE%BC%CE%B5-%CF%80%CE%B1%CE%BD%CE%BF%CF%81%CE%B1%CE%BC%CE%B9%CE%BA%CE%AE-%CE%B8%CE%AD%CE%B1-%CE%95%CF%80%CE%B1%CE%BD%CE%BF%CE%BC%CE%AE
 https://invista.gr/59802/%CE%93%CF%81%CE%B1%CF%86%CE%B5%CE%AF%CE%BF-%CE%A6%CE%BF%CE%B9%CE%BD%CE%AF%CE%BA%CE%B1%CF%82
 https://invista.gr/59805/%CE%9A%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B7%CE%BC%CE%B1-%CE%9A%CE%AC%CF%84%CF%89-%CE%A4%CE%BF%CF%8D%CE%BC%CF%80%CE%B1
 https://invista.gr/59805/%CE%9A%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B7%CE%BC%CE%B1-%CE%9A%CE%AC%CF%84%CF%89-%CE%A4%CE%BF%CF%8D%CE%BC%CF%80%CE%B1?locale=en_US
@@ -23776,6 +23885,7 @@ https://invista.gr/60189/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%
 https://invista.gr/60190/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%98%CE%AD%CF%81%CE%BC%CE%B7-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/60191/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%98%CE%AD%CF%81%CE%BC%CE%B7-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/60192/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%98%CE%AD%CF%81%CE%BC%CE%B7-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
+https://invista.gr/60196/%CE%91%CE%BD%CE%B1%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%B7-%CE%9C%CE%BF%CE%BD%CE%BF%CE%BA%CE%B1%CF%84%CE%BF%CE%B9%CE%BA%CE%AF%CE%B1-%CF%83%CE%B5-%CE%9F%CE%B9%CE%BA%CF%8C%CF%80%CE%B5%CE%B4%CE%BF-1.000-%CF%84.%CE%BC.-%CE%99%CE%B4%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE-%CE%B3%CE%B9%CE%B1-%CE%99%CE%B4%CE%B9%CE%BF%CE%BA%CE%B1%CF%84%CE%BF%CE%AF%CE%BA%CE%B7%CF%83%CE%B7-%CE%9C%CE%B5%CE%BB%CE%BB%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CE%AE-%CE%91%CE%BE%CE%B9%CE%BF%CF%80%CE%BF%CE%AF%CE%B7%CF%83%CE%B7
 https://invista.gr/60240/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A6%CE%BF%CE%AF%CE%BD%CE%B9%CE%BA%CE%B1%CF%82
 https://invista.gr/60277/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/60279/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%86%CE%B3%CE%B9%CE%BF%CF%82-%CE%94%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B9%CE%BF%CF%82
@@ -23863,6 +23973,7 @@ https://invista.gr/61430/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%
 https://invista.gr/61435/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%92%CE%BF%CF%8D%CE%BB%CE%B3%CE%B1%CF%81%CE%B7-%CE%86%CE%B3%CE%B9%CE%BF%CF%82-%CE%95%CE%BB%CE%B5%CF%85%CE%B8%CE%AD%CF%81%CE%B9%CE%BF%CF%82
 https://invista.gr/61437/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9A%CE%B1%CF%81%CE%B1%CE%BC%CF%80%CE%BF%CF%85%CF%81%CE%BD%CE%B1%CE%BA%CE%B9
 https://invista.gr/61461/%CE%9A%CE%B1%CF%84%CE%AC%CF%83%CF%84%CE%B7%CE%BC%CE%B1-%CE%86%CE%BD%CF%89-%CE%91%CE%BD%CE%B1%CE%B3%CE%AD%CE%BD%CE%BD%CE%B7%CF%83%CE%B7
+https://invista.gr/61467/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9D%CE%AD%CE%B1-%CE%9A%CF%81%CE%AE%CE%BD%CE%B7
 https://invista.gr/61474/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9B%CE%B5%CF%8D%CE%BA%CE%BF%CF%82-%CE%A0%CF%8D%CF%81%CE%B3%CE%BF%CF%82
 https://invista.gr/61477/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-3-%CE%B5%CF%80%CE%B9%CF%80%CE%AD%CE%B4%CF%89%CE%BD-%CE%A0%CE%BB%CE%B1%CE%B3%CE%B9%CE%AC%CF%81%CE%B9-%CE%98%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%AF%CE%BA%CE%B7%CF%82
 https://invista.gr/61478/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9D%CE%AD%CE%B1-%CE%9A%CF%81%CE%AE%CE%BD%CE%B7
@@ -23887,6 +23998,7 @@ https://invista.gr/61687/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%
 https://invista.gr/61707/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CE%BD%CF%84%CE%B9%CE%B3%CE%BF%CE%BD%CE%B9%CE%B4%CF%8E%CE%BD
 https://invista.gr/61717/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%92%CF%85%CE%B6%CE%AC%CE%BD%CF%84%CE%B9%CE%BF
 https://invista.gr/61729/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CE%BD%CE%AC%CE%BB%CE%B7%CF%88%CE%B7
+https://invista.gr/61730/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-%CE%98%CE%AD%CF%81%CE%BC%CE%B7-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/61734/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/61745/%CE%A0%CE%BF%CE%BB%CF%85%CF%84%CE%B5%CE%BB%CF%8E%CF%82-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-%CE%B4%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CF%83%CF%84%CE%B7%CE%BD-%CE%BA%CE%B1%CF%81%CE%B4%CE%B9%CE%AC-%CF%84%CE%B7%CF%82-%CE%98%CE%AD%CF%81%CE%BC%CE%B7%CF%82
 https://invista.gr/61746/%CE%93%CF%81%CE%B1%CF%86%CE%B5%CE%AF%CE%BF-%CE%91%CE%BD%CF%84%CE%B9%CE%B3%CE%BF%CE%BD%CE%B9%CE%B4%CF%8E%CE%BD
@@ -23925,6 +24037,7 @@ https://invista.gr/61985/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%
 https://invista.gr/61989/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%86%CE%B3%CE%B9%CE%BF%CF%82-%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7%CF%82
 https://invista.gr/61995/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A3%CE%BA%CE%B5%CF%80%CE%AC%CF%81%CE%BD%CE%B7
 https://invista.gr/61996/%CE%9F%CE%B9%CE%BA%CF%8C%CF%80%CE%B5%CE%B4%CE%BF-%CE%9D%CE%B9%CE%BA%CE%AE%CF%84%CE%B7
+https://invista.gr/61998/%CE%9A%CE%B1%CF%81%CE%B1%CE%BC%CF%80%CE%BF%CF%85%CF%81%CE%BD%CE%AC%CE%BA%CE%B9-%CE%95%CE%A0%CE%99%CE%A0%CE%9B%CE%A9%CE%9C%CE%95%CE%9D%CE%9F-%CE%B4%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1
 https://invista.gr/62000/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/62001/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/62002/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
@@ -23954,6 +24067,7 @@ https://invista.gr/62100/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-%CE%92
 https://invista.gr/62100/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-%CE%92%CE%AF%CE%BB%CE%BB%CE%B1-%CE%A1%CE%B9%CF%84%CE%B6?locale=en_US
 https://invista.gr/62101/%CE%95%CE%BC%CF%80%CF%81%CF%8C%CF%83%CE%B8%CE%B9%CE%BF-%CE%B1%CE%BD%CE%B1%CE%BA%CE%B1%CE%B9%CE%BD%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-%CE%B5%CF%80%CE%B9%CF%80%CE%BB%CF%89%CE%BC%CE%AD%CE%BD%CE%BF-%CE%BA%CE%B1%CE%B9-%CE%B5%CE%BE%CE%BF%CF%80%CE%BB%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-studio-%CF%83%CF%84%CE%B7%CE%BD-%CE%91%CE%B3%CE%AF%CF%89%CE%BD-%CE%A0%CE%AC%CE%BD%CF%84%CF%89%CE%BD-350-%CE%BC.-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF-%CE%9C%CE%B5%CF%84%CF%81%CF%8C
 https://invista.gr/62102/%CE%93%CF%81%CE%B1%CF%86%CE%B5%CE%AF%CE%BF-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
+https://invista.gr/62104/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%92%CE%AF%CE%BB%CE%BB%CE%B1-%CE%A1%CE%B9%CF%84%CE%B6
 https://invista.gr/62105/%CE%9C%CE%B5%CE%B6%CE%BF%CE%BD%CE%AD%CF%84%CE%B1-%CE%98%CE%AD%CF%81%CE%BC%CE%B7-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/62107/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%86%CE%B3%CE%B9%CE%BF%CF%82-%CE%A0%CE%B1%CE%BD%CF%84%CE%B5%CE%BB%CE%B5%CE%AE%CE%BC%CF%89%CE%BD
 https://invista.gr/62108/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%86%CE%B3%CE%B9%CE%BF%CF%82-%CE%A0%CE%B1%CE%BD%CF%84%CE%B5%CE%BB%CE%B5%CE%AE%CE%BC%CF%89%CE%BD
@@ -23963,6 +24077,7 @@ https://invista.gr/62114/%CE%A0%CE%BF%CE%BB%CF%85%CF%84%CE%B5%CE%BB%CF%8E%CF%82-
 https://invista.gr/62117/%CE%91%CE%B3%CF%81%CE%BF%CF%84%CE%B5%CE%BC%CE%AC%CF%87%CE%B9%CE%BF-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF
 https://invista.gr/62118/%CE%91%CE%B3%CF%81%CE%BF%CF%84%CE%B5%CE%BC%CE%AC%CF%87%CE%B9%CE%BF-%CE%91%CE%B3%CE%AF%CE%B1-%CE%A0%CE%B1%CF%81%CE%B1%CF%83%CE%BA%CE%B5%CF%85%CE%AE
 https://invista.gr/62119/%CE%91%CE%B3%CF%81%CE%BF%CF%84%CE%B5%CE%BC%CE%AC%CF%87%CE%B9%CE%BF-%CE%A3%CE%BF%CF%85%CF%81%CF%89%CF%84%CE%AE
+https://invista.gr/62121/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A7%CE%B1%CF%81%CE%B9%CE%BB%CE%AC%CE%BF%CF%85
 https://invista.gr/62123/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CF%81%CE%B5%CF%84%CF%83%CE%BF%CF%8D
 https://invista.gr/62123/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CF%81%CE%B5%CF%84%CF%83%CE%BF%CF%8D?locale=en_US
 https://invista.gr/62124/%CE%91%CE%B3%CF%81%CE%BF%CF%84%CE%B5%CE%BC%CE%AC%CF%87%CE%B9%CE%BF-%CE%A3%CE%BF%CF%85%CF%81%CF%89%CF%84%CE%AE
@@ -24957,6 +25072,8 @@ https://lamprakirealestate.gr/property/14449
 https://lamprakirealestate.gr/property/14450
 https://lamprakirealestate.gr/property/14451
 https://lamprakirealestate.gr/property/14452
+https://lamprakirealestate.gr/property/14453
+https://lamprakirealestate.gr/property/14454
 https://lamprakirealestate.gr/property/3459
 https://lamprakirealestate.gr/property/6653
 https://lamprakirealestate.gr/property/6984
@@ -27121,6 +27238,7 @@ https://monopoly.com.gr/el/property/TS1079
 https://monopoly.com.gr/el/property/TS1080
 https://monopoly.com.gr/el/property/TS1081
 https://monopoly.com.gr/el/property/TS1082
+https://monopoly.com.gr/el/property/TS1083
 https://monopoly.com.gr/el/property/TS326
 https://monopoly.com.gr/el/property/TS426
 https://monopoly.com.gr/el/property/TS448
@@ -27481,6 +27599,10 @@ https://monopoly40.com/estate-details.php?id=14590
 https://monopoly40.com/estate-details.php?id=14591
 https://monopoly40.com/estate-details.php?id=14592
 https://monopoly40.com/estate-details.php?id=14593
+https://monopoly40.com/estate-details.php?id=14594
+https://monopoly40.com/estate-details.php?id=14595
+https://monopoly40.com/estate-details.php?id=14596
+https://monopoly40.com/estate-details.php?id=14597
 https://mynext-home.gr/area/13458/
 https://mynext-home.gr/area/14445/
 https://mynext-home.gr/area/14449/
@@ -27574,6 +27696,7 @@ https://natiordanou.gr/el/akinito/21457345
 https://natiordanou.gr/el/akinito/21458008
 https://natiordanou.gr/el/akinito/21465528
 https://natiordanou.gr/el/akinito/21482601
+https://natiordanou.gr/el/akinito/21490400
 https://natiordanou.gr/en/propertyDetails/19021744
 https://natiordanou.gr/en/propertyDetails/20195884
 https://natiordanou.gr/en/propertyDetails/20367047
@@ -28543,6 +28666,10 @@ https://nore.gr/property/21558
 https://nore.gr/property/21559
 https://nore.gr/property/21560
 https://nore.gr/property/21561
+https://nore.gr/property/21562
+https://nore.gr/property/21569
+https://nore.gr/property/21570
+https://nore.gr/property/21571
 https://papanakli.gr/property/455/
 https://perronerealestate.gr/property/102/Diamerisma-Thermaikos
 https://perronerealestate.gr/property/103/Diamerisma-Thermaikos
@@ -29622,6 +29749,7 @@ https://remax-analogia.gr/property/4759
 https://remax-analogia.gr/property/4760
 https://remax-analogia.gr/property/4761
 https://remax-analogia.gr/property/4763
+https://remax-analogia.gr/property/4764
 https://remax-analogia.gr/property/4766
 https://remax-analogia.gr/property/4767
 https://remax-analogia.gr/property/779
@@ -30109,6 +30237,7 @@ https://rewize.com/akinito/4129
 https://rewize.com/akinito/4131
 https://rewize.com/akinito/4132
 https://rewize.com/akinito/4136
+https://rewize.com/akinito/4147
 https://rewize.com/akinito/4156
 https://rewize.com/akinito/4158
 https://rewize.com/akinito/4161
@@ -31306,6 +31435,8 @@ https://rewize.com/akinito/8235
 https://rewize.com/akinito/8236
 https://rewize.com/akinito/8237
 https://rewize.com/akinito/8238
+https://rewize.com/akinito/8239
+https://rewize.com/akinito/8242
 https://rewize.com/akinito/828
 https://rewize.com/akinito/915
 https://rewize.com/akinito/944
@@ -31501,6 +31632,7 @@ https://skoreal.gr/property/11205
 https://skoreal.gr/property/11441
 https://skoreal.gr/property/12062
 https://skoreal.gr/property/12330
+https://skoreal.gr/property/12374
 https://skoreal.gr/property/12387
 https://skoreal.gr/property/12620
 https://skoreal.gr/property/12685
@@ -32280,7 +32412,14 @@ https://skoreal.gr/property/25554
 https://skoreal.gr/property/25560
 https://skoreal.gr/property/25561
 https://skoreal.gr/property/25562
+https://skoreal.gr/property/25568
+https://skoreal.gr/property/25569
 https://skoreal.gr/property/2557
+https://skoreal.gr/property/25575
+https://skoreal.gr/property/25578
+https://skoreal.gr/property/25581
+https://skoreal.gr/property/25587
+https://skoreal.gr/property/25598
 https://skoreal.gr/property/26338/Apothiki-Malakopi
 https://skoreal.gr/property/26380/Apothiki-Ampelokipoi
 https://skoreal.gr/property/26425/Katastima-Kalamaria
@@ -32362,6 +32501,7 @@ https://squaremeter.gr/properties/30106/
 https://squaremeter.gr/properties/30134/
 https://squaremeter.gr/properties/30160/
 https://squaremeter.gr/properties/30188/
+https://squaremeter.gr/properties/30222/
 https://stavrosioannidis.com/en/property/1040
 https://stavrosioannidis.com/en/property/1406
 https://stavrosioannidis.com/en/property/155
@@ -34280,6 +34420,7 @@ https://www.2310realestate.gr/estate_details_listing.php?dios_code=218010
 https://www.2310realestate.gr/estate_details_listing.php?dios_code=218042
 https://www.2310realestate.gr/estate_details_listing.php?dios_code=218043
 https://www.2310realestate.gr/estate_details_listing.php?dios_code=218077
+https://www.2310realestate.gr/estate_details_listing.php?dios_code=218083
 https://www.2310realestate.gr/estate_details_listing.php?dios_code=218091
 https://www.2310realestate.gr/estate_details_listing.php?dios_code=218167
 https://www.2310realestate.gr/estate_details_listing.php?dios_code=218180
@@ -35086,6 +35227,7 @@ https://www.abitazione.gr/property/2623
 https://www.abitazione.gr/property/2624
 https://www.abitazione.gr/property/2625
 https://www.abitazione.gr/property/2626
+https://www.abitazione.gr/property/2627
 https://www.abitazione.gr/property/306/Agrotemachio-Thermi
 https://www.abitazione.gr/property/354
 https://www.abitazione.gr/property/370
@@ -35906,6 +36048,7 @@ https://www.angelou-realestate.gr/single-property-page.php?id=847&sr=1
 https://www.angelou-realestate.gr/single-property-page.php?id=848&sr=1
 https://www.angelou-realestate.gr/single-property-page.php?id=849&sr=1
 https://www.angelou-realestate.gr/single-property-page.php?id=850&sr=1
+https://www.angelou-realestate.gr/single-property-page.php?id=852&sr=1
 https://www.antoniouhome.gr/property/167
 https://www.antoniouhome.gr/property/171
 https://www.antoniouhome.gr/property/172
@@ -36162,6 +36305,7 @@ https://www.best-house.gr/akinito/566-garsoniera-51tm-a7644
 https://www.best-house.gr/akinito/567-garsoniera-60tm-l7645
 https://www.best-house.gr/akinito/568-diamerisma-76tm-a7646
 https://www.best-house.gr/akinito/569-diamerisma-74tm-l7647
+https://www.best-house.gr/akinito/570-diamerisma-100tm-l7648
 https://www.best-house.gr/akinito/79-epixeirisi-30tm-z7164
 https://www.bitsimis-real-homes.gr/property/1004
 https://www.bitsimis-real-homes.gr/property/107/%CE%9F%CE%B9%CE%BA%CF%8C%CF%80%CE%B5%CE%B4%CE%BF-%CE%9A%CE%B1%CE%BB%CE%BB%CE%AF%CE%BD%CE%B4%CE%BF%CE%B9%CE%B1
@@ -36358,6 +36502,9 @@ https://www.bitsimis-real-homes.gr/property/3063
 https://www.bitsimis-real-homes.gr/property/3064
 https://www.bitsimis-real-homes.gr/property/3065
 https://www.bitsimis-real-homes.gr/property/3067
+https://www.bitsimis-real-homes.gr/property/3068
+https://www.bitsimis-real-homes.gr/property/3069
+https://www.bitsimis-real-homes.gr/property/3070
 https://www.bitsimis-real-homes.gr/property/695
 https://www.bitsimis-real-homes.gr/property/695?language=en
 https://www.bluestonerealty.gr/el/akinito/15373024
@@ -36693,6 +36840,8 @@ https://www.bluestonerealty.gr/el/akinito/21475673
 https://www.bluestonerealty.gr/el/akinito/21480187
 https://www.bluestonerealty.gr/el/akinito/21482547
 https://www.bluestonerealty.gr/el/akinito/21483743
+https://www.bluestonerealty.gr/el/akinito/21491894
+https://www.bluestonerealty.gr/el/akinito/21494455
 https://www.casa-dk.gr/property/504/Biomichanikos%20Choros-Kallithea
 https://www.casa-dk.gr/property/584
 https://www.casa-dk.gr/property/614/Agrotemachio-Kassandra
@@ -39122,6 +39271,7 @@ https://www.elgrekorealestate.com/gr/property/show/2752531/
 https://www.elgrekorealestate.com/gr/property/show/2837576/
 https://www.elgrekorealestate.com/gr/property/show/2837696/
 https://www.elgrekorealestate.com/gr/property/show/2837714/
+https://www.elgrekorealestate.com/gr/property/show/2837826/
 https://www.elgrekorealestate.com/gr/property/show/435021/
 https://www.elgrekorealestate.com/gr/property/show/435083/
 https://www.elgrekorealestate.com/gr/property/show/435363/
@@ -39133,6 +39283,7 @@ https://www.elgrekorealestate.com/gr/property/show/435646/
 https://www.elgrekorealestate.com/gr/property/show/436540/
 https://www.elgrekorealestate.com/gr/property/show/436542/
 https://www.elgrekorealestate.com/gr/property/show/436683/
+https://www.elgrekorealestate.com/gr/property/show/436753/
 https://www.elgrekorealestate.com/gr/property/show/436883/
 https://www.elgrekorealestate.com/gr/property/show/437093/
 https://www.elgrekorealestate.com/gr/property/show/437278/
@@ -39144,6 +39295,7 @@ https://www.elgrekorealestate.com/gr/property/show/437331/
 https://www.elgrekorealestate.com/gr/property/show/437405/
 https://www.elgrekorealestate.com/gr/property/show/437443/
 https://www.elgrekorealestate.com/gr/property/show/437484/
+https://www.elgrekorealestate.com/gr/property/show/437516/
 https://www.elgrekorealestate.com/gr/property/show/437618/
 https://www.elgrekorealestate.com/gr/property/show/437719/
 https://www.elgrekorealestate.com/gr/property/show/437738/
@@ -39187,10 +39339,12 @@ https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b2%ce%af%ce%bb%ce%b1-150-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7-%cf%83%ce%ac%ce%bd%ce%b7-%cf%87%ce%b1%ce%bb%ce%ba%ce%b9%ce%b4-2/
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-110-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%ba%ce%b1%ce%bb%ce%b1%ce%bc-2/
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-110-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%ba%ce%b1%ce%bb%ce%b1%ce%bc/
+https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-118-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%ba%ce%b1%ce%bb%ce%b1%ce%bc-2/
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-168-%cf%84-%ce%bc-%ce%ba%ce%b1%ce%bb%ce%b1%ce%bc%ce%b1%cf%81%ce%b9%ce%ac/
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b9%cf%80%ce%bb%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-a3_11-114-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd/
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b9%cf%80%ce%bb%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-a3_9-109-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd/
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-200-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf-%cf%89%cf%81%ce%b1%cf%8c%ce%ba%ce%b1/
+https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-390-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf-%ce%bc%ce%b5%ce%bb%ce%b9/
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-400-%cf%84-%ce%bc-%cf%80%ce%bf%cf%84%ce%af%ce%b4%ce%b1%ce%b9%ce%b1-%cf%87/
 https://www.ellasestate.com/el/property/%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-4000-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7-%cf%87%ce%b1%ce%bd%ce%b9%ce%ac-%cf%87/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%b1%ce%b3%cf%81%ce%bf%cf%84%ce%b5%ce%bc%ce%ac%cf%87%ce%b9%ce%bf-5000-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7-%ce%bd%ce%ad%ce%b1-%cf%86%cf%8e/
@@ -39238,10 +39392,13 @@ https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-%ce%b418-83-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7-%ce%bd%ce%ad%ce%b1-%ce%ba%ce%b1%ce%bb%ce%bb/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-100-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%b5%ce%bb%ce%b9%ce%ac-%ce%bd%ce%b9%ce%ba%ce%ae/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-101-%cf%84-%ce%bc-s2-%cf%83%cf%84%ce%b7-%ce%bd%ce%b9%ce%ba%ce%ae%cf%84%ce%b7-%cf%87%ce%b1/
+https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-106-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf%cf%85%cf%82-%ce%bc%cf%8c%ce%bb%ce%bf%cf%85%cf%82/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-108-%cf%84-%ce%bc-%ce%ba2-%cf%83%cf%84%ce%b9%cf%82-%ce%ba%ce%b1%ce%bb%cf%8d%ce%b2%ce%b5/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-108-%cf%84-%ce%bc-%ce%ba3-%cf%83%cf%84%ce%b9%cf%82-%ce%ba%ce%b1%ce%bb%cf%8d%ce%b2%ce%b5/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-108-%cf%84-%ce%bc-%ce%ba5-%cf%83%cf%84%ce%b9%cf%82-%ce%ba%ce%b1%ce%bb%cf%8d%ce%b2%ce%b5/
+https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-110-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%ac%cf%86%cf%85%cf%84%ce%bf-%cf%87%ce%b1/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-110-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7-%ce%bd%ce%ad%ce%b1-%ce%ba%ce%b1%ce%bb%ce%bb/
+https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-112-%cf%84-%ce%bc-%cf%83%cf%84%ce%b1-%ce%bd%ce%ad%ce%b1-%cf%80%ce%bb%ce%ac%ce%b3%ce%b9%ce%b1/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-112-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%ba%ce%b1%cf%83%cf%83%ce%ac%ce%bd%ce%b4%cf%81%ce%b1/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-115-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%ba%cf%81%cf%85%ce%bf%cf%80%ce%b7%ce%b3%ce%ae/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-115-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7-%cf%83%cf%89%ce%b6%cf%8c%cf%80%ce%bf%ce%bb%ce%b7-%cf%87-2/
@@ -39257,6 +39414,7 @@ https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-132-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7-%ce%bd%ce%ad%ce%b1-%cf%83%ce%ba%ce%b9%cf%8e%ce%bd/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-150-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7-%cf%87%ce%b1%ce%bd%ce%b9%cf%8e%cf%84%ce%b7-%cf%87/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-160-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%ba%ce%b1%ce%bb%ce%b1%ce%bc%ce%b1%cf%81%ce%b9%ce%ac/
+https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-160-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf-%cf%80%ce%bf%cf%83%ce%b5%ce%af%ce%b4%ce%b9-%cf%87/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-165-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%cf%80%ce%b5%cf%81%ce%b1%ce%af%ce%b1-%ce%b8%ce%b5%cf%81/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-200-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%b5%ce%bb%ce%ac%ce%bd%ce%b7-%cf%87%ce%b1/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-74-%cf%84-%ce%bc-%ce%b110-%cf%83%cf%84%ce%b7-%ce%bd%ce%b9%ce%ba%ce%ae%cf%84%ce%b7-%cf%87/
@@ -39292,6 +39450,7 @@ https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-310-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf%cf%85%cf%82-%ce%bd%ce%ad%ce%bf%cf%85/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-361-%cf%84-%ce%bc-%ce%b5%cf%80%ce%b1%ce%bd%ce%bf%ce%bc%ce%ae/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-438-%cf%84-%ce%bc-%cf%83%cf%84%ce%b1-%cf%86%ce%bb%ce%bf%ce%b3%ce%b7/
+https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-360-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%ce%ba%cf%81%cf%85%ce%bf%cf%80%ce%b7%ce%b3%ce%ae/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-617-%cf%84-%ce%bc-%cf%83%cf%84%ce%b1-%cf%86%ce%bb%ce%bf%ce%b3%ce%b7%cf%84%ce%ac-%cf%87/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%cf%80%ce%bf%ce%bb%cf%85%cf%84%ce%b5%ce%bb%ce%ad%cf%82-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-120-%cf%84-%ce%bc-%cf%83/
 https://www.ellasestate.com/el/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%cf%80%ce%bf%ce%bb%cf%85%cf%84%ce%b5%ce%bb%ce%ad%cf%82-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-156-%cf%84-%ce%bc-%cf%83-2/
@@ -40082,6 +40241,7 @@ https://www.ellasestate.com/rs/property/na-prodaju-stan-110-m%c2%b2-u-kalamariji
 https://www.ellasestate.com/rs/property/na-prodaju-stan-118-m%c2%b2-u-kalamariji-solun-2/
 https://www.ellasestate.com/rs/property/na-prodaju-stan-118-m%c2%b2-u-kalamariji-solun/
 https://www.ellasestate.com/rs/property/na-prodaju-stan-168-m%c2%b2-kalamaria-solun/
+https://www.ellasestate.com/rs/property/na-prodaju-zemljiste-od-360-m2-u-kriopigi-halkidiki/
 https://www.ellasestate.com/rs/property/na-prodaju-zemljiste-od-400-m%c2%b2-potidaia-halkidiki/
 https://www.ellasestate.com/rs/property/na-prodaju-zemljiste-od-4000-m%c2%b2-u-haniotiju-halkidiki/
 https://www.ellasestate.com/rs/property/na-prodaju-zemljiste-od-5490-m2-elani-halkidiki/
@@ -40451,6 +40611,7 @@ https://www.enoikiaseiskatoikionthessaloniki.gr/property/1708
 https://www.enoikiaseiskatoikionthessaloniki.gr/property/1709
 https://www.enoikiaseiskatoikionthessaloniki.gr/property/1710
 https://www.enoikiaseiskatoikionthessaloniki.gr/property/1711
+https://www.enoikiaseiskatoikionthessaloniki.gr/property/1713/enoikiaseis-katoikion-thessaloniki
 https://www.ependisis-akiniton.gr/property/1001
 https://www.ependisis-akiniton.gr/property/1002
 https://www.ependisis-akiniton.gr/property/1002/Ktirio%20Epaggelmatiko-Echedoros
@@ -41449,6 +41610,8 @@ https://www.forumland.gr/faliro-gkarsoniera-pros-polisi_F-25254.html
 https://www.forumland.gr/faliro-gkarsoniera-pros-polisi_F-25290.html
 https://www.forumland.gr/faliro-gkarsoniera-pros-polisi_F-25587.html
 https://www.forumland.gr/faliro-gkarsoniera-pros-polisi_F-25726.html
+https://www.forumland.gr/faliro-gkarsoniera-pros-polisi_F-25926.html
+https://www.forumland.gr/faliro-gkarsoniera-pros-polisi_F-25927.html
 https://www.forumland.gr/faliro-grafeio-pros-polisi_F-25399.html
 https://www.forumland.gr/faliro-katastima-pros-enoikiasi_F-14835.html
 https://www.forumland.gr/faliro-studio-pros-polisi_F-25249.html
@@ -41596,6 +41759,7 @@ https://www.forumland.gr/istoriko-kentro-gkarsoniera-pros-polisi_F-25714.html
 https://www.forumland.gr/istoriko-kentro-gkarsoniera-pros-polisi_F-25745.html
 https://www.forumland.gr/istoriko-kentro-gkarsoniera-pros-polisi_F-25810.html
 https://www.forumland.gr/istoriko-kentro-gkarsoniera-pros-polisi_F-25853.html
+https://www.forumland.gr/istoriko-kentro-gkarsoniera-pros-polisi_F-25930.html
 https://www.forumland.gr/istoriko-kentro-grafeio-pros-enoikiasi_F-20325.html
 https://www.forumland.gr/istoriko-kentro-grafeio-pros-enoikiasi_F-20339.html
 https://www.forumland.gr/istoriko-kentro-grafeio-pros-enoikiasi_F-22107.html
@@ -42023,6 +42187,8 @@ https://www.forumland.gr/kalamaria-kentro-mezoneta-pros-polisi_F-25189.html
 https://www.forumland.gr/kalamaria-kentro-mezoneta-pros-polisi_F-25431.html
 https://www.forumland.gr/kalamaria-kentro-mezoneta-pros-polisi_F-25553.html
 https://www.forumland.gr/kalamaria-kentro-mezoneta-pros-polisi_F-25784.html
+https://www.forumland.gr/kalamaria-kentro-mezoneta-pros-polisi_F-25922.html
+https://www.forumland.gr/kalamaria-kentro-mezoneta-pros-polisi_F-25923.html
 https://www.forumland.gr/kalamaria-kentro-studio-pros-polisi_F-23753.html
 https://www.forumland.gr/kalamaria-kifisia-diamerisma-pros-enoikiasi_F-24848.html
 https://www.forumland.gr/kalamaria-kifisia-diamerisma-pros-enoikiasi_F-25183.html
@@ -42605,6 +42771,7 @@ https://www.forumland.gr/papafi-toympa-gkarsoniera-pros-polisi_F-24814.html
 https://www.forumland.gr/papafi-toympa-gkarsoniera-pros-polisi_F-25123.html
 https://www.forumland.gr/papafi-toympa-gkarsoniera-pros-polisi_F-25591.html
 https://www.forumland.gr/papafi-toympa-gkarsoniera-pros-polisi_F-25718.html
+https://www.forumland.gr/papafi-toympa-gkarsoniera-pros-polisi_F-25921.html
 https://www.forumland.gr/papafi-toympa-studio-pros-polisi_F-25125.html
 https://www.forumland.gr/peraia-diamerisma-pros-enoikiasi_F-24701.html
 https://www.forumland.gr/peraia-diamerisma-pros-enoikiasi_F-25166.html
@@ -43114,11 +43281,13 @@ https://www.forumland.gr/thermi-kentro-gkarsoniera-pros-polisi_F-25890.html
 https://www.forumland.gr/thermi-kentro-grafeio-pros-enoikiasi_F-24491.html
 https://www.forumland.gr/thermi-kentro-grafeio-pros-enoikiasi_F-25564.html
 https://www.forumland.gr/thermi-kentro-grafeio-pros-enoikiasi_F-25696.html
+https://www.forumland.gr/thermi-kentro-grafeio-pros-polisi_F-25920.html
 https://www.forumland.gr/thermi-kentro-katastima-pros-enoikiasi_F-24170.html
 https://www.forumland.gr/thermi-kentro-katastima-pros-enoikiasi_F-24473.html
 https://www.forumland.gr/thermi-kentro-katastima-pros-enoikiasi_F-25163.html
 https://www.forumland.gr/thermi-kentro-katastima-pros-enoikiasi_F-25565.html
 https://www.forumland.gr/thermi-kentro-katastima-pros-enoikiasi_F-25697.html
+https://www.forumland.gr/thermi-kentro-katastima-pros-polisi_F-25919.html
 https://www.forumland.gr/thermi-kentro-mezoneta-pros-enoikiasi_F-24434.html
 https://www.forumland.gr/thermi-kentro-mezoneta-pros-enoikiasi_F-24997.html
 https://www.forumland.gr/thermi-kentro-mezoneta-pros-enoikiasi_F-25261.html
@@ -43206,6 +43375,7 @@ https://www.forumland.gr/toympa-ano-diamerisma-pros-polisi_F-25135.html
 https://www.forumland.gr/toympa-ano-diamerisma-pros-polisi_F-25199.html
 https://www.forumland.gr/toympa-ano-diamerisma-pros-polisi_F-25750.html
 https://www.forumland.gr/toympa-ano-diamerisma-pros-polisi_F-25752.html
+https://www.forumland.gr/toympa-ano-diamerisma-pros-polisi_F-25928.html
 https://www.forumland.gr/toympa-ano-gkarsoniera-pros-polisi_F-23534.html
 https://www.forumland.gr/toympa-ano-gkarsoniera-pros-polisi_F-24980.html
 https://www.forumland.gr/toympa-ano-gkarsoniera-pros-polisi_F-24981.html
@@ -43292,6 +43462,7 @@ https://www.forumland.gr/xarilaoy-diamerisma-pros-polisi_F-25474.html
 https://www.forumland.gr/xarilaoy-diamerisma-pros-polisi_F-25588.html
 https://www.forumland.gr/xarilaoy-diamerisma-pros-polisi_F-25629.html
 https://www.forumland.gr/xarilaoy-diamerisma-pros-polisi_F-25866.html
+https://www.forumland.gr/xarilaoy-diamerisma-pros-polisi_F-25918.html
 https://www.forumland.gr/xarilaoy-gkarsoniera-pros-enoikiasi_F-25352.html
 https://www.forumland.gr/xarilaoy-gkarsoniera-pros-enoikiasi_F-25638.html
 https://www.forumland.gr/xarilaoy-gkarsoniera-pros-enoikiasi_F-25732.html
@@ -43300,6 +43471,8 @@ https://www.forumland.gr/xarilaoy-gkarsoniera-pros-polisi_F-25480.html
 https://www.forumland.gr/xarilaoy-gkarsoniera-pros-polisi_F-25481.html
 https://www.forumland.gr/xarilaoy-gkarsoniera-pros-polisi_F-25589.html
 https://www.forumland.gr/xarilaoy-gkarsoniera-pros-polisi_F-25887.html
+https://www.forumland.gr/xarilaoy-gkarsoniera-pros-polisi_F-25924.html
+https://www.forumland.gr/xarilaoy-gkarsoniera-pros-polisi_F-25925.html
 https://www.forumland.gr/xarilaoy-mezoneta-pros-polisi_F-24640.html
 https://www.forumland.gr/xarilaoy-mezoneta-pros-polisi_F-25058.html
 https://www.forumland.gr/xarilaoy-troxiodromika-diamerisma-pros-enoikiasi_F-25735.html
@@ -45309,6 +45482,7 @@ https://www.greenandgrey.gr/property/3471
 https://www.greenandgrey.gr/property/3472
 https://www.greenandgrey.gr/property/3473
 https://www.greenandgrey.gr/property/3474
+https://www.greenandgrey.gr/property/3475
 https://www.greenandgrey.gr/property/380/Xenodocheio-Thessaloniki%20kentro
 https://www.greenandgrey.gr/property/391/Biotechnikos%20Choros-Stathmos%20OSE
 https://www.greenandgrey.gr/property/398/Oikopedo-Thermi
@@ -45350,6 +45524,7 @@ https://www.grekodom.gr/realtyobject/10145-poleitai-xenodoheio-1300-m2-sti-rodo
 https://www.grekodom.gr/realtyobject/1015-poleitai-xenodoheio-1000-m2-stin-kassand
 https://www.grekodom.gr/realtyobject/1017-poleitai-vila-260-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/10171-poleitai-xenodoheio-4600-m2-stin-kerkur
+https://www.grekodom.gr/realtyobject/1018-poleitai-gi-4000-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/10181-poleitai-monokatoikia-405-m2-stin-athin
 https://www.grekodom.gr/realtyobject/10182-poleitai-ktirio-964-m2-stin-attiki
 https://www.grekodom.gr/realtyobject/10193-poleitai-gi-4000-m2-sto-loutraki
@@ -45987,6 +46162,7 @@ https://www.grekodom.gr/realtyobject/15208-poleitai-gi-500-m2-sto-kriaritsi
 https://www.grekodom.gr/realtyobject/15211-poleitai-gi-500-m2-sto-kriaritsi
 https://www.grekodom.gr/realtyobject/15213-poleitai-ktirio-1000-m2-stin-anatoliki
 https://www.grekodom.gr/realtyobject/15267-poleitai-mezoneta-87-m2-sti-pafo
+https://www.grekodom.gr/realtyobject/15269-poleitai-mezoneta-87-m2-sti-pafo
 https://www.grekodom.gr/realtyobject/15270-poleitai-mezoneta-100-m2-sti-pafo
 https://www.grekodom.gr/realtyobject/15271-poleitai-mezoneta-100-m2-sti-pafo
 https://www.grekodom.gr/realtyobject/15273-poleitai-mezoneta-100-m2-sti-pafo
@@ -48264,6 +48440,7 @@ https://www.grekodom.gr/realtyobject/33860-poleitai-mezoneta-160-m2-sti-lemeso
 https://www.grekodom.gr/realtyobject/33867-poleitai-diamerisma-212-m2-sti-lemeso
 https://www.grekodom.gr/realtyobject/33874-poleitai-gi-3000-m2-stin-kerkura
 https://www.grekodom.gr/realtyobject/3388-poleitai-gi-8800-m2-stin-pieria
+https://www.grekodom.gr/realtyobject/33887-poleitai-vila-180-m2-sti-lemeso
 https://www.grekodom.gr/realtyobject/33894-poleitai-diamerisma-168-m2-sti-lemeso
 https://www.grekodom.gr/realtyobject/33896-poleitai-gi-538-m2-sti-thasso
 https://www.grekodom.gr/realtyobject/33903-poleitai-epiheirisi-713-m2-stin-kerkura
@@ -48296,6 +48473,7 @@ https://www.grekodom.gr/realtyobject/34066-poleitai-gi-4576-m2-stin-kerkura
 https://www.grekodom.gr/realtyobject/34069-poleitai-gi-3500-m2-stin-kerkura
 https://www.grekodom.gr/realtyobject/3408-poleitai-gi-1750-m2-stin-pieria
 https://www.grekodom.gr/realtyobject/34119-poleitai-ktirio-270-m2-stin-athina
+https://www.grekodom.gr/realtyobject/3413-poleitai-gi-4000-m2-stin-pieria
 https://www.grekodom.gr/realtyobject/34134-poleitai-ktirio-400-m2-stin-athina
 https://www.grekodom.gr/realtyobject/34136-poleitai-gi-416-m2-stin-kriti
 https://www.grekodom.gr/realtyobject/34137-poleitai-gi-438-m2-stin-kriti
@@ -48366,6 +48544,7 @@ https://www.grekodom.gr/realtyobject/34542-poleitai-epiheirisi-612-m2-stin-kriti
 https://www.grekodom.gr/realtyobject/34545-poleitai-gi-9500-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/34548-poleitai-vila-298-m2-sti-halkidiki
 https://www.grekodom.gr/realtyobject/3455-poleitai-gi-4589-m2-sti-sithonia
+https://www.grekodom.gr/realtyobject/34555-poleitai-gi-4000-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/34571-poleitai-gi-468-m2-stin-kriti
 https://www.grekodom.gr/realtyobject/34573-poleitai-gi-55000-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/34578-poleitai-gi-1833-m2-stin-kassandra
@@ -48509,6 +48688,7 @@ https://www.grekodom.gr/realtyobject/35371-poleitai-ktirio-1163-m2-sti-thessalon
 https://www.grekodom.gr/realtyobject/35372-poleitai-vila-235-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/35378-poleitai-vila-sti-lemeso
 https://www.grekodom.gr/realtyobject/35394-poleitai-monokatoikia-158-m2-stin-kassa
+https://www.grekodom.gr/realtyobject/35427-poleitai-gi-8000-m2-sta-dodekanisa
 https://www.grekodom.gr/realtyobject/35429-poleitai-gi-10000-m2-sti-sithonia
 https://www.grekodom.gr/realtyobject/35449-poleitai-gi-257-m2-sti-thessaloniki
 https://www.grekodom.gr/realtyobject/3546-poleitai-vila-250-m2-stin-kerkura
@@ -48575,6 +48755,7 @@ https://www.grekodom.gr/realtyobject/35771-poleitai-gi-4000-m2-stin-kerkura
 https://www.grekodom.gr/realtyobject/35776-poleitai-gi-1300-m2-sti-sithonia
 https://www.grekodom.gr/realtyobject/35777-enoikiazetai-epiheirisi-50-m2-stin-pier
 https://www.grekodom.gr/realtyobject/35781-poleitai-gi-21000-m2-stin-kerkura
+https://www.grekodom.gr/realtyobject/3579-poleitai-monokatoikia-70-m2-stin-kentrik
 https://www.grekodom.gr/realtyobject/35791-poleitai-epaggelmatiko-horo-660-m2-stin
 https://www.grekodom.gr/realtyobject/35799-enoikiazetai-epiheirisi-60-m2-stin-pier
 https://www.grekodom.gr/realtyobject/35801-poleitai-ktirio-918-m2-stin-athina
@@ -48591,6 +48772,7 @@ https://www.grekodom.gr/realtyobject/35829-poleitai-diamerisma-70-m2-stin-athina
 https://www.grekodom.gr/realtyobject/3583-poleitai-epiheirisi-200-m2-stin-kerkura
 https://www.grekodom.gr/realtyobject/35836-poleitai-gi-847-m2-stin-evoia
 https://www.grekodom.gr/realtyobject/35842-poleitai-epiheirisi-556-m2-stin-kriti
+https://www.grekodom.gr/realtyobject/35846-poleitai-epiheirisi-200-m2-stin-kriti
 https://www.grekodom.gr/realtyobject/35874-poleitai-diamerisma-100-m2-stin-athina
 https://www.grekodom.gr/realtyobject/35876-poleitai-epiheirisi-112-m2-stin-pieria
 https://www.grekodom.gr/realtyobject/35877-poleitai-gi-1000-m2-stin-attiki
@@ -49187,6 +49369,7 @@ https://www.grekodom.gr/realtyobject/4016-poleitai-vila-380-m2-stin-athina
 https://www.grekodom.gr/realtyobject/4024-poleitai-epiheirisi-1000-m2-stin-pieria
 https://www.grekodom.gr/realtyobject/4028-poleitai-mezoneta-218-m2-stin-attiki
 https://www.grekodom.gr/realtyobject/4029-poleitai-mezoneta-300-m2-stin-attiki
+https://www.grekodom.gr/realtyobject/4040-poleitai-gi-6000-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/4044-poleitai-xenodoheio-800-m2-stin-kerkura
 https://www.grekodom.gr/realtyobject/4055-poleitai-mezoneta-470-m2-stin-athina
 https://www.grekodom.gr/realtyobject/4059-poleitai-epiheirisi-130-m2-stin-kerkura
@@ -49217,6 +49400,7 @@ https://www.grekodom.gr/realtyobject/4197-poleitai-gi-11875-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/4222-poleitai-mezoneta-187-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/4223-poleitai-monokatoikia-400-m2-stin-attiki
 https://www.grekodom.gr/realtyobject/4224-poleitai-gi-4500-m2-sti-thasso
+https://www.grekodom.gr/realtyobject/4229-poleitai-mezoneta-180-m2-stin-attiki
 https://www.grekodom.gr/realtyobject/4241-poleitai-gi-8932-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/4279-poleitai-monokatoikia-185-m2-stin-attiki
 https://www.grekodom.gr/realtyobject/4295-poleitai-gi-6374-m2-sta-ionia-nisia
@@ -49301,6 +49485,7 @@ https://www.grekodom.gr/realtyobject/4890-poleitai-gi-8000-m2-stin-dutiki-pelopo
 https://www.grekodom.gr/realtyobject/4913-poleitai-gi-10000-m2-stin-pieria
 https://www.grekodom.gr/realtyobject/4914-poleitai-gi-400-m2-stin-pieria
 https://www.grekodom.gr/realtyobject/4936-poleitai-monokatoikia-200-m2-stin-attiki
+https://www.grekodom.gr/realtyobject/494-poleitai-vila-230-m2-stin-pieria
 https://www.grekodom.gr/realtyobject/4941-poleitai-gi-15000-m2-stin-kerkura
 https://www.grekodom.gr/realtyobject/4943-poleitai-ktirio-804-m2-stin-athina
 https://www.grekodom.gr/realtyobject/4946-poleitai-vila-153-m2-stin-kerkura
@@ -49419,7 +49604,9 @@ https://www.grekodom.gr/realtyobject/5671-poleitai-epiheirisi-105-m2-stin-evoia
 https://www.grekodom.gr/realtyobject/5674-poleitai-gi-5568-m2-ston-tho
 https://www.grekodom.gr/realtyobject/568-poleitai-gi-274615-m2-stin-kriti
 https://www.grekodom.gr/realtyobject/5680-poleitai-gi-2000-m2-stin-kerkura
+https://www.grekodom.gr/realtyobject/5689-poleitai-gi-2000-m2-stin-evoia
 https://www.grekodom.gr/realtyobject/5690-poleitai-monokatoikia-110-m2-stin-kassan
+https://www.grekodom.gr/realtyobject/56907-poleitai-diamerisma-66-m2-stin-kriti
 https://www.grekodom.gr/realtyobject/5703-poleitai-gi-8620-m2-ston-tho
 https://www.grekodom.gr/realtyobject/5704-poleitai-epiheirisi-880-m2-stin-athina
 https://www.grekodom.gr/realtyobject/5713-poleitai-gi-153-m2-sta-ionia-nisia
@@ -49573,6 +49760,7 @@ https://www.grekodom.gr/realtyobject/6492-poleitai-vila-420-m2-stin-kerkura
 https://www.grekodom.gr/realtyobject/6497-poleitai-vila-450-m2-stin-peloponniso
 https://www.grekodom.gr/realtyobject/6500-poleitai-mezoneta-235-m2-stin-athina
 https://www.grekodom.gr/realtyobject/6509-poleitai-vila-484-m2-stin-dutiki-pelopon
+https://www.grekodom.gr/realtyobject/65251-poleitai-diamerisma-28-m2-stin-athina
 https://www.grekodom.gr/realtyobject/6538-poleitai-gi-8243-m2-stin-kriti
 https://www.grekodom.gr/realtyobject/6544-poleitai-gi-350-m2-stin-evoia
 https://www.grekodom.gr/realtyobject/6546-poleitai-gi-300-m2-stin-evoia
@@ -49609,6 +49797,8 @@ https://www.grekodom.gr/realtyobject/66650-poleitai-gi-11212-m2-sti-lemeso
 https://www.grekodom.gr/realtyobject/66812-poleitai-monokatoikia-95-m2-sti-pafo
 https://www.grekodom.gr/realtyobject/6684-poleitai-gi-4025-m2-stin-kassandra
 https://www.grekodom.gr/realtyobject/6719-poleitai-diamerisma-125-m2-stin-pieria
+https://www.grekodom.gr/realtyobject/67193-poleitai-diamerisma-33-m2-stin-kriti
+https://www.grekodom.gr/realtyobject/67209-poleitai-diamerisma-30-m2-sti-thessalon
 https://www.grekodom.gr/realtyobject/67309-poleitai-gi-860-m2-sta-ionia-nisia
 https://www.grekodom.gr/realtyobject/67310-poleitai-diamerisma-70-m2-sti-thessalon
 https://www.grekodom.gr/realtyobject/67311-poleitai-diamerisma-57-m2-sti-thessalon
@@ -49620,6 +49810,15 @@ https://www.grekodom.gr/realtyobject/67317-poleitai-diamerisma-112-m2-sti-thessa
 https://www.grekodom.gr/realtyobject/6733-poleitai-gi-5450-m2-sti-sithonia
 https://www.grekodom.gr/realtyobject/6744-poleitai-monokatoikia-120-m2-stin-attiki
 https://www.grekodom.gr/realtyobject/6745-poleitai-gi-600-m2-stin-kriti
+https://www.grekodom.gr/realtyobject/67457-poleitai-sugkrotima-540-m2-stin-kassand
+https://www.grekodom.gr/realtyobject/67458-poleitai-diamerisma-50-m2-sti-thessalon
+https://www.grekodom.gr/realtyobject/67459-poleitai-gi-2013-m2-stin-kerkura
+https://www.grekodom.gr/realtyobject/67460-poleitai-monokatoikia-205-m2-ston-volo
+https://www.grekodom.gr/realtyobject/67461-poleitai-diamerisma-60-m2-sti-thessalon
+https://www.grekodom.gr/realtyobject/67462-poleitai-diamerisma-70-m2-stin-kassandr
+https://www.grekodom.gr/realtyobject/67463-poleitai-gi-416-m2-ston-volo---pilio
+https://www.grekodom.gr/realtyobject/67464-poleitai-gi-406-m2-ston-volo---pilio
+https://www.grekodom.gr/realtyobject/67465-poleitai-vila-1150-m2-sti-thessaloniki
 https://www.grekodom.gr/realtyobject/6752-poleitai-gi-200-m2-stin-dutiki-peloponni
 https://www.grekodom.gr/realtyobject/6753-poleitai-gi-16200-m2-stin-dutiki-pelopon
 https://www.grekodom.gr/realtyobject/6771-poleitai-monokatoikia-84-m2-sti-thasso
@@ -50247,6 +50446,8 @@ https://www.hellenic-home.gr/property.php?id=9260
 https://www.hellenic-home.gr/property.php?id=9261
 https://www.hellenic-home.gr/property.php?id=9262
 https://www.hellenic-home.gr/property.php?id=9263
+https://www.hellenic-home.gr/property.php?id=9264
+https://www.hellenic-home.gr/property.php?id=9265
 https://www.hellenic-home.gr/property.php?id=9266
 https://www.hellenic-home.gr/property.php?id=9267
 https://www.hellenic-home.gr/property.php?id=9268
@@ -50572,6 +50773,7 @@ https://www.idealproperties.gr/property/1514
 https://www.idealproperties.gr/property/1520
 https://www.idealproperties.gr/property/1560
 https://www.idealproperties.gr/property/1563
+https://www.idealproperties.gr/property/1564
 https://www.idealproperties.gr/property/1566
 https://www.idealproperties.gr/property/1574
 https://www.idealproperties.gr/property/1579
@@ -50677,6 +50879,8 @@ https://www.ikima.gr/el/properties/1570899
 https://www.ikima.gr/el/properties/1671861
 https://www.ikima.gr/el/properties/1708653
 https://www.ikima.gr/el/properties/1778879
+https://www.ikima.gr/el/properties/1801681
+https://www.ikima.gr/el/properties/1812122
 https://www.ikima.gr/el/properties/1853865
 https://www.ikima.gr/el/properties/1880665
 https://www.ikima.gr/el/properties/1885771
@@ -50869,6 +51073,9 @@ https://www.ikima.gr/el/properties/2754733
 https://www.ikima.gr/el/properties/2754931
 https://www.ikima.gr/el/properties/2833757
 https://www.ikima.gr/el/properties/2835025
+https://www.ikima.gr/el/properties/2836869
+https://www.ikima.gr/el/properties/2836970
+https://www.ikima.gr/el/properties/2837212
 https://www.impereal.estate/el/properties/1218694
 https://www.impereal.estate/el/properties/1427905
 https://www.impereal.estate/el/properties/1524056
@@ -51046,6 +51253,7 @@ https://www.istosproperties.com/el/properties/2736050
 https://www.istosproperties.com/el/properties/2737790
 https://www.istosproperties.com/el/properties/2740903
 https://www.istosproperties.com/el/properties/2753803
+https://www.istosproperties.com/el/properties/2838093
 https://www.istosproperties.com/en/properties/2330469
 https://www.istosproperties.com/en/properties/2363489
 https://www.istosproperties.com/en/properties/2537736
@@ -51143,6 +51351,7 @@ https://www.karanastasisrealestate.gr/el/akinito/21482468
 https://www.karanastasisrealestate.gr/el/akinito/21485779
 https://www.karanastasisrealestate.gr/en/propertyDetails/20910780
 https://www.keramidogatosrealestate.gr/el/properties/2275993
+https://www.keramidogatosrealestate.gr/el/properties/2276265
 https://www.keramidogatosrealestate.gr/el/properties/2276296
 https://www.keramidogatosrealestate.gr/el/properties/2282643
 https://www.keramidogatosrealestate.gr/el/properties/2282785
@@ -51173,10 +51382,12 @@ https://www.keramidogatosrealestate.gr/el/properties/2512335
 https://www.keramidogatosrealestate.gr/el/properties/2517023
 https://www.keramidogatosrealestate.gr/el/properties/2517078
 https://www.keramidogatosrealestate.gr/el/properties/2519005
+https://www.keramidogatosrealestate.gr/el/properties/2521431
 https://www.keramidogatosrealestate.gr/el/properties/2521787
 https://www.keramidogatosrealestate.gr/el/properties/2521798
 https://www.keramidogatosrealestate.gr/el/properties/2522172
 https://www.keramidogatosrealestate.gr/el/properties/2522231
+https://www.keramidogatosrealestate.gr/el/properties/2527308
 https://www.keramidogatosrealestate.gr/el/properties/2531837
 https://www.keramidogatosrealestate.gr/el/properties/2539034
 https://www.keramidogatosrealestate.gr/el/properties/2540855
@@ -51203,6 +51414,7 @@ https://www.keramidogatosrealestate.gr/el/properties/2667279
 https://www.keramidogatosrealestate.gr/el/properties/2667355
 https://www.keramidogatosrealestate.gr/el/properties/2667484
 https://www.keramidogatosrealestate.gr/el/properties/2667536
+https://www.keramidogatosrealestate.gr/el/properties/2670001
 https://www.keramidogatosrealestate.gr/el/properties/2674349
 https://www.keramidogatosrealestate.gr/el/properties/2678347
 https://www.keramidogatosrealestate.gr/el/properties/2680365
@@ -51347,6 +51559,10 @@ https://www.keyland.gr/property/6044
 https://www.keyland.gr/property/6045
 https://www.keyland.gr/property/6046
 https://www.keyland.gr/property/6047
+https://www.keyland.gr/property/6048
+https://www.keyland.gr/property/6049
+https://www.keyland.gr/property/6050
+https://www.keyland.gr/property/6051
 https://www.ktimatoependitiki.gr//aerodromio-agrotemaxio-pros%2Dpolisi_%CE%92%2D15972.html
 https://www.ktimatoependitiki.gr//aerodromio-agrotemaxio-pros%2Dpolisi_%CE%92%2D27627.html
 https://www.ktimatoependitiki.gr//aerodromio-agrotemaxio-pros%2Dpolisi_%CE%92%2D35606.html
@@ -53750,6 +53966,7 @@ https://www.liaggas-realestate.gr/el/akinito/21433032
 https://www.liaggas-realestate.gr/el/akinito/21456603
 https://www.liaggas-realestate.gr/el/akinito/21458845
 https://www.liaggas-realestate.gr/el/akinito/21476085
+https://www.liaggas-realestate.gr/el/akinito/21492551
 https://www.maddrealestate.gr/property/1001
 https://www.maddrealestate.gr/property/1002
 https://www.maddrealestate.gr/property/1003
@@ -54612,6 +54829,7 @@ https://www.mesitikopap.gr/property/3418
 https://www.mesitikopap.gr/property/3419
 https://www.mesitikopap.gr/property/3420
 https://www.mesitikopap.gr/property/3423
+https://www.mesitikopap.gr/property/3436
 https://www.mesitikopap.gr/property/3441
 https://www.mesitikopap.gr/property/3460
 https://www.mesitikopap.gr/property/3467
@@ -55389,6 +55607,7 @@ https://www.oikies.net/en/properties/2112042
 https://www.oikies.net/en/properties/2156274
 https://www.oikies.net/en/properties/2170248
 https://www.oikies.net/en/properties/2194853
+https://www.oikies.net/en/properties/2195258
 https://www.oikies.net/en/properties/2311481
 https://www.oikies.net/en/properties/2320833
 https://www.oikies.net/en/properties/2321786
@@ -55424,6 +55643,7 @@ https://www.oikies.net/en/properties/2572964
 https://www.oikies.net/en/properties/2574744
 https://www.oikies.net/en/properties/2574821
 https://www.oikies.net/en/properties/2575714
+https://www.oikies.net/en/properties/2576044
 https://www.oikies.net/en/properties/2576354
 https://www.oikies.net/en/properties/2582710
 https://www.oikies.net/en/properties/2582765
@@ -55496,6 +55716,7 @@ https://www.oikies.net/en/properties/2749936
 https://www.oikies.net/en/properties/2750144
 https://www.oikies.net/en/properties/2750918
 https://www.oikies.net/en/properties/2751116
+https://www.oikies.net/en/properties/2753256
 https://www.oikies.net/en/properties/2753386
 https://www.oikies.net/en/properties/2753877
 https://www.oikies.net/en/properties/2834115
@@ -55513,6 +55734,9 @@ https://www.oikies.net/en/properties/2836568
 https://www.oikies.net/en/properties/2836572
 https://www.oikies.net/en/properties/2836587
 https://www.oikies.net/en/properties/2836603
+https://www.oikies.net/en/properties/2837135
+https://www.oikies.net/en/properties/2837275
+https://www.oikies.net/en/properties/2837773
 https://www.oikies.net/en/properties/350745
 https://www.oikies.net/en/properties/350981
 https://www.oikies.net/en/properties/351357
@@ -55536,14 +55760,19 @@ https://www.oikodromio.com/el/properties/1654127
 https://www.oikodromio.com/el/properties/1675917
 https://www.oikodromio.com/el/properties/1679848
 https://www.oikodromio.com/el/properties/1726897
+https://www.oikodromio.com/el/properties/1880946
 https://www.oikodromio.com/el/properties/1881645
 https://www.oikodromio.com/el/properties/1886708
 https://www.oikodromio.com/el/properties/1902308
 https://www.oikodromio.com/el/properties/1902719
 https://www.oikodromio.com/el/properties/2233265
 https://www.oikodromio.com/el/properties/2239526
+https://www.oikodromio.com/el/properties/2415400
+https://www.oikodromio.com/el/properties/2444662
+https://www.oikodromio.com/el/properties/2448729
 https://www.oikodromio.com/el/properties/2451724
 https://www.oikodromio.com/el/properties/2565334
+https://www.oikodromio.com/el/properties/2567197
 https://www.oikodromio.com/el/properties/2583331
 https://www.oikodromio.com/el/properties/2583333
 https://www.oikodromio.com/el/properties/2584441
@@ -55894,6 +56123,12 @@ https://www.olympusrealestate.gr/property.php?id=51921
 https://www.olympusrealestate.gr/property.php?id=51922
 https://www.olympusrealestate.gr/property.php?id=51923
 https://www.olympusrealestate.gr/property.php?id=51924
+https://www.olympusrealestate.gr/property.php?id=51925
+https://www.olympusrealestate.gr/property.php?id=51926
+https://www.olympusrealestate.gr/property.php?id=51927
+https://www.olympusrealestate.gr/property.php?id=51928
+https://www.olympusrealestate.gr/property.php?id=51929
+https://www.olympusrealestate.gr/property.php?id=51930
 https://www.olympusrealestate.gr/property.php?id=7314
 https://www.olympusrealestate.gr/property.php?id=7329
 https://www.omikronestate.gr/property/294
@@ -56268,6 +56503,7 @@ https://www.papastefanou.gr/property/4071
 https://www.papastefanou.gr/property/4073
 https://www.papastefanou.gr/property/4075
 https://www.papastefanou.gr/property/4096
+https://www.papastefanou.gr/property/4110
 https://www.papastefanou.gr/property/4114
 https://www.papastefanou.gr/property/4121
 https://www.papastefanou.gr/property/4125
@@ -56448,6 +56684,9 @@ https://www.papastefanou.gr/property/4727
 https://www.papastefanou.gr/property/4728
 https://www.papastefanou.gr/property/4729
 https://www.papastefanou.gr/property/4730
+https://www.papastefanou.gr/property/4731
+https://www.papastefanou.gr/property/4732
+https://www.papastefanou.gr/property/4733
 https://www.papastefanou.gr/property/948
 https://www.pasalidis-realestate.gr/property/5294
 https://www.pasalidis-realestate.gr/property/5316
@@ -58589,6 +58828,7 @@ https://www.proterraproperties.gr/property/703
 https://www.proterraproperties.gr/property/704
 https://www.proterraproperties.gr/property/706
 https://www.proterraproperties.gr/property/707
+https://www.proterraproperties.gr/property/708
 https://www.quantapro.gr/property/1010
 https://www.quantapro.gr/property/1337
 https://www.quantapro.gr/property/1391
@@ -58922,6 +59162,11 @@ https://www.quantapro.gr/property/2507
 https://www.quantapro.gr/property/2508
 https://www.quantapro.gr/property/2509
 https://www.quantapro.gr/property/2510
+https://www.quantapro.gr/property/2511
+https://www.quantapro.gr/property/2512
+https://www.quantapro.gr/property/2513
+https://www.quantapro.gr/property/2514
+https://www.quantapro.gr/property/2515
 https://www.quantapro.gr/property/281
 https://www.quantapro.gr/property/683
 https://www.quantapro.gr/property/797
@@ -63634,6 +63879,7 @@ https://www.remaxexcellence.gr/el/properties/1816002
 https://www.remaxexcellence.gr/el/properties/1895750
 https://www.remaxexcellence.gr/el/properties/1990406
 https://www.remaxexcellence.gr/el/properties/1990439
+https://www.remaxexcellence.gr/el/properties/1994158
 https://www.remaxexcellence.gr/el/properties/2050559
 https://www.remaxexcellence.gr/el/properties/2275895
 https://www.remaxexcellence.gr/el/properties/2306653
@@ -63838,6 +64084,7 @@ https://www.simaestate.gr/el/properties/2740096
 https://www.simaestate.gr/el/properties/2750480
 https://www.simaestate.gr/el/properties/2755107
 https://www.simaestate.gr/el/properties/2755390
+https://www.simaestate.gr/el/properties/2838207
 https://www.sivris-realestate.gr/el-GR/id/10667/__(pros-polisi)-epaggelmatikos-choros-katastima-thessaloniki-perichora-thermaikos-/estate.html
 https://www.sivris-realestate.gr/el-GR/id/13762/__(pros-polisi)-axiopiisimi-gi-ikopedo-n.-chalkidikis-poligiros-/estate.html
 https://www.sivris-realestate.gr/el-GR/id/17961/__(pros-polisi)-axiopiisimi-gi-ikopedo-thessaloniki-perichora-michaniona-/estate.html
@@ -65767,6 +66014,7 @@ https://www.spiti24.gr/akinito/21283141
 https://www.spiti24.gr/akinito/21283157
 https://www.spiti24.gr/akinito/21283170
 https://www.spiti24.gr/akinito/21283199
+https://www.spiti24.gr/akinito/21283218
 https://www.spiti24.gr/akinito/21283228
 https://www.spiti24.gr/akinito/21283261
 https://www.spiti24.gr/akinito/21283262
@@ -65797,6 +66045,7 @@ https://www.spiti24.gr/akinito/21291334
 https://www.spiti24.gr/akinito/21291335
 https://www.spiti24.gr/akinito/21291340
 https://www.spiti24.gr/akinito/21291348
+https://www.spiti24.gr/akinito/21291349
 https://www.spiti24.gr/akinito/21291358
 https://www.spiti24.gr/akinito/21291367
 https://www.spiti24.gr/akinito/21291368
@@ -65815,6 +66064,7 @@ https://www.spiti24.gr/akinito/21291544
 https://www.spiti24.gr/akinito/21291576
 https://www.spiti24.gr/akinito/21298568
 https://www.spiti24.gr/akinito/21298593
+https://www.spiti24.gr/akinito/21298614
 https://www.spiti24.gr/akinito/21298636
 https://www.spiti24.gr/akinito/21298739
 https://www.spiti24.gr/akinito/21298842
@@ -66066,6 +66316,7 @@ https://www.spiti24.gr/akinito/21342380
 https://www.spiti24.gr/akinito/21342382
 https://www.spiti24.gr/akinito/21350219
 https://www.spiti24.gr/akinito/21350223
+https://www.spiti24.gr/akinito/21350248
 https://www.spiti24.gr/akinito/21350272
 https://www.spiti24.gr/akinito/21350294
 https://www.spiti24.gr/akinito/21350341
@@ -66127,6 +66378,7 @@ https://www.spiti24.gr/akinito/21354611
 https://www.spiti24.gr/akinito/21354655
 https://www.spiti24.gr/akinito/21354701
 https://www.spiti24.gr/akinito/21354705
+https://www.spiti24.gr/akinito/21354731
 https://www.spiti24.gr/akinito/21354833
 https://www.spiti24.gr/akinito/21354852
 https://www.spiti24.gr/akinito/21354853
@@ -66259,6 +66511,7 @@ https://www.spiti24.gr/akinito/21382683
 https://www.spiti24.gr/akinito/21382693
 https://www.spiti24.gr/akinito/21382724
 https://www.spiti24.gr/akinito/21382759
+https://www.spiti24.gr/akinito/21382762
 https://www.spiti24.gr/akinito/21382777
 https://www.spiti24.gr/akinito/21389116
 https://www.spiti24.gr/akinito/21389135
@@ -66312,6 +66565,7 @@ https://www.spiti24.gr/akinito/21398727
 https://www.spiti24.gr/akinito/21398730
 https://www.spiti24.gr/akinito/21398740
 https://www.spiti24.gr/akinito/21398754
+https://www.spiti24.gr/akinito/21398758
 https://www.spiti24.gr/akinito/21398760
 https://www.spiti24.gr/akinito/21398764
 https://www.spiti24.gr/akinito/21398811
@@ -66356,6 +66610,7 @@ https://www.spiti24.gr/akinito/21402830
 https://www.spiti24.gr/akinito/21402851
 https://www.spiti24.gr/akinito/21402889
 https://www.spiti24.gr/akinito/21402899
+https://www.spiti24.gr/akinito/21402911
 https://www.spiti24.gr/akinito/21402952
 https://www.spiti24.gr/akinito/21402979
 https://www.spiti24.gr/akinito/21403002
@@ -66420,6 +66675,7 @@ https://www.spiti24.gr/akinito/21413436
 https://www.spiti24.gr/akinito/21413437
 https://www.spiti24.gr/akinito/21413438
 https://www.spiti24.gr/akinito/21413448
+https://www.spiti24.gr/akinito/21413455
 https://www.spiti24.gr/akinito/21413462
 https://www.spiti24.gr/akinito/21413505
 https://www.spiti24.gr/akinito/21413561
@@ -66470,6 +66726,7 @@ https://www.spiti24.gr/akinito/21429839
 https://www.spiti24.gr/akinito/21429842
 https://www.spiti24.gr/akinito/21429863
 https://www.spiti24.gr/akinito/21429879
+https://www.spiti24.gr/akinito/21429886
 https://www.spiti24.gr/akinito/21429906
 https://www.spiti24.gr/akinito/21429918
 https://www.spiti24.gr/akinito/21429924
@@ -66538,6 +66795,7 @@ https://www.spiti24.gr/akinito/21447385
 https://www.spiti24.gr/akinito/21447389
 https://www.spiti24.gr/akinito/21447431
 https://www.spiti24.gr/akinito/21447435
+https://www.spiti24.gr/akinito/21447444
 https://www.spiti24.gr/akinito/21447470
 https://www.spiti24.gr/akinito/21447475
 https://www.spiti24.gr/akinito/21447521
@@ -66589,6 +66847,7 @@ https://www.spiti24.gr/akinito/21454074
 https://www.spiti24.gr/akinito/21454157
 https://www.spiti24.gr/akinito/21454165
 https://www.spiti24.gr/akinito/21454175
+https://www.spiti24.gr/akinito/21454189
 https://www.spiti24.gr/akinito/21454199
 https://www.spiti24.gr/akinito/21454233
 https://www.spiti24.gr/akinito/21454356
@@ -66680,6 +66939,7 @@ https://www.spiti24.gr/akinito/21479972
 https://www.spiti24.gr/akinito/21479989
 https://www.spiti24.gr/akinito/21479997
 https://www.spiti24.gr/akinito/21480027
+https://www.spiti24.gr/akinito/21480077
 https://www.spiti24.gr/akinito/21480087
 https://www.spiti24.gr/akinito/21480098
 https://www.spiti24.gr/akinito/21480143
@@ -66700,6 +66960,42 @@ https://www.spiti24.gr/akinito/21480416
 https://www.spiti24.gr/akinito/21480426
 https://www.spiti24.gr/akinito/21480480
 https://www.spiti24.gr/akinito/21480507
+https://www.spiti24.gr/akinito/21487083
+https://www.spiti24.gr/akinito/21487103
+https://www.spiti24.gr/akinito/21487109
+https://www.spiti24.gr/akinito/21487113
+https://www.spiti24.gr/akinito/21487125
+https://www.spiti24.gr/akinito/21487130
+https://www.spiti24.gr/akinito/21487144
+https://www.spiti24.gr/akinito/21487167
+https://www.spiti24.gr/akinito/21487181
+https://www.spiti24.gr/akinito/21487215
+https://www.spiti24.gr/akinito/21487230
+https://www.spiti24.gr/akinito/21487279
+https://www.spiti24.gr/akinito/21487385
+https://www.spiti24.gr/akinito/21487393
+https://www.spiti24.gr/akinito/21487395
+https://www.spiti24.gr/akinito/21487406
+https://www.spiti24.gr/akinito/21487407
+https://www.spiti24.gr/akinito/21487408
+https://www.spiti24.gr/akinito/21487414
+https://www.spiti24.gr/akinito/21487451
+https://www.spiti24.gr/akinito/21487463
+https://www.spiti24.gr/akinito/21487465
+https://www.spiti24.gr/akinito/21487472
+https://www.spiti24.gr/akinito/21487497
+https://www.spiti24.gr/akinito/21487508
+https://www.spiti24.gr/akinito/21487515
+https://www.spiti24.gr/akinito/21487516
+https://www.spiti24.gr/akinito/21487522
+https://www.spiti24.gr/akinito/21487525
+https://www.spiti24.gr/akinito/21487526
+https://www.spiti24.gr/akinito/21487541
+https://www.spiti24.gr/akinito/21487547
+https://www.spiti24.gr/akinito/21487568
+https://www.spiti24.gr/akinito/21487570
+https://www.spiti24.gr/akinito/21487612
+https://www.spiti24.gr/akinito/21487615
 https://www.spiti24.gr/akinito/8855834
 https://www.spiti365.gr/property/1101
 https://www.spiti365.gr/property/1112
@@ -66800,6 +67096,7 @@ https://www.spitogatos.gr/aggelia/1113255158
 https://www.spitogatos.gr/aggelia/1113270447
 https://www.spitogatos.gr/aggelia/1113306689
 https://www.spitogatos.gr/aggelia/1113393896
+https://www.spitogatos.gr/aggelia/1113410636
 https://www.spitogatos.gr/aggelia/1113619591
 https://www.spitogatos.gr/aggelia/1113644904
 https://www.spitogatos.gr/aggelia/1113845914
@@ -66809,6 +67106,7 @@ https://www.spitogatos.gr/aggelia/1114021404
 https://www.spitogatos.gr/aggelia/1114099700
 https://www.spitogatos.gr/aggelia/1114284971
 https://www.spitogatos.gr/aggelia/1114418807
+https://www.spitogatos.gr/aggelia/1114465991
 https://www.spitogatos.gr/aggelia/1114501216
 https://www.spitogatos.gr/aggelia/1114598315
 https://www.spitogatos.gr/aggelia/1114643975
@@ -67109,6 +67407,7 @@ https://www.spitogatos.gr/aggelia/1118842894
 https://www.spitogatos.gr/aggelia/1118871413
 https://www.spitogatos.gr/aggelia/1118872944
 https://www.spitogatos.gr/aggelia/1118875294
+https://www.spitogatos.gr/aggelia/1118887565
 https://www.spitogatos.gr/aggelia/1118894402
 https://www.spitogatos.gr/aggelia/1118899979
 https://www.spitogatos.gr/aggelia/1118901703
@@ -67186,6 +67485,7 @@ https://www.spitogatos.gr/aggelia/1119434029
 https://www.spitogatos.gr/aggelia/1119438008
 https://www.spitogatos.gr/aggelia/1119441255
 https://www.spitogatos.gr/aggelia/1119442201
+https://www.spitogatos.gr/aggelia/1119446917
 https://www.spitogatos.gr/aggelia/1119447208
 https://www.spitogatos.gr/aggelia/1119447324
 https://www.spitogatos.gr/aggelia/1119447893
@@ -67375,6 +67675,7 @@ https://www.spitogatos.gr/aggelia/1119789317
 https://www.spitogatos.gr/aggelia/1119789875
 https://www.spitogatos.gr/aggelia/1119790603
 https://www.spitogatos.gr/aggelia/1119792082
+https://www.spitogatos.gr/aggelia/1119792091
 https://www.spitogatos.gr/aggelia/1119792367
 https://www.spitogatos.gr/aggelia/1119793306
 https://www.spitogatos.gr/aggelia/1119795706
@@ -67517,6 +67818,7 @@ https://www.spitogatos.gr/aggelia/1120002275
 https://www.spitogatos.gr/aggelia/1120002299
 https://www.spitogatos.gr/aggelia/1120002516
 https://www.spitogatos.gr/aggelia/1120002711
+https://www.spitogatos.gr/aggelia/1120002953
 https://www.spitogatos.gr/aggelia/1120003883
 https://www.spitogatos.gr/aggelia/1120006201
 https://www.spitogatos.gr/aggelia/1120006545
@@ -67588,6 +67890,7 @@ https://www.spitogatos.gr/aggelia/1120143488
 https://www.spitogatos.gr/aggelia/1120146383
 https://www.spitogatos.gr/aggelia/1120146957
 https://www.spitogatos.gr/aggelia/1120147053
+https://www.spitogatos.gr/aggelia/1120151510
 https://www.spitogatos.gr/aggelia/1120155149
 https://www.spitogatos.gr/aggelia/1120167499
 https://www.spitogatos.gr/aggelia/1120168106
@@ -67671,6 +67974,7 @@ https://www.spitogatos.gr/aggelia/1120310882
 https://www.spitogatos.gr/aggelia/1120312231
 https://www.spitogatos.gr/aggelia/1120313046
 https://www.spitogatos.gr/aggelia/1120313157
+https://www.spitogatos.gr/aggelia/1120313452
 https://www.spitogatos.gr/aggelia/1120313516
 https://www.spitogatos.gr/aggelia/1120313970
 https://www.spitogatos.gr/aggelia/1120314110
@@ -68138,6 +68442,7 @@ https://www.spitogatos.gr/aggelia/1120849406
 https://www.spitogatos.gr/aggelia/1120849621
 https://www.spitogatos.gr/aggelia/1120850742
 https://www.spitogatos.gr/aggelia/1120851096
+https://www.spitogatos.gr/aggelia/1120852386
 https://www.spitogatos.gr/aggelia/1120852452
 https://www.spitogatos.gr/aggelia/1120852740
 https://www.spitogatos.gr/aggelia/1120853111
@@ -68162,6 +68467,7 @@ https://www.spitogatos.gr/aggelia/1120862315
 https://www.spitogatos.gr/aggelia/1120862987
 https://www.spitogatos.gr/aggelia/1120863155
 https://www.spitogatos.gr/aggelia/1120863229
+https://www.spitogatos.gr/aggelia/1120863238
 https://www.spitogatos.gr/aggelia/1120867795
 https://www.spitogatos.gr/aggelia/1120868162
 https://www.spitogatos.gr/aggelia/1120868200
@@ -68519,6 +68825,7 @@ https://www.spitogatos.gr/aggelia/1120953039
 https://www.spitogatos.gr/aggelia/1120953053
 https://www.spitogatos.gr/aggelia/1120957391
 https://www.spitogatos.gr/aggelia/1120957644
+https://www.spitogatos.gr/aggelia/1120958358
 https://www.spitogatos.gr/aggelia/1120958522
 https://www.spitogatos.gr/aggelia/1120958827
 https://www.spitogatos.gr/aggelia/1120959713
@@ -70579,6 +70886,7 @@ https://www.spitogatos.gr/aggelia/1121171741
 https://www.spitogatos.gr/aggelia/1121171754
 https://www.spitogatos.gr/aggelia/1121171781
 https://www.spitogatos.gr/aggelia/1121171806
+https://www.spitogatos.gr/aggelia/1121171829
 https://www.spitogatos.gr/aggelia/1121171847
 https://www.spitogatos.gr/aggelia/1121171903
 https://www.spitogatos.gr/aggelia/1121171964
@@ -71144,9 +71452,11 @@ https://www.spitogatos.gr/aggelia/1121222395
 https://www.spitogatos.gr/aggelia/1121222462
 https://www.spitogatos.gr/aggelia/1121222474
 https://www.spitogatos.gr/aggelia/1121222516
+https://www.spitogatos.gr/aggelia/1121229449
 https://www.spitogatos.gr/aggelia/1121232293
 https://www.spitogatos.gr/aggelia/1121233749
 https://www.spitogatos.gr/aggelia/1121237123
+https://www.spitogatos.gr/aggelia/1121237180
 https://www.spitogatos.gr/aggelia/1121237307
 https://www.spitogatos.gr/aggelia/1121237332
 https://www.spitogatos.gr/aggelia/1121237490
@@ -71437,6 +71747,7 @@ https://www.spitogatos.gr/aggelia/1121259814
 https://www.spitogatos.gr/aggelia/1121259820
 https://www.spitogatos.gr/aggelia/1121259898
 https://www.spitogatos.gr/aggelia/1121259932
+https://www.spitogatos.gr/aggelia/1121259972
 https://www.spitogatos.gr/aggelia/1121260023
 https://www.spitogatos.gr/aggelia/1121260052
 https://www.spitogatos.gr/aggelia/1121260066
@@ -71786,6 +72097,7 @@ https://www.spitogatos.gr/aggelia/1121290686
 https://www.spitogatos.gr/aggelia/1121290688
 https://www.spitogatos.gr/aggelia/1121290764
 https://www.spitogatos.gr/aggelia/1121290850
+https://www.spitogatos.gr/aggelia/1121290910
 https://www.spitogatos.gr/aggelia/1121290945
 https://www.spitogatos.gr/aggelia/1121290949
 https://www.spitogatos.gr/aggelia/1121290958
@@ -71948,6 +72260,7 @@ https://www.spitogatos.gr/aggelia/1121306522
 https://www.spitogatos.gr/aggelia/1121306604
 https://www.spitogatos.gr/aggelia/1121306637
 https://www.spitogatos.gr/aggelia/1121306654
+https://www.spitogatos.gr/aggelia/1121306700
 https://www.spitogatos.gr/aggelia/1121306834
 https://www.spitogatos.gr/aggelia/1121306882
 https://www.spitogatos.gr/aggelia/1121306886
@@ -72044,6 +72357,7 @@ https://www.spitogatos.gr/aggelia/1121312335
 https://www.spitogatos.gr/aggelia/1121312386
 https://www.spitogatos.gr/aggelia/1121312431
 https://www.spitogatos.gr/aggelia/1121312466
+https://www.spitogatos.gr/aggelia/1121312503
 https://www.spitogatos.gr/aggelia/1121312514
 https://www.spitogatos.gr/aggelia/1121312521
 https://www.spitogatos.gr/aggelia/1121312556
@@ -72061,6 +72375,7 @@ https://www.spitogatos.gr/aggelia/1121313609
 https://www.spitogatos.gr/aggelia/1121313613
 https://www.spitogatos.gr/aggelia/1121313868
 https://www.spitogatos.gr/aggelia/1121313886
+https://www.spitogatos.gr/aggelia/1121313892
 https://www.spitogatos.gr/aggelia/1121314030
 https://www.spitogatos.gr/aggelia/1121314055
 https://www.spitogatos.gr/aggelia/1121314064
@@ -72069,17 +72384,21 @@ https://www.spitogatos.gr/aggelia/1121314092
 https://www.spitogatos.gr/aggelia/1121314236
 https://www.spitogatos.gr/aggelia/1121314520
 https://www.spitogatos.gr/aggelia/1121314571
+https://www.spitogatos.gr/aggelia/1121314596
 https://www.spitogatos.gr/aggelia/1121314602
 https://www.spitogatos.gr/aggelia/1121314625
 https://www.spitogatos.gr/aggelia/1121314709
 https://www.spitogatos.gr/aggelia/1121314826
 https://www.spitogatos.gr/aggelia/1121314949
+https://www.spitogatos.gr/aggelia/1121314964
+https://www.spitogatos.gr/aggelia/1121314997
 https://www.spitogatos.gr/aggelia/1121315066
 https://www.spitogatos.gr/aggelia/1121315098
 https://www.spitogatos.gr/aggelia/1121315151
 https://www.spitogatos.gr/aggelia/1121315192
 https://www.spitogatos.gr/aggelia/1121315221
 https://www.spitogatos.gr/aggelia/1121315232
+https://www.spitogatos.gr/aggelia/1121315242
 https://www.spitogatos.gr/aggelia/1121315244
 https://www.spitogatos.gr/aggelia/1121315280
 https://www.spitogatos.gr/aggelia/1121315289
@@ -72124,6 +72443,7 @@ https://www.spitogatos.gr/aggelia/1121323327
 https://www.spitogatos.gr/aggelia/1121323330
 https://www.spitogatos.gr/aggelia/1121323416
 https://www.spitogatos.gr/aggelia/1121323432
+https://www.spitogatos.gr/aggelia/1121323545
 https://www.spitogatos.gr/aggelia/1121323622
 https://www.spitogatos.gr/aggelia/1121323782
 https://www.spitogatos.gr/aggelia/1121323884
@@ -72334,6 +72654,7 @@ https://www.spitogatos.gr/aggelia/1121348671
 https://www.spitogatos.gr/aggelia/1121348678
 https://www.spitogatos.gr/aggelia/1121348691
 https://www.spitogatos.gr/aggelia/1121348695
+https://www.spitogatos.gr/aggelia/1121348760
 https://www.spitogatos.gr/aggelia/1121348912
 https://www.spitogatos.gr/aggelia/1121348932
 https://www.spitogatos.gr/aggelia/1121348948
@@ -72497,6 +72818,7 @@ https://www.spitogatos.gr/aggelia/1121365901
 https://www.spitogatos.gr/aggelia/1121365921
 https://www.spitogatos.gr/aggelia/1121365939
 https://www.spitogatos.gr/aggelia/1121367329
+https://www.spitogatos.gr/aggelia/1121367828
 https://www.spitogatos.gr/aggelia/1121367867
 https://www.spitogatos.gr/aggelia/1121367908
 https://www.spitogatos.gr/aggelia/1121368124
@@ -72560,6 +72882,7 @@ https://www.spitogatos.gr/aggelia/1121381037
 https://www.spitogatos.gr/aggelia/1121381125
 https://www.spitogatos.gr/aggelia/1121381210
 https://www.spitogatos.gr/aggelia/1121381229
+https://www.spitogatos.gr/aggelia/1121381360
 https://www.spitogatos.gr/aggelia/1121381362
 https://www.spitogatos.gr/aggelia/1121381368
 https://www.spitogatos.gr/aggelia/1121381489
@@ -72740,6 +73063,7 @@ https://www.spitogatos.gr/aggelia/1121402482
 https://www.spitogatos.gr/aggelia/1121402483
 https://www.spitogatos.gr/aggelia/1121402484
 https://www.spitogatos.gr/aggelia/1121402486
+https://www.spitogatos.gr/aggelia/1121402489
 https://www.spitogatos.gr/aggelia/1121402491
 https://www.spitogatos.gr/aggelia/1121402494
 https://www.spitogatos.gr/aggelia/1121402497
@@ -73024,6 +73348,8 @@ https://www.spitogatos.gr/aggelia/1121438754
 https://www.spitogatos.gr/aggelia/1121438783
 https://www.spitogatos.gr/aggelia/1121438831
 https://www.spitogatos.gr/aggelia/1121438859
+https://www.spitogatos.gr/aggelia/1121442353
+https://www.spitogatos.gr/aggelia/1121442576
 https://www.spitogatos.gr/aggelia/1121442791
 https://www.spitogatos.gr/aggelia/1121442891
 https://www.spitogatos.gr/aggelia/1121443251
@@ -73152,6 +73478,7 @@ https://www.spitogatos.gr/aggelia/1121456563
 https://www.spitogatos.gr/aggelia/1121456567
 https://www.spitogatos.gr/aggelia/1121456573
 https://www.spitogatos.gr/aggelia/1121456597
+https://www.spitogatos.gr/aggelia/1121456598
 https://www.spitogatos.gr/aggelia/1121456644
 https://www.spitogatos.gr/aggelia/1121456646
 https://www.spitogatos.gr/aggelia/1121456677
@@ -73159,6 +73486,7 @@ https://www.spitogatos.gr/aggelia/1121456847
 https://www.spitogatos.gr/aggelia/1121456851
 https://www.spitogatos.gr/aggelia/1121456853
 https://www.spitogatos.gr/aggelia/1121456897
+https://www.spitogatos.gr/aggelia/1121456974
 https://www.spitogatos.gr/aggelia/1121456977
 https://www.spitogatos.gr/aggelia/1121456991
 https://www.spitogatos.gr/aggelia/1121457174
@@ -73279,6 +73607,7 @@ https://www.spitogatos.gr/aggelia/1121469717
 https://www.spitogatos.gr/aggelia/1121469755
 https://www.spitogatos.gr/aggelia/1121469776
 https://www.spitogatos.gr/aggelia/1121469813
+https://www.spitogatos.gr/aggelia/1121469850
 https://www.spitogatos.gr/aggelia/1121469950
 https://www.spitogatos.gr/aggelia/1121469951
 https://www.spitogatos.gr/aggelia/1121470011
@@ -73302,6 +73631,7 @@ https://www.spitogatos.gr/aggelia/1121476659
 https://www.spitogatos.gr/aggelia/1121476889
 https://www.spitogatos.gr/aggelia/1121476953
 https://www.spitogatos.gr/aggelia/1121477085
+https://www.spitogatos.gr/aggelia/1121477086
 https://www.spitogatos.gr/aggelia/1121477149
 https://www.spitogatos.gr/aggelia/1121477198
 https://www.spitogatos.gr/aggelia/1121477473
@@ -73340,6 +73670,7 @@ https://www.spitogatos.gr/aggelia/1121480480
 https://www.spitogatos.gr/aggelia/1121480498
 https://www.spitogatos.gr/aggelia/1121480507
 https://www.spitogatos.gr/aggelia/1121482007
+https://www.spitogatos.gr/aggelia/1121483383
 https://www.spitogatos.gr/aggelia/1121484464
 https://www.spitogatos.gr/aggelia/1121484471
 https://www.spitogatos.gr/aggelia/1121484474
@@ -73355,6 +73686,7 @@ https://www.spitogatos.gr/aggelia/1121485178
 https://www.spitogatos.gr/aggelia/1121485202
 https://www.spitogatos.gr/aggelia/1121485249
 https://www.spitogatos.gr/aggelia/1121485256
+https://www.spitogatos.gr/aggelia/1121485261
 https://www.spitogatos.gr/aggelia/1121485332
 https://www.spitogatos.gr/aggelia/1121485384
 https://www.spitogatos.gr/aggelia/1121485735
@@ -73376,6 +73708,7 @@ https://www.spitogatos.gr/aggelia/1121486606
 https://www.spitogatos.gr/aggelia/1121486645
 https://www.spitogatos.gr/aggelia/1121486739
 https://www.spitogatos.gr/aggelia/1121486740
+https://www.spitogatos.gr/aggelia/1121486741
 https://www.spitogatos.gr/aggelia/1121486764
 https://www.spitogatos.gr/aggelia/1121486805
 https://www.spitogatos.gr/aggelia/1121486877
@@ -73389,10 +73722,67 @@ https://www.spitogatos.gr/aggelia/1121487406
 https://www.spitogatos.gr/aggelia/1121487407
 https://www.spitogatos.gr/aggelia/1121487408
 https://www.spitogatos.gr/aggelia/1121487414
+https://www.spitogatos.gr/aggelia/1121487433
 https://www.spitogatos.gr/aggelia/1121487472
 https://www.spitogatos.gr/aggelia/1121487526
 https://www.spitogatos.gr/aggelia/1121487547
+https://www.spitogatos.gr/aggelia/1121487591
+https://www.spitogatos.gr/aggelia/1121489332
+https://www.spitogatos.gr/aggelia/1121489335
+https://www.spitogatos.gr/aggelia/1121489343
+https://www.spitogatos.gr/aggelia/1121489344
+https://www.spitogatos.gr/aggelia/1121489345
+https://www.spitogatos.gr/aggelia/1121491752
+https://www.spitogatos.gr/aggelia/1121491929
+https://www.spitogatos.gr/aggelia/1121492050
+https://www.spitogatos.gr/aggelia/1121492287
+https://www.spitogatos.gr/aggelia/1121492420
+https://www.spitogatos.gr/aggelia/1121492499
+https://www.spitogatos.gr/aggelia/1121492797
+https://www.spitogatos.gr/aggelia/1121492823
+https://www.spitogatos.gr/aggelia/1121492996
+https://www.spitogatos.gr/aggelia/1121493022
+https://www.spitogatos.gr/aggelia/1121493070
+https://www.spitogatos.gr/aggelia/1121493079
+https://www.spitogatos.gr/aggelia/1121493310
+https://www.spitogatos.gr/aggelia/1121493442
+https://www.spitogatos.gr/aggelia/1121493568
+https://www.spitogatos.gr/aggelia/1121493574
+https://www.spitogatos.gr/aggelia/1121493612
+https://www.spitogatos.gr/aggelia/1121493649
+https://www.spitogatos.gr/aggelia/1121493717
+https://www.spitogatos.gr/aggelia/1121493815
+https://www.spitogatos.gr/aggelia/1121494449
+https://www.spitogatos.gr/aggelia/1121494451
+https://www.spitogatos.gr/aggelia/1121494455
+https://www.spitogatos.gr/aggelia/1121494689
+https://www.spitogatos.gr/aggelia/1121494802
+https://www.spitogatos.gr/aggelia/1121494807
+https://www.spitogatos.gr/aggelia/1121494881
+https://www.spitogatos.gr/aggelia/1121494887
+https://www.spitogatos.gr/aggelia/1121495080
+https://www.spitogatos.gr/aggelia/1121495084
+https://www.spitogatos.gr/aggelia/1121495100
+https://www.spitogatos.gr/aggelia/1121495158
+https://www.spitogatos.gr/aggelia/1121495175
+https://www.spitogatos.gr/aggelia/1121495225
+https://www.spitogatos.gr/aggelia/1121495255
+https://www.spitogatos.gr/aggelia/1121495327
+https://www.spitogatos.gr/aggelia/1121495436
+https://www.spitogatos.gr/aggelia/1121495496
+https://www.spitogatos.gr/aggelia/1121495557
+https://www.spitogatos.gr/aggelia/1121495632
+https://www.spitogatos.gr/aggelia/1121495643
+https://www.spitogatos.gr/aggelia/1121495655
+https://www.spitogatos.gr/aggelia/1121495687
+https://www.spitogatos.gr/aggelia/1121495754
+https://www.spitogatos.gr/aggelia/1121495784
+https://www.spitogatos.gr/aggelia/1121495796
+https://www.spitogatos.gr/aggelia/1121495811
+https://www.spitogatos.gr/aggelia/1121495879
+https://www.spitogatos.gr/aggelia/1121495881
 https://www.spitogatos.gr/aggelia/116723414
+https://www.spitogatos.gr/aggelia/116817419
 https://www.spitogatos.gr/aggelia/118034054
 https://www.spitogatos.gr/aggelia/118187976
 https://www.spitogatos.gr/aggelia/118510105
@@ -73527,6 +73917,7 @@ https://www.spitogatos.gr/aggelia/2219776030
 https://www.spitogatos.gr/aggelia/2219790410
 https://www.spitogatos.gr/aggelia/2219797092
 https://www.spitogatos.gr/aggelia/2219799738
+https://www.spitogatos.gr/aggelia/2219810972
 https://www.spitogatos.gr/aggelia/2219815847
 https://www.spitogatos.gr/aggelia/2219827257
 https://www.spitogatos.gr/aggelia/2219838067
@@ -73623,6 +74014,7 @@ https://www.spitogatos.gr/aggelia/2220882653
 https://www.spitogatos.gr/aggelia/2220888124
 https://www.spitogatos.gr/aggelia/2220890793
 https://www.spitogatos.gr/aggelia/2220896955
+https://www.spitogatos.gr/aggelia/2220900425
 https://www.spitogatos.gr/aggelia/2220902566
 https://www.spitogatos.gr/aggelia/2220904432
 https://www.spitogatos.gr/aggelia/2220905940
@@ -74248,6 +74640,9 @@ https://www.spitogatos.gr/aggelia/2221485259
 https://www.spitogatos.gr/aggelia/2221485511
 https://www.spitogatos.gr/aggelia/2221485660
 https://www.spitogatos.gr/aggelia/2221486449
+https://www.spitogatos.gr/aggelia/2221494461
+https://www.spitogatos.gr/aggelia/2221496625
+https://www.spitogatos.gr/aggelia/2221496874
 https://www.spitogatos.gr/aggelia/225053877
 https://www.spitogatos.gr/aggelia/227073459
 https://www.spitogatos.gr/aggelia/227292338
@@ -74447,6 +74842,7 @@ https://www.terrahomes.gr/property/29623
 https://www.terrahomes.gr/property/29624
 https://www.terrahomes.gr/property/29625
 https://www.terrahomes.gr/property/29626
+https://www.terrahomes.gr/property/29628
 https://www.terrahomes.gr/property/3113
 https://www.terrahomes.gr/property/3131
 https://www.terrahomes.gr/property/3241
@@ -74860,6 +75256,9 @@ https://www.thehacienda.gr/property/7699
 https://www.thehacienda.gr/property/7702
 https://www.thehacienda.gr/property/7703
 https://www.thehacienda.gr/property/7704
+https://www.thehacienda.gr/property/7705
+https://www.thehacienda.gr/property/7707
+https://www.thehacienda.gr/property/7708
 https://www.thessaloniki-realestate.gr/en/property/apartment-agios-fanourios-1-24419/
 https://www.thessaloniki-realestate.gr/en/property/apartment-analipsi-1-24412/
 https://www.thessaloniki-realestate.gr/en/property/apartment-botsari-1-23062/
@@ -75025,6 +75424,7 @@ https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%c
 https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%ce%b1%cf%87%ce%b5%ce%b9%cf%81%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%84%ce%bf%cf%82-1-24456/
 https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%ce%b1%cf%87%ce%b5%ce%b9%cf%81%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%84%ce%bf%cf%82-1-24457/
 https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%ce%b1%cf%87%ce%b5%ce%b9%cf%81%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%84%ce%bf%cf%82-1-24595/
+https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%ce%b1%cf%87%ce%b5%ce%b9%cf%81%ce%bf%cf%80%ce%bf%ce%af%ce%b7%cf%84%ce%bf%cf%82-1-24628/
 https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%ce%b3%ce%b1%ce%bb%ce%bb%ce%b9%ce%ba%cf%8c-%ce%b9%ce%bd%cf%83%cf%84%ce%b9%cf%84%ce%bf%cf%8d%cf%84%ce%bf-1-24401/
 https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%ce%b5%cf%85%ce%ba%ce%bb%ce%b5%ce%af%ce%b4%ce%b7%cf%82-1-24402/
 https://www.thessaloniki-realestate.gr/property/%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%ce%b9%cf%80%cf%80%ce%bf%ce%ba%cf%81%ce%ac%cf%84%ce%b5%ce%b9%ce%bf-1-23768/
@@ -75091,6 +75491,8 @@ https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%c
 https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%ac%cf%84%cf%89-%cf%84%ce%bf%cf%8d%ce%bc%cf%80%ce%b1-1-24545/
 https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%b1%ce%bc%ce%ac%cf%81%ce%b1-1-24133/
 https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-1-24396/
+https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-1-24633/
+https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-1-24634/
 https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%bb%ce%b5%cf%85%ce%ba%cf%8c%cf%82-%cf%80%cf%8d%cf%81%ce%b3%ce%bf%cf%82-1-20661/
 https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%bc%ce%ad%ce%b3%ce%b1%cf%81%ce%bf-%ce%bc%ce%bf%cf%85%cf%83%ce%b9%ce%ba%ce%ae%cf%82-1-14491/
 https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%bc%cf%80%cf%8c%cf%84%cf%83%ce%b1%cf%81%ce%b7-1-23062/
@@ -75367,6 +75769,8 @@ https://www.thesskatoikia.gr/property/1204
 https://www.thesskatoikia.gr/property/1205
 https://www.thesskatoikia.gr/property/1206
 https://www.thesskatoikia.gr/property/1207
+https://www.thesskatoikia.gr/property/1208
+https://www.thesskatoikia.gr/property/1209
 https://www.thesskatoikia.gr/property/298
 https://www.thesskatoikia.gr/property/304
 https://www.thesskatoikia.gr/property/331
@@ -75488,6 +75892,7 @@ https://www.thessmesiti.gr/el/properties/2607363
 https://www.thessmesiti.gr/el/properties/2638314
 https://www.thessmesiti.gr/el/properties/2638510
 https://www.thessmesiti.gr/el/properties/2638908
+https://www.thessmesiti.gr/el/properties/2639562
 https://www.thessmesiti.gr/el/properties/2642044
 https://www.thessmesiti.gr/el/properties/2643510
 https://www.thessmesiti.gr/el/properties/2655104
@@ -75555,6 +75960,10 @@ https://www.thessmesiti.gr/el/properties/2836500
 https://www.thessmesiti.gr/el/properties/2836628
 https://www.thessmesiti.gr/el/properties/2836664
 https://www.thessmesiti.gr/el/properties/2836672
+https://www.thessmesiti.gr/el/properties/2837836
+https://www.thessmesiti.gr/el/properties/2837896
+https://www.thessmesiti.gr/el/properties/2837990
+https://www.thessmesiti.gr/el/properties/2838109
 https://www.tkproperties.gr/property/112
 https://www.tkproperties.gr/property/138
 https://www.tkproperties.gr/property/150
@@ -75705,6 +76114,7 @@ https://www.tospitimou.gr/akinito/18060800
 https://www.tospitimou.gr/akinito/18078343
 https://www.tospitimou.gr/akinito/18108654
 https://www.tospitimou.gr/akinito/18108743
+https://www.tospitimou.gr/akinito/18162400
 https://www.tospitimou.gr/akinito/18186653
 https://www.tospitimou.gr/akinito/18186667
 https://www.tospitimou.gr/akinito/18197395
@@ -75753,6 +76163,7 @@ https://www.tospitimou.gr/akinito/19661760
 https://www.tospitimou.gr/akinito/19669799
 https://www.tospitimou.gr/akinito/19673102
 https://www.tospitimou.gr/akinito/19696692
+https://www.tospitimou.gr/akinito/19726327
 https://www.tospitimou.gr/akinito/19735484
 https://www.tospitimou.gr/akinito/19735921
 https://www.tospitimou.gr/akinito/19752489
@@ -78442,6 +78853,7 @@ https://www.tospitimou.gr/akinito/21283141
 https://www.tospitimou.gr/akinito/21283157
 https://www.tospitimou.gr/akinito/21283170
 https://www.tospitimou.gr/akinito/21283199
+https://www.tospitimou.gr/akinito/21283218
 https://www.tospitimou.gr/akinito/21283228
 https://www.tospitimou.gr/akinito/21283293
 https://www.tospitimou.gr/akinito/21283334
@@ -78493,8 +78905,11 @@ https://www.tospitimou.gr/akinito/21291218
 https://www.tospitimou.gr/akinito/21291224
 https://www.tospitimou.gr/akinito/21291328
 https://www.tospitimou.gr/akinito/21291334
+https://www.tospitimou.gr/akinito/21291349
 https://www.tospitimou.gr/akinito/21291368
+https://www.tospitimou.gr/akinito/21291385
 https://www.tospitimou.gr/akinito/21291401
+https://www.tospitimou.gr/akinito/21291413
 https://www.tospitimou.gr/akinito/21291477
 https://www.tospitimou.gr/akinito/21291494
 https://www.tospitimou.gr/akinito/21291496
@@ -78524,6 +78939,7 @@ https://www.tospitimou.gr/akinito/21298491
 https://www.tospitimou.gr/akinito/21298494
 https://www.tospitimou.gr/akinito/21298501
 https://www.tospitimou.gr/akinito/21298593
+https://www.tospitimou.gr/akinito/21298614
 https://www.tospitimou.gr/akinito/21298636
 https://www.tospitimou.gr/akinito/21298667
 https://www.tospitimou.gr/akinito/21298668
@@ -78575,6 +78991,7 @@ https://www.tospitimou.gr/akinito/21302585
 https://www.tospitimou.gr/akinito/21302604
 https://www.tospitimou.gr/akinito/21302608
 https://www.tospitimou.gr/akinito/21302643
+https://www.tospitimou.gr/akinito/21302647
 https://www.tospitimou.gr/akinito/21302656
 https://www.tospitimou.gr/akinito/21302675
 https://www.tospitimou.gr/akinito/21302693
@@ -78585,6 +79002,7 @@ https://www.tospitimou.gr/akinito/21302862
 https://www.tospitimou.gr/akinito/21302997
 https://www.tospitimou.gr/akinito/21303011
 https://www.tospitimou.gr/akinito/21303242
+https://www.tospitimou.gr/akinito/21303255
 https://www.tospitimou.gr/akinito/21303261
 https://www.tospitimou.gr/akinito/21303345
 https://www.tospitimou.gr/akinito/21303403
@@ -78599,12 +79017,14 @@ https://www.tospitimou.gr/akinito/21304942
 https://www.tospitimou.gr/akinito/21304957
 https://www.tospitimou.gr/akinito/21304963
 https://www.tospitimou.gr/akinito/21305112
+https://www.tospitimou.gr/akinito/21305136
 https://www.tospitimou.gr/akinito/21305144
 https://www.tospitimou.gr/akinito/21305184
 https://www.tospitimou.gr/akinito/21305186
 https://www.tospitimou.gr/akinito/21305221
 https://www.tospitimou.gr/akinito/21305240
 https://www.tospitimou.gr/akinito/21305241
+https://www.tospitimou.gr/akinito/21305246
 https://www.tospitimou.gr/akinito/21305248
 https://www.tospitimou.gr/akinito/21305267
 https://www.tospitimou.gr/akinito/21305342
@@ -78650,6 +79070,7 @@ https://www.tospitimou.gr/akinito/21314829
 https://www.tospitimou.gr/akinito/21314832
 https://www.tospitimou.gr/akinito/21314845
 https://www.tospitimou.gr/akinito/21314854
+https://www.tospitimou.gr/akinito/21314928
 https://www.tospitimou.gr/akinito/21314960
 https://www.tospitimou.gr/akinito/21315023
 https://www.tospitimou.gr/akinito/21315032
@@ -78797,6 +79218,7 @@ https://www.tospitimou.gr/akinito/21333086
 https://www.tospitimou.gr/akinito/21333094
 https://www.tospitimou.gr/akinito/21333109
 https://www.tospitimou.gr/akinito/21333123
+https://www.tospitimou.gr/akinito/21333146
 https://www.tospitimou.gr/akinito/21333259
 https://www.tospitimou.gr/akinito/21333287
 https://www.tospitimou.gr/akinito/21333295
@@ -78885,6 +79307,7 @@ https://www.tospitimou.gr/akinito/21350434
 https://www.tospitimou.gr/akinito/21350435
 https://www.tospitimou.gr/akinito/21350436
 https://www.tospitimou.gr/akinito/21350466
+https://www.tospitimou.gr/akinito/21350479
 https://www.tospitimou.gr/akinito/21350483
 https://www.tospitimou.gr/akinito/21350485
 https://www.tospitimou.gr/akinito/21350486
@@ -78939,6 +79362,7 @@ https://www.tospitimou.gr/akinito/21354529
 https://www.tospitimou.gr/akinito/21354607
 https://www.tospitimou.gr/akinito/21354611
 https://www.tospitimou.gr/akinito/21354655
+https://www.tospitimou.gr/akinito/21354731
 https://www.tospitimou.gr/akinito/21354833
 https://www.tospitimou.gr/akinito/21354852
 https://www.tospitimou.gr/akinito/21354854
@@ -78946,6 +79370,7 @@ https://www.tospitimou.gr/akinito/21355895
 https://www.tospitimou.gr/akinito/21356145
 https://www.tospitimou.gr/akinito/21356224
 https://www.tospitimou.gr/akinito/21356276
+https://www.tospitimou.gr/akinito/21356278
 https://www.tospitimou.gr/akinito/21356350
 https://www.tospitimou.gr/akinito/21356697
 https://www.tospitimou.gr/akinito/21356703
@@ -79023,6 +79448,7 @@ https://www.tospitimou.gr/akinito/21373153
 https://www.tospitimou.gr/akinito/21373155
 https://www.tospitimou.gr/akinito/21373175
 https://www.tospitimou.gr/akinito/21373185
+https://www.tospitimou.gr/akinito/21373195
 https://www.tospitimou.gr/akinito/21373340
 https://www.tospitimou.gr/akinito/21373349
 https://www.tospitimou.gr/akinito/21373424
@@ -79179,6 +79605,7 @@ https://www.tospitimou.gr/akinito/21398660
 https://www.tospitimou.gr/akinito/21398711
 https://www.tospitimou.gr/akinito/21398730
 https://www.tospitimou.gr/akinito/21398754
+https://www.tospitimou.gr/akinito/21398758
 https://www.tospitimou.gr/akinito/21398831
 https://www.tospitimou.gr/akinito/21400717
 https://www.tospitimou.gr/akinito/21400729
@@ -79186,6 +79613,7 @@ https://www.tospitimou.gr/akinito/21400964
 https://www.tospitimou.gr/akinito/21401036
 https://www.tospitimou.gr/akinito/21401205
 https://www.tospitimou.gr/akinito/21401206
+https://www.tospitimou.gr/akinito/21401233
 https://www.tospitimou.gr/akinito/21401254
 https://www.tospitimou.gr/akinito/21401286
 https://www.tospitimou.gr/akinito/21401344
@@ -79385,6 +79813,7 @@ https://www.tospitimou.gr/akinito/21438195
 https://www.tospitimou.gr/akinito/21438197
 https://www.tospitimou.gr/akinito/21438211
 https://www.tospitimou.gr/akinito/21438223
+https://www.tospitimou.gr/akinito/21438277
 https://www.tospitimou.gr/akinito/21438336
 https://www.tospitimou.gr/akinito/21438349
 https://www.tospitimou.gr/akinito/21438453
@@ -79397,6 +79826,7 @@ https://www.tospitimou.gr/akinito/21438580
 https://www.tospitimou.gr/akinito/21438602
 https://www.tospitimou.gr/akinito/21438626
 https://www.tospitimou.gr/akinito/21438638
+https://www.tospitimou.gr/akinito/21438639
 https://www.tospitimou.gr/akinito/21438643
 https://www.tospitimou.gr/akinito/21438645
 https://www.tospitimou.gr/akinito/21441463
@@ -79416,6 +79846,8 @@ https://www.tospitimou.gr/akinito/21445145
 https://www.tospitimou.gr/akinito/21446251
 https://www.tospitimou.gr/akinito/21446263
 https://www.tospitimou.gr/akinito/21446277
+https://www.tospitimou.gr/akinito/21446308
+https://www.tospitimou.gr/akinito/21446317
 https://www.tospitimou.gr/akinito/21446332
 https://www.tospitimou.gr/akinito/21446337
 https://www.tospitimou.gr/akinito/21446343
@@ -79613,6 +80045,7 @@ https://www.tospitimou.gr/akinito/21479697
 https://www.tospitimou.gr/akinito/21479708
 https://www.tospitimou.gr/akinito/21479710
 https://www.tospitimou.gr/akinito/21479739
+https://www.tospitimou.gr/akinito/21479755
 https://www.tospitimou.gr/akinito/21479799
 https://www.tospitimou.gr/akinito/21479896
 https://www.tospitimou.gr/akinito/21479912
@@ -79633,6 +80066,55 @@ https://www.tospitimou.gr/akinito/21480416
 https://www.tospitimou.gr/akinito/21480480
 https://www.tospitimou.gr/akinito/21480500
 https://www.tospitimou.gr/akinito/21480507
+https://www.tospitimou.gr/akinito/21482408
+https://www.tospitimou.gr/akinito/21484393
+https://www.tospitimou.gr/akinito/21484472
+https://www.tospitimou.gr/akinito/21484525
+https://www.tospitimou.gr/akinito/21484568
+https://www.tospitimou.gr/akinito/21484659
+https://www.tospitimou.gr/akinito/21484683
+https://www.tospitimou.gr/akinito/21484976
+https://www.tospitimou.gr/akinito/21485246
+https://www.tospitimou.gr/akinito/21485953
+https://www.tospitimou.gr/akinito/21485959
+https://www.tospitimou.gr/akinito/21486436
+https://www.tospitimou.gr/akinito/21486648
+https://www.tospitimou.gr/akinito/21486772
+https://www.tospitimou.gr/akinito/21486938
+https://www.tospitimou.gr/akinito/21486982
+https://www.tospitimou.gr/akinito/21487011
+https://www.tospitimou.gr/akinito/21487083
+https://www.tospitimou.gr/akinito/21487103
+https://www.tospitimou.gr/akinito/21487109
+https://www.tospitimou.gr/akinito/21487113
+https://www.tospitimou.gr/akinito/21487125
+https://www.tospitimou.gr/akinito/21487144
+https://www.tospitimou.gr/akinito/21487149
+https://www.tospitimou.gr/akinito/21487159
+https://www.tospitimou.gr/akinito/21487177
+https://www.tospitimou.gr/akinito/21487181
+https://www.tospitimou.gr/akinito/21487202
+https://www.tospitimou.gr/akinito/21487215
+https://www.tospitimou.gr/akinito/21487230
+https://www.tospitimou.gr/akinito/21487279
+https://www.tospitimou.gr/akinito/21487385
+https://www.tospitimou.gr/akinito/21487395
+https://www.tospitimou.gr/akinito/21487406
+https://www.tospitimou.gr/akinito/21487407
+https://www.tospitimou.gr/akinito/21487408
+https://www.tospitimou.gr/akinito/21487414
+https://www.tospitimou.gr/akinito/21487463
+https://www.tospitimou.gr/akinito/21487465
+https://www.tospitimou.gr/akinito/21487472
+https://www.tospitimou.gr/akinito/21487515
+https://www.tospitimou.gr/akinito/21487516
+https://www.tospitimou.gr/akinito/21487522
+https://www.tospitimou.gr/akinito/21487525
+https://www.tospitimou.gr/akinito/21487526
+https://www.tospitimou.gr/akinito/21487541
+https://www.tospitimou.gr/akinito/21487547
+https://www.tospitimou.gr/akinito/21487612
+https://www.tospitimou.gr/akinito/21487615
 https://www.tospitimou.gr/akinito/2845153
 https://www.tospitimou.gr/akinito/5616084
 https://www.tospitimou.gr/akinito/5706113
@@ -80011,6 +80493,7 @@ https://www.tzikas-realestate.gr/property/7942
 https://www.tzikas-realestate.gr/property/7943
 https://www.tzikas-realestate.gr/property/7944
 https://www.tzikas-realestate.gr/property/7945
+https://www.tzikas-realestate.gr/property/7946
 https://www.unityrealestate.gr/property/246
 https://www.unityrealestate.gr/property/247
 https://www.unityrealestate.gr/property/251
@@ -80914,6 +81397,7 @@ https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/266a840c-af29-4282
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/2797f9bc-8162-496d-9f8a-01514bc19483/peyka-1200-160
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/28207ab8-a9a1-4428-a5a3-084434da6c3d/thessalonikh-1700-500
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/2822eedc-cbff-46ba-9dda-168f246990b0/thessalonikh-kentro-6800-138
+https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/284720cf-69f6-4176-942f-5e4842908fee/chios-700-73
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/292fb711-4570-4908-b62a-827e22ac046a/thermh-1200-260
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/299a143b-b3cd-4648-82b4-8d90e853c229/thessalonikh-analhpsh-2800-420
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/29b63681-f462-4d95-9207-6896d1a777f0/peraia-1500-74
@@ -80972,6 +81456,7 @@ https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/377412b5-b747-45c7
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/379d57b3-d907-4dc9-b285-c074fabefb73/thessalonikh-katw-toympa-200-28
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/37e24fce-f795-4f32-916c-1c372859ee66/kalamaria-600-100
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/385a76d6-0d37-468d-87ca-9faaa99f4a62/thessalonikh-xhrokrhnh-800-30
+https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/386ecb29-5105-4853-812d-775ccb7f8c81/chios-350-53
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/38e8bafc-9467-4d7a-a7c9-8f9d20f37e94/kardia-4500-478
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/38fa0e5d-9bf2-4604-8180-5d2089edce69/thessalonikh-falhro-900-114
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/39b703e5-5067-4023-9bfb-09ca5dda6818/thessalonikh-kentro-580-40
@@ -81590,6 +82075,7 @@ https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f20fefdd-27e2-4453
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f2232cdc-4329-4395-93ef-f9d948564de1/eleytherio-kordelio-250-21
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f2341295-06dd-4d7a-a3ce-98a2446bf075/plagiari-400-42
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f255f937-6d91-42df-9a75-e18d795fd914/pylaia-34000-3400
+https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f33688c2-43aa-479c-a1a5-1840f5ec7410/thessalonikh-kalamaria-1900-150
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f338dbe3-b1ca-4b63-b97f-f600397d5e91/thessalonikh-kentro-600-55
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f38a196a-c425-4ee6-bcea-3aa17b45f140/thessalonikh-xhrokrhnh-3000-1450
 https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f38a196a-c425-4ee6-bcea-3aa17b45f140/thessalonikh-xhrokrhnh-3500-1450
@@ -81921,6 +82407,7 @@ https://www.xe.gr/property/d/enoikiaseis-katoikion/14c016a5-962b-48a3-b6b2-fa7a6
 https://www.xe.gr/property/d/enoikiaseis-katoikion/14f9eb67-1023-4ac3-b7ef-fdfed2acc7f4/thessalonikh-kentro-450-50
 https://www.xe.gr/property/d/enoikiaseis-katoikion/14fad622-f8cd-4624-b2b6-856a6fa76614/kalamaria-500-80
 https://www.xe.gr/property/d/enoikiaseis-katoikion/15010ac0-9661-439f-a12a-ef3efb7bd9be/palaiokastro-900-215
+https://www.xe.gr/property/d/enoikiaseis-katoikion/15409c0b-af74-4cb2-8a5d-891b894afcf4/kalamaria-450-65
 https://www.xe.gr/property/d/enoikiaseis-katoikion/154930aa-7df3-475d-a16e-bec6dc8c444d/thermh-400-30
 https://www.xe.gr/property/d/enoikiaseis-katoikion/156cf162-aa43-4c8d-9109-99822ba819e2/kalamaria-580-75
 https://www.xe.gr/property/d/enoikiaseis-katoikion/158b261d-8cf8-45cd-b382-a1a975eb6095/menemenh-580-90
@@ -81957,6 +82444,7 @@ https://www.xe.gr/property/d/enoikiaseis-katoikion/18e32c6b-d92d-4954-8001-c544e
 https://www.xe.gr/property/d/enoikiaseis-katoikion/19360414-0915-47b9-9c61-895e98bfb4f5/thessalonikh-kentro-1600-75
 https://www.xe.gr/property/d/enoikiaseis-katoikion/193c5d8a-e433-46ac-a99c-75f97d333065/wraiokastro-650-95
 https://www.xe.gr/property/d/enoikiaseis-katoikion/193c5d8a-e433-46ac-a99c-75f97d333065/wraiokastro-700-95
+https://www.xe.gr/property/d/enoikiaseis-katoikion/196e9937-8829-485f-9685-eee51d7dbc3a/kalamaria-650-55
 https://www.xe.gr/property/d/enoikiaseis-katoikion/197d4e5c-468c-4432-b6c8-38e458eba325/kalamaria-1300-118
 https://www.xe.gr/property/d/enoikiaseis-katoikion/19a2344e-feb3-42f7-86d5-15a89a65e458/thessalonikh-anw-polh-1400-135
 https://www.xe.gr/property/d/enoikiaseis-katoikion/19b1ffe5-c10e-4f8f-a794-f05c7f73215a/stayroypolh-600-48
@@ -82482,6 +82970,7 @@ https://www.xe.gr/property/d/enoikiaseis-katoikion/514f3425-6e63-4e98-8ba5-94330
 https://www.xe.gr/property/d/enoikiaseis-katoikion/51978d9d-c2e9-4406-a935-ae0e653428cb/thessalonikh-analhpsh-700-85
 https://www.xe.gr/property/d/enoikiaseis-katoikion/51a5b938-1aa3-4a9a-b269-d00a828d912f/thessalonikh-kentro-600-56
 https://www.xe.gr/property/d/enoikiaseis-katoikion/51b8b5fb-e42b-4dc2-95b0-95c48db642af/thessalonikh-kentro-900-50
+https://www.xe.gr/property/d/enoikiaseis-katoikion/51fffebc-0005-4aed-8361-2f2a8a5c151c/thessalonikh-analhpsh-1100-85
 https://www.xe.gr/property/d/enoikiaseis-katoikion/5222f435-b290-467c-b0de-72aa08ed4e27/thessalonikh-kentro-480-90
 https://www.xe.gr/property/d/enoikiaseis-katoikion/524216b4-3fe4-4ed1-bb02-e0f3a65e7b6b/thessalonikh-charilaoy-720-90
 https://www.xe.gr/property/d/enoikiaseis-katoikion/52a3874c-42e4-4ce7-8dfc-07169a81ce88/thessalonikh-falhro-550-78
@@ -82668,6 +83157,7 @@ https://www.xe.gr/property/d/enoikiaseis-katoikion/660eb63b-bfaa-45ef-8d89-69b37
 https://www.xe.gr/property/d/enoikiaseis-katoikion/6680c185-2ad6-441d-acfe-f87457573ab6/kallithea-450-45
 https://www.xe.gr/property/d/enoikiaseis-katoikion/66cf6bf0-b0b7-41f4-bda4-a8ca4d81b168/thessalonikh-xhrokrhnh-450-75
 https://www.xe.gr/property/d/enoikiaseis-katoikion/66cf6bf0-b0b7-41f4-bda4-a8ca4d81b168/thessalonikh-xhrokrhnh-450-80
+https://www.xe.gr/property/d/enoikiaseis-katoikion/66f7d4e8-e588-42ce-b88b-14c5a12d8bb1/litochwro-380-55
 https://www.xe.gr/property/d/enoikiaseis-katoikion/670e879a-7690-4df6-80d0-17b819bb3c3f/thessalonikh-charilaoy-550-45
 https://www.xe.gr/property/d/enoikiaseis-katoikion/673a674e-09a5-48dc-9c10-53453bde73be/thessalonikh-ntepw-480-30
 https://www.xe.gr/property/d/enoikiaseis-katoikion/6784e04e-8901-41ec-af53-2536756e92ec/pylaia-750-70
@@ -82676,6 +83166,7 @@ https://www.xe.gr/property/d/enoikiaseis-katoikion/6839ae2f-ca20-4d0a-9f0c-4b0a7
 https://www.xe.gr/property/d/enoikiaseis-katoikion/683c1e5b-ed57-4b07-a0f9-4e24cac5b4a7/eyosmos-400-47
 https://www.xe.gr/property/d/enoikiaseis-katoikion/6849c070-5cb4-482c-aed3-5150e398151c/thessalonikh-falhro-1000-130
 https://www.xe.gr/property/d/enoikiaseis-katoikion/6849c070-5cb4-482c-aed3-5150e398151c/thessalonikh-falhro-1200-130
+https://www.xe.gr/property/d/enoikiaseis-katoikion/689bb7b1-fd81-4934-8a5f-e579b0f11b62/thessalonikh-ntepw-480-59
 https://www.xe.gr/property/d/enoikiaseis-katoikion/68c3af56-927a-4959-b689-4850fa2d88e9/thessalonikh-kentro-790-85
 https://www.xe.gr/property/d/enoikiaseis-katoikion/6904cba3-8465-42e6-aa4e-744f2332a0db/thessalonikh-panepisthmia-1200-120
 https://www.xe.gr/property/d/enoikiaseis-katoikion/690e17f3-d75b-42e1-a0d3-8c601b011fc2/thermh-620-48
@@ -83031,6 +83522,7 @@ https://www.xe.gr/property/d/enoikiaseis-katoikion/967a97a6-1e34-48cc-9c50-e7088
 https://www.xe.gr/property/d/enoikiaseis-katoikion/967daa35-4d15-472d-bdd8-b9648dd5d1fb/thessalonikh-falhro-400-46
 https://www.xe.gr/property/d/enoikiaseis-katoikion/96aae89a-c3dc-477a-9585-8b1924af2edd/thessalonikh-anw-toympa-560-100
 https://www.xe.gr/property/d/enoikiaseis-katoikion/96dc1aea-d3b8-45ea-a939-c4efc1fdeff3/thessalonikh-anw-polh-300-23
+https://www.xe.gr/property/d/enoikiaseis-katoikion/96fb44c2-6493-48fa-9d52-f39372a13551/thessalonikh-analhpsh-780-88
 https://www.xe.gr/property/d/enoikiaseis-katoikion/9701f8d6-ce33-4a91-89c6-0c825cdadb71/thessalonikh-kentro-750-130
 https://www.xe.gr/property/d/enoikiaseis-katoikion/97404fc2-8383-46fe-8d20-4a3b4d8492dd/thessalonikh-ntepw-570-59
 https://www.xe.gr/property/d/enoikiaseis-katoikion/976e17e7-009d-46ee-8bbc-900a2fee11e1/thessalonikh-papafeio-520-45
@@ -83912,6 +84404,7 @@ https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/52132025-e316-4c2a-a0
 https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/5223f9aa-93b9-488d-a7c5-cb5a587f9c8a/thessalonikh-kentro-12000-80
 https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/5270ff54-2cc3-48f5-9241-8eba800d8bb5/kalamaria-50000-110
 https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/53041d68-f868-42bf-ae04-2545ef533240/thessalonikh-ntepw-285000-194
+https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/542efd77-afcd-4afa-91a5-ec4130fe3578/pallhnh-komvos-perifereiakhs-ymhttoy-kantza-1500000-560
 https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/54b8377a-2d13-40c1-b8b2-2775bb14effc/echedwro-350000-500
 https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/55c6e96f-aab2-497c-8a01-3e0c291a5776/thessalonikh-charilaoy-135000-90
 https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/56a5a7ec-27fd-488a-ab28-5a821ab0e5c3/eyosmos-290000-195
@@ -85665,6 +86158,7 @@ https://www.xe.gr/property/d/poliseis-katoikion/362f6cfb-c76f-4c0c-ae82-b3691460
 https://www.xe.gr/property/d/poliseis-katoikion/36496116-a172-4607-9925-79609a5cc019/thessalonikh-kentro-187000-90
 https://www.xe.gr/property/d/poliseis-katoikion/366219fb-6e03-4fa5-b71f-a7ebd5228414/pylaia-255000-108
 https://www.xe.gr/property/d/poliseis-katoikion/36630e10-676b-4734-a461-83dd3b51a598/thessalonikh-kentro-175000-40
+https://www.xe.gr/property/d/poliseis-katoikion/36a8934a-5a75-496a-8381-945dbdd5ac17/sykies-123000-62
 https://www.xe.gr/property/d/poliseis-katoikion/36c64e81-2b70-48eb-9afd-f8b89125c704/thessalonikh-kentro-145000-49
 https://www.xe.gr/property/d/poliseis-katoikion/36caf9cd-b5fd-4714-8d28-b926fe08001b/thessalonikh-analhpsh-175000-83
 https://www.xe.gr/property/d/poliseis-katoikion/36de7200-135f-42c3-ba28-baa0659e6b23/thessalonikh-40-ekklhsies-265000-80
@@ -85824,6 +86318,7 @@ https://www.xe.gr/property/d/poliseis-katoikion/45f20e23-30ae-48c6-b1a9-6e6393f1
 https://www.xe.gr/property/d/poliseis-katoikion/4621cca5-5b7f-413b-a574-ade7c302989b/nea-peramos-480000-116
 https://www.xe.gr/property/d/poliseis-katoikion/46243479-d781-4072-a00d-394b64fc8f99/thessalonikh-anw-toympa-230000-75
 https://www.xe.gr/property/d/poliseis-katoikion/462d985e-7178-44a2-a296-f390d9677707/thermh-335000-115
+https://www.xe.gr/property/d/poliseis-katoikion/465efeea-2456-4920-b1fc-0b7fc96b2738/thessalonikh-charilaoy-245000-75
 https://www.xe.gr/property/d/poliseis-katoikion/46aff0b1-5e0d-4515-8937-7421654800ee/thessalonikh-xhrokrhnh-142000-42
 https://www.xe.gr/property/d/poliseis-katoikion/46e1c813-96e1-4cd5-9341-b5e176937603/thessalonikh-falhro-180000-70
 https://www.xe.gr/property/d/poliseis-katoikion/46e56b27-03b0-465b-9ce5-79987bcdf743/thessalonikh-kentro-69000-27
@@ -87337,6 +87832,7 @@ https://www.xe.gr/property/d/poliseis-katoikion/e7dfcf4a-e4a8-4db6-b97f-b84ac4f6
 https://www.xe.gr/property/d/poliseis-katoikion/e810b2a3-6067-4abe-b056-579ae0894b2a/thessalonikh-analhpsh-140000-33
 https://www.xe.gr/property/d/poliseis-katoikion/e811d3b6-282d-43dd-b9e5-da05c25c465c/kavala-160000-93
 https://www.xe.gr/property/d/poliseis-katoikion/e8138423-1639-40dc-b083-65e99fd2fbd9/trilofos-690000-341
+https://www.xe.gr/property/d/poliseis-katoikion/e8174bff-ff00-4eb5-82d5-79a3e1c2eda7/kalamaria-560000-126
 https://www.xe.gr/property/d/poliseis-katoikion/e840c746-90f9-4965-b383-5f2f781ec795/pylaia-585000-145
 https://www.xe.gr/property/d/poliseis-katoikion/e87e6ea5-6bb4-4a01-8ca7-748c920a1825/kalamaria-380000-128
 https://www.xe.gr/property/d/poliseis-katoikion/e894e6bf-162e-4fb6-a5aa-5c5372d0f8d0/thessalonikh-pylaia-365000-115
