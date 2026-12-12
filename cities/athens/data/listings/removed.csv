@@ -8699,3 +8699,23 @@ date,source_domain,url,reason
 2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/546809,sold / not available
 2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2667316-diamerisma-pros-enoikiasi-palaio-faliro-80-t-m-e1-100/,http 404
 2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2081989-mezoneta-pros-enoikiasi-moschato-140-t-m-e1-450/,http 404
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/419af279-0640-41d5-8959-50d46350115c/agia-paraskeyh-paradeisos-385000-80,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,magnaestate.gr,https://www.magnaestate.gr/property/2178?language=gr,sold / not available
+2026-12-12,rep.gr,https://www.rep.gr/property/12938?language=gr,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12938?language=en,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12938?language=fr,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12938?language=de,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12938?language=se,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12938?language=bg,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12938?language=ru,http 410
+2026-12-12,rep.gr,https://www.rep.gr/print/12938,http 410
+2026-12-12,metroland.gr,https://metroland.gr/property/548659,http 410
+2026-12-12,realestateone.gr,https://realestateone.gr/el/property/1554630,redirects to https://realestateone.gr/el/404
+2026-12-12,vmproperties.gr,https://vmproperties.gr/property/87-3836,http 404
+2026-12-12,intercasa.gr,https://intercasa.gr/property/4812,http 410
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/382158,sold / not available
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/521215,sold / not available
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2751940-diamerisma-pros-enoikiasi-kallithea-60-t-m-e650/,http 404
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2276702-diamerisma-pros-enoikiasi-moschato-116-t-m-e1-700/,http 404
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2337281-diamerisma-pros-polisi-kallithea-89-t-m-e210-000/,http 404
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/1332309-diamerisma-pros-polisi-korydallos-61-t-m-e120-000/,http 404
