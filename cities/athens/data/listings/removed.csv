@@ -8670,3 +8670,32 @@ date,source_domain,url,reason
 2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/1812632-diamerisma-pros-polisi-korydallos-122-t-m-e240-000/,http 404
 2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2719579-diamerisma-pros-enoikiasi-neo-faliro-60-t-m-e700-2/,http 404
 2026-12-12,enterhome.com.gr,https://enterhome.com.gr/property.php?id=1348,http 410
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3c003fb3-73ac-4ca6-8130-7361e2b2331b/nea-makrh-210000-110,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3dc0f997-8a30-4f0c-9877-f7db4f75c6b5/argyroypolh-kentro-850000-147,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3e8cc6d1-d373-4be6-9115-ed931ea71f5b/varh-800000-147,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3e8e4cea-0d7e-4b1c-a928-d3b61b62c2f3/voyla-katw-voyla-820000-135,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-12,magnaestate.gr,https://www.magnaestate.gr/property/2185?language=gr,sold / not available
+2026-12-12,magnaestate.gr,https://www.magnaestate.gr/property/2185?language=en,sold / not available
+2026-12-12,magnaestate.gr,https://www.magnaestate.gr/property/2186?language=gr,sold / not available
+2026-12-12,magnaestate.gr,https://www.magnaestate.gr/property/2186?language=en,sold / not available
+2026-12-12,rep.gr,https://www.rep.gr/property/12048,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12921?language=gr,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12921?language=en,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12921?language=fr,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12921?language=de,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12921?language=se,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12921?language=bg,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12921?language=ru,http 410
+2026-12-12,rep.gr,https://www.rep.gr/print/12921,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12923?language=gr,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12923?language=en,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/12923?language=fr,http 410
+2026-12-12,rep.gr,https://www.rep.gr/property/11319,http 410
+2026-12-12,santorini-invest.com,https://santorini-invest.com/property/8000m%c2%b2-plot-for-sale-in-andros-greece/,sold / not available
+2026-12-12,realestateone.gr,https://realestateone.gr/el/property/1552721,redirects to https://realestateone.gr/el/404
+2026-12-12,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-filothei-2060191,http 404
+2026-12-12,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19289,http 410
+2026-12-12,vmproperties.gr,https://vmproperties.gr/property/87-3586,http 404
+2026-12-12,goldenhome.gr,https://goldenhome.gr/property/view/546809,sold / not available
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2667316-diamerisma-pros-enoikiasi-palaio-faliro-80-t-m-e1-100/,http 404
+2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2081989-mezoneta-pros-enoikiasi-moschato-140-t-m-e1-450/,http 404
