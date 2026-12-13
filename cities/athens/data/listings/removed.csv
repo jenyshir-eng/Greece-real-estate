@@ -8784,3 +8784,23 @@ date,source_domain,url,reason
 2026-12-13,neon-realestate.gr,https://neon-realestate.gr/property/2082278-mezoneta-pros-polisi-tabouria-agia-sofia-100-t-m-e345-000/,http 404
 2026-12-13,neon-realestate.gr,https://neon-realestate.gr/property/2082389-diamerisma-pros-polisi-tabouria-agia-sofia-61-t-m-e195-000/,http 404
 2026-12-13,neon-realestate.gr,https://neon-realestate.gr/property/2688508-studio-gkarsoniera-pros-enoikiasi-kallithea-20-t-m-e430/,http 404
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4e87adce-8367-42b1-8055-c2add0791d22/hrakleio-kanapitsa-230000-76,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4f8145dc-49f0-4f07-9876-c2b97c24ba5a/acharnes-neapolh-125000-85,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/50b04125-fcb3-4282-b6f0-8102be3c21a0/argyroypolh-kentro-425000-84,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,rep.gr,https://www.rep.gr/property/12921,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12923,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12924,http 410
+2026-12-13,realestateone.gr,https://realestateone.gr/el/property/1556365,redirects to https://realestateone.gr/el/404
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/523875,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/505973,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/548180,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/546750,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/96173,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/476437,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/451507,sold / not available
+2026-12-13,hellenicgrounds.gr,https://hellenicgrounds.gr/property/modern-through-apartment-with-parking-in-glyfada/1566/,http 404
+2026-12-13,hellenicgrounds.gr,https://hellenicgrounds.gr/property/luxury-maisonette-with-private-garden-and-pool-in-voula/1497/,http 404
+2026-12-13,hellenicgrounds.gr,https://hellenicgrounds.gr/property/spacious-floor-apartment-with-parking-voula/1548/,http 404
+2026-12-13,hellenicgrounds.gr,https://hellenicgrounds.gr/property/for-sale-vouliagmeni-center-apartment-13207-sqr-m/1450/,http 404
+2026-12-13,hellenicgrounds.gr,https://hellenicgrounds.gr/property/luxury-apartment-with-pool-lounge-in-voula/1683/,http 404
+2026-12-13,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b5%ce%be%ce%bf%cf%87%ce%b9%ce%ba%ce%ae-%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%cf%83%cf%84%ce%b7-%ce%b6%ce%ac%ce%ba%cf%85%ce%bd%ce%b8%ce%bf-%ce%ba%ce%b1%cf%84%ce%b1%cf%83%cf%84%ce%ac/1583/,http 404
