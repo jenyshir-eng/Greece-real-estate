@@ -8755,3 +8755,32 @@ date,source_domain,url,reason
 2026-12-13,vmproperties.gr,https://vmproperties.gr/property/84-1426,http 404
 2026-12-13,horizonrealestate.gr,https://horizonrealestate.gr/buy/147-nea-ionia-diamerisma-71-t-m,http 404
 2026-12-13,re1.gr,https://www.re1.gr/property/63799/diaberes-diamerisma-120-tm-me-thea-sti-thalassa-sto-vraxati-voxa,http 404
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4bb94a81-236e-4968-94a7-fb835ea81b26/athhna-koyntoyriwtika-63000-16,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4d3c9ed9-54c5-4166-9515-b47ea3c29a4b/athhna-agios-swsths-130000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4e47ab1f-56d9-46dd-a481-7d96c96fccb5/argyroypolh-trachwnes-780000-122,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,ependytiki.gr,https://www.ependytiki.gr/property/27979,http 410
+2026-12-13,magnaestate.gr,https://www.magnaestate.gr/property/2708,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12849?language=ru,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12849?language=de,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12849?language=se,http 410
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16544,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16545,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16543,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16542,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16541,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16540,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16539,http 404
+2026-12-13,realestateone.gr,https://realestateone.gr/el/property/1554576,redirects to https://realestateone.gr/el/404
+2026-12-13,mellonproperties.gr,https://www.mellonproperties.gr/property/2783,http 410
+2026-12-13,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19290,http 410
+2026-12-13,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19110,http 410
+2026-12-13,vmproperties.gr,https://vmproperties.gr/property/84-3924,http 404
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/467896,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/545154,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/511992,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/511996,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/546853,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/523269,sold / not available
+2026-12-13,neon-realestate.gr,https://neon-realestate.gr/property/2082278-mezoneta-pros-polisi-tabouria-agia-sofia-100-t-m-e345-000/,http 404
+2026-12-13,neon-realestate.gr,https://neon-realestate.gr/property/2082389-diamerisma-pros-polisi-tabouria-agia-sofia-61-t-m-e195-000/,http 404
+2026-12-13,neon-realestate.gr,https://neon-realestate.gr/property/2688508-studio-gkarsoniera-pros-enoikiasi-kallithea-20-t-m-e430/,http 404
