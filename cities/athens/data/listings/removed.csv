@@ -8719,3 +8719,39 @@ date,source_domain,url,reason
 2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2276702-diamerisma-pros-enoikiasi-moschato-116-t-m-e1-700/,http 404
 2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/2337281-diamerisma-pros-polisi-kallithea-89-t-m-e210-000/,http 404
 2026-12-12,neon-realestate.gr,https://neon-realestate.gr/property/1332309-diamerisma-pros-polisi-korydallos-61-t-m-e120-000/,http 404
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/44fe4917-3db9-40ea-89ca-f46fb2a9181b/athhna-nea-kypselh-178000-96,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/45ee2348-33ea-46f3-b49e-367b131b6c4d/acharnes-charaygh-195000-110,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/48b90eab-b41b-461b-bc0e-63d30f6044c4/glyfada-terpsithea-950000-159,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/48c121a4-2cf9-4597-a5c5-4c18038c9667/glyfada-paniwnia-600000-114,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/499b00a1-9857-44e1-9af2-9c6571e94cc7/kallithea-kentro-235000-82,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,leadestate.gr,https://www.leadestate.gr/properties/property_detail/4678,http 404
+2026-12-13,brokerhouse.gr,https://www.brokerhouse.gr/property/5711,http 410
+2026-12-13,attikahome.com,https://attikahome.com/property.php?id=1474,http 410
+2026-12-13,impr.gr,https://www.impr.gr/property/2567,http 410
+2026-12-13,politia.com.gr,https://politia.com.gr/property/11063,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/11320?language=fr,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/11320?language=de,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/11320?language=se,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12923?language=de,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12923?language=se,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12923?language=bg,http 410
+2026-12-13,rep.gr,https://www.rep.gr/print/12923,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/12849?language=bg,http 410
+2026-12-13,lionrealestate.gr,https://www.lionrealestate.gr/property/12037,http 410
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16552,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16547,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16551,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16550,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16549,http 404
+2026-12-13,tsrealestate.gr,https://tsrealestate.gr/el/property/16548,http 404
+2026-12-13,realestateone.gr,https://realestateone.gr/el/property/1555464,redirects to https://realestateone.gr/el/404
+2026-12-13,in-c.gr,https://www.in-c.gr/akinito/grafeio-pros-enoikiasi-chalandri-2535,http 404
+2026-12-13,in-c.gr,https://www.in-c.gr/akinito/grafeio-pros-enoikiasi-chalandri-767161,http 404
+2026-12-13,giakoumidisproperties.gr,https://www.giakoumidisproperties.gr/property/510,http 410
+2026-12-13,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2480,http 404
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/546727,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/521585,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/513244,sold / not available
+2026-12-13,vmproperties.gr,https://vmproperties.gr/property/84-1426,http 404
+2026-12-13,horizonrealestate.gr,https://horizonrealestate.gr/buy/147-nea-ionia-diamerisma-71-t-m,http 404
+2026-12-13,re1.gr,https://www.re1.gr/property/63799/diaberes-diamerisma-120-tm-me-thea-sti-thalassa-sto-vraxati-voxa,http 404
