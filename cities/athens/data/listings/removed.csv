@@ -8804,3 +8804,18 @@ date,source_domain,url,reason
 2026-12-13,hellenicgrounds.gr,https://hellenicgrounds.gr/property/for-sale-vouliagmeni-center-apartment-13207-sqr-m/1450/,http 404
 2026-12-13,hellenicgrounds.gr,https://hellenicgrounds.gr/property/luxury-apartment-with-pool-lounge-in-voula/1683/,http 404
 2026-12-13,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b5%ce%be%ce%bf%cf%87%ce%b9%ce%ba%ce%ae-%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%cf%83%cf%84%ce%b7-%ce%b6%ce%ac%ce%ba%cf%85%ce%bd%ce%b8%ce%bf-%ce%ba%ce%b1%cf%84%ce%b1%cf%83%cf%84%ce%ac/1583/,http 404
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5311d087-064f-418c-97c9-710bf9546b84/keratsini-agios-pantelehmonas-60000-74,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/543b31aa-ae2b-44c9-88c7-59dde7e90c31/glyfada-anw-glyfada-925398-134,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-13,rep.gr,https://www.rep.gr/property/12938,http 410
+2026-12-13,rep.gr,https://www.rep.gr/property/11872,http 404
+2026-12-13,realestateone.gr,https://realestateone.gr/el/property/1554579,redirects to https://realestateone.gr/el/404
+2026-12-13,realestateone.gr,https://realestateone.gr/el/property/1552892,redirects to https://realestateone.gr/el/404
+2026-12-13,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19285,http 410
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/500350,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/536312,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/3732,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/546213,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/387445,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/527156,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/367474,sold / not available
+2026-12-13,goldenhome.gr,https://goldenhome.gr/property/view/499950,sold / not available
