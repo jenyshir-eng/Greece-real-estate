@@ -8879,3 +8879,49 @@ date,source_domain,url,reason
 2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%be%ce%b5%ce%bd%ce%bf%ce%b4%ce%bf%cf%87%ce%b5%ce%af%ce%bf-%ce%b4%ce%b9%ce%b1%ce%bc%ce%b5%cf%81%ce%b9%cf%83%ce%bc%ce%ac%cf%84%cf%89%ce%bd-%ce%bb%ce%b1%ce%b3%ce%b1%ce%bd%ce%ac%cf%82-%ce%b6%ce%b1/1464/,http 404
 2026-12-14,connectionrealestate.gr,https://www.connectionrealestate.gr/property/517,http 410
 2026-12-14,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/3971,http 410
+2026-12-14,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/penthouse-for-sale-in-lycabettus-athens-id-a4-4883,left the sitemap
+2026-12-14,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/two-bedroom-apartment-for-sale-in-pagrati-athens-id-a4-12601,left the sitemap
+2026-12-14,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/20635,left the servicer marketplace
+2026-12-14,intrum.gr,https://marketplace.intrum.gr/listings/1466,left the servicer marketplace
+2026-12-14,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5c2b675c-cbf3-4384-ad18-20fed4f43359/maroysi-orio-vrilhssiwn-385000-263,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5eae68e0-5130-4d30-9881-b5f6af384f68/glyfada-anw-glyfada-1151735-136,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5ee2db71-ae35-4289-9d53-89969af69db5/glyfada-anw-glyfada-487000-85,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-14,connectproperty.gr,https://www.connectproperty.gr/property/670,http 410
+2026-12-14,attikahome.com,https://attikahome.com/property.php?id=1466,http 410
+2026-12-14,remax-fb.gr,https://remax-fb.gr/property/6847,http 410
+2026-12-14,rep.gr,https://www.rep.gr/print/12884,http 410
+2026-12-14,rep.gr,https://www.rep.gr/property/12884,http 410
+2026-12-14,rep.gr,https://www.rep.gr/property/12060,http 410
+2026-12-14,rep.gr,https://www.rep.gr/property/12049,http 410
+2026-12-14,rep.gr,https://www.rep.gr/property/11319?language=gr,http 410
+2026-12-14,rep.gr,https://www.rep.gr/property/11319?language=en,http 410
+2026-12-14,rep.gr,https://www.rep.gr/property/12923?language=ru,http 410
+2026-12-14,rep.gr,https://www.rep.gr/property/12884?language=gr,http 410
+2026-12-14,lionrealestate.gr,https://www.lionrealestate.gr/property/11838,http 410
+2026-12-14,lionrealestate.gr,https://www.lionrealestate.gr/property/12258,http 404
+2026-12-14,metroland.gr,https://metroland.gr/property/548725,http 410
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16590,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16580,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16579,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16509,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16523,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16538,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16537,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16530,http 404
+2026-12-14,realestateone.gr,https://realestateone.gr/el/property/1552392,redirects to https://realestateone.gr/el/404
+2026-12-14,planethomes.gr,https://www.planethomes.gr/akinito/43741-2/,http 404
+2026-12-14,planethomes.gr,https://www.planethomes.gr/akinito/44357-2/,http 404
+2026-12-14,grekodom.com,https://www.grekodom.com/realtyobject/27175-for-sale-hotel-400-m2-in-corfu,http 404
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/545672,sold / not available
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/289451,sold / not available
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/542244,sold / not available
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%cf%83%cf%85%ce%b3%ce%ba%cf%81%cf%8c%cf%84%ce%b7%ce%bc%ce%b1-%ce%b5%ce%bd%ce%bf%ce%b9%ce%ba%ce%b9%ce%b1%ce%b6%ce%bf%ce%bc%ce%ad%ce%bd%cf%89%ce%bd/1691/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%ba%ce%b1%cf%84%ce%ac%cf%83%cf%84%ce%b7%ce%bc%ce%b1-60-%cf%84-%ce%bc-%cf%83%cf%84%ce%b7%ce%bd-%cf%80%cf%8c%ce%bb%ce%b7-%ce%b6%ce%b1%ce%ba%cf%8d%ce%bd%ce%b8%ce%bf%cf%85/1387/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%ba%cf%84%ce%ae%cf%81%ce%b9%ce%bf-%cf%83%cf%84%ce%b7%ce%bd-%cf%80%ce%b1%ce%bb%ce%bb%ce%ae%ce%bd%ce%b7/1147/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%ce%bc%ce%b5-%ce%b8%ce%ad%ce%b1-%ce%b8%ce%ac%ce%bb%ce%b1%cf%83%cf%83%ce%b1-%ce%bc%ce%b1%cf%81%ce%ba%cf%8c%cf%80%ce%bf%cf%85/1542/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b5%ce%bd%ce%bf%ce%b9%ce%ba%ce%af%ce%b1%cf%83%ce%b7-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%ce%bb%ce%ac%ce%ba%ce%b1-%ce%b9%cf%83%cf%84%ce%bf%cf%81%ce%b9%ce%ba/1493/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b6%ce%ac%ce%ba%cf%85%ce%bd%ce%b8%ce%bf%cf%82-%ce%b1%ce%b3%ce%b9%ce%bf%cf%82-%ce%bb%ce%ad%cf%89%ce%bd-135-%cf%83%cf%84%cf%81%ce%ad%ce%bc%ce%bc%ce%b1%cf%84%ce%b1-%cf%80%cf%89%ce%bb%ce%b5%ce%af/1519/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/contemporary-minimal-%ce%b2%ce%af%ce%bb%ce%b1-360-%cf%84-%ce%bc-%ce%bc%ce%b5-%cf%80%ce%b1%ce%bd%ce%bf%cf%81%ce%b1%ce%bc%ce%b9%ce%ba%ce%ae-%ce%b8%ce%ad%ce%b1-%ce%b8%ce%ac%ce%bb%ce%b1%cf%83%cf%83%ce%b1/1511/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-%cf%83%ce%b5-%ce%b5%ce%be%ce%b1%ce%b9%cf%81%ce%b5%cf%84%ce%b9%ce%ba%cf%8c-%cf%83%ce%b7%ce%bc%ce%b5%ce%af%ce%bf-%ce%b1%ce%bd%ce%ac%ce%bc%ce%b5%cf%83/1503/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%cf%80%ce%bf%ce%bb%cf%85%cf%84%ce%b5%ce%bb%ce%ad%cf%82-%cf%81%ce%b5%cf%84%ce%b9%cf%81%ce%ad-%cf%83%cf%84%ce%bf-%ce%ba%ce%ad%ce%bd%cf%84%cf%81%ce%bf-%cf%84%ce%b7%cf%82-%ce%ba%ce%b7%cf%86%ce%b9%cf%83/1468/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b1%cf%80%ce%bf%ce%b8%ce%ae%ce%ba%ce%b7-%ce%ba%ce%b1%cf%84%ce%ac%cf%83%cf%84%ce%b7%ce%bc%ce%b1-%ce%b7%ce%bc%ce%b9%cf%85%cf%80%cf%8c%ce%b3%ce%b5%ce%b9%ce%bf-%cf%83%cf%84%ce%b1-%ce%ac%ce%bd%cf%89/1268/,http 404
