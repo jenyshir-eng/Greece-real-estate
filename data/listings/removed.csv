@@ -11124,3 +11124,45 @@ date,source_domain,url,reason
 2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/543906,sold / not available
 2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/3732,sold / not available
 2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/402443,sold / not available
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/e6deccfc-77d4-4d63-be10-33eb497f2b49/thermh-1500-87,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f817e55e-05d2-414e-a025-33158b8880e8/thessalonikh-analhpsh-400-65,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/09e670bb-ee14-44c8-88b9-a7970fae09f6/thessalonikh-katw-toympa-320-22,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/12d7d38b-0f23-401b-b29c-6d8873774d4c/thessalonikh-pylaia-600-57,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1d9f4b26-f6f5-4682-8895-97430328264d/kalamaria-550-95,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2e5f69d3-9e61-42d0-a3e6-db24fa190c2a/neo-rysio-450-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2f2073c0-f0fe-4c10-bf52-144d3d09d3af/thessalonikh-anw-polh-450-55,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/30cd58c1-7f10-49c3-830b-235ddcc16055/thessalonikh-panepisthmia-1000-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/394c61af-3f6b-47ff-beff-9c288b00a1e7/agios-paylos-agios-paylos-280-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/42062660-f593-493e-bf3c-7fbc55224170/thessalonikh-analhpsh-600-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/4a453340-be92-41b5-9964-4b20438c19a4/pylaia-1100-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-14,keyland.gr,https://www.keyland.gr/property/6028,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12311,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/11290,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12218,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12216,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12217,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12214,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12213,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12215,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12219,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12221,http 404
+2026-12-14,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12220,http 404
+2026-12-14,thessaloniki-realestate.gr,https://www.thessaloniki-realestate.gr/property/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%bc%cf%80%cf%8c%cf%84%cf%83%ce%b1%cf%81%ce%b7-1-23062/,http 404
+2026-12-14,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=9087,http 410
+2026-12-14,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=8841,http 410
+2026-12-14,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=9225,http 410
+2026-12-14,greenandgrey.gr,https://www.greenandgrey.gr/property/2947,http 410
+2026-12-14,grekodom.gr,https://www.grekodom.gr/realtyobject/27175-poleitai-xenodoheio-400-m2-stin-kerkura,http 404
+2026-12-14,smarthousegreece.gr,https://www.smarthousegreece.gr/property/1385,http 404
+2026-12-14,papastefanou.gr,https://www.papastefanou.gr/property/4699,http 410
+2026-12-14,progresorealestate.gr,https://www.progresorealestate.gr/property/5401,http 404
+2026-12-14,thesskatoikia.gr,https://www.thesskatoikia.gr/property/1197,http 410
+2026-12-14,thesskatoikia.gr,https://www.thesskatoikia.gr/property/1203,http 404
+2026-12-14,nore.gr,https://nore.gr/property/20764,http 410
+2026-12-14,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12300?language=fr,http 410
+2026-12-14,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12272,http 410
+2026-12-14,veltiston.gr,https://veltiston.gr/property/1492,http 410
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/543713,sold / not available
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/537634,sold / not available
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/514737,sold / not available
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/516376,sold / not available
