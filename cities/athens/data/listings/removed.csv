@@ -8827,3 +8827,55 @@ date,source_domain,url,reason
 2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/362534,sold / not available
 2026-12-14,intercasa.gr,https://intercasa.gr/property/7697,http 404
 2026-12-14,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-605/,sold / not available
+2026-12-14,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/office-for-sale-in-chalandri-athens-id-a6-331,left the sitemap
+2026-12-14,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/57d11cc8-b13e-4038-a64c-ae5b7eb8833b/kallithea-charokopoy-175000-60,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/594b70f5-b757-4f24-b4ec-ef164f88887a/glyfada-pyrnari-500000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/59d6b4ee-0913-4e3c-8cfd-9d951a239e52/glyfada-kentro-550000-98,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/59e0f237-5f68-4904-8183-3a504f8822f6/acharnes-lathea-200000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-14,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5baf099b-9dcb-4b17-831d-465f75d550ed/karellas-karelas-62000-60,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-14,impr.gr,https://www.impr.gr/property/2606,http 410
+2026-12-14,makeadeal.gr,https://makeadeal.gr/properties/bright-100m%c2%b2-apartment-in-the-vibrant-heart-of-kato-patisia-athens/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/bright-100m%c2%b2-apartment-in-the-vibrant-heart-of-ka
+2026-12-14,makeadeal.gr,https://makeadeal.gr/properties/seaview-potential-158m%c2%b2-corner-plot-with-high-buildability-in-neo-ikonio-perama/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/seaview-potential-158m%c2%b2-corner-plot-with-high-bui
+2026-12-14,makeadeal.gr,https://makeadeal.gr/properties/expansive-91000m%c2%b2-agricultural-haven-in-the-heart-of-pelasgia-phthiotis/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/expansive-91000m%c2%b2-agricultural-haven-in-the-heart
+2026-12-14,makeadeal.gr,https://makeadeal.gr/properties/sunlit-elegance-spacious-110m%c2%b2-apartment-with-fireplace-in-polidroso-chalandri/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/sunlit-elegance-spacious-110m%c2%b2-apartment-with-fir
+2026-12-14,makeadeal.gr,https://makeadeal.gr/properties/pikermi-elegance-charming-150m%c2%b2-maisonette-with-modern-amenities-and-scenic-views/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/pikermi-elegance-charming-150m%c2%b2-maisonette-with-m
+2026-12-14,makeadeal.gr,https://makeadeal.gr/properties/prime-development-opportunity-902m%c2%b2-corner-plot-in-paradeisos-marousi/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/prime-development-opportunity-902m%c2%b2-corner-plot-i
+2026-12-14,makeadeal.gr,https://makeadeal.gr/properties/majestic-650m%c2%b2-villa-in-dioni-pikermi-a-blend-of-luxury-space-and-scenic-beauty/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/majestic-650m%c2%b2-villa-in-dioni-pikermi-a-blend-of-
+2026-12-14,makeadeal.gr,https://makeadeal.gr/properties/expand-your-business-horizons-350m%c2%b2-versatile-warehouse-space-in-paradeisos-marousi/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/expand-your-business-horizons-350m%c2%b2-versatile-war
+2026-12-14,rep.gr,https://www.rep.gr/property/11320?language=ru,http 410
+2026-12-14,rep.gr,https://www.rep.gr/print/11320,http 410
+2026-12-14,remax-fb.gr,https://remax-fb.gr/property/6629/Diamerisma-Attiki,http 404
+2026-12-14,metroland.gr,https://metroland.gr/property/548716,http 410
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16536,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16535,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16534,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16533,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16532,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16531,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16529,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16528,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16527,http 404
+2026-12-14,tsrealestate.gr,https://tsrealestate.gr/el/property/16526,http 404
+2026-12-14,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%ba%ce%b7160/,http 404
+2026-12-14,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-papagoy-3062,http 404
+2026-12-14,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-papagoy-3061,http 404
+2026-12-14,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-papagoy-3060,http 404
+2026-12-14,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-papagoy-3059,http 404
+2026-12-14,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-papagoy-2060170,http 404
+2026-12-14,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-papagoy-2060169,http 404
+2026-12-14,irisrealestate.gr,https://irisrealestate.gr/property/%ce%b5%ce%bd%ce%bf%ce%b9%ce%ba%ce%af%ce%b1%cf%83%ce%b7-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-2%ce%ac%cf%81%ce%b9-id-%cf%84-149/,http 404
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/457223,sold / not available
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/492083,sold / not available
+2026-12-14,goldenhome.gr,https://goldenhome.gr/property/view/472548,sold / not available
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-%cf%83%cf%84%ce%bf-%ce%bb%ce%b1%ce%b3%ce%bf%cf%80%cf%8c%ce%b4%ce%bf-%ce%b6%ce%b1%ce%ba%cf%8d%ce%bd%ce%b8%ce%bf%cf%85/1361/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b5%ce%bd%ce%bf%ce%b9%ce%ba%ce%b9%ce%ac%ce%b6%ce%b5%cf%84%ce%b1%ce%b9-%ce%b5%cf%80%ce%b1%ce%b3%ce%b3%ce%b5%ce%bb%ce%bc%ce%b1%cf%84%ce%b9%ce%ba%cf%8c%cf%82-%cf%87%cf%8e%cf%81%ce%bf%cf%82-63-%cf%84/1651/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-1600-%cf%84-%ce%bc-%cf%83%cf%84%ce%bf-%ce%bb%ce%b1%ce%b3%cf%89%cf%80%cf%8c%ce%b4%ce%bf-%ce%b6%ce%b1/1606/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b6%ce%ac%ce%ba%cf%85%ce%bd%ce%b8%ce%bf%cf%82-%ce%b1%ce%b3%ce%b1%ce%bb%ce%ac%cf%82-%cf%80%cf%89%ce%bb%ce%b5%ce%af%cf%84%ce%b1%ce%b9-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-%ce%b5%ce%bd/1476/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b5%ce%bd%ce%bf%ce%b9%ce%ba%ce%b9%ce%ac%ce%b6%ce%b5%cf%84%ce%b1%ce%b9-%ce%b3%cf%89%ce%bd%ce%b9%ce%b1%ce%ba%cf%8c-%ce%ba%ce%b1%cf%84%ce%ac%cf%83%cf%84%ce%b7%ce%bc%ce%b1-113-%cf%84-%ce%bc/1671/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b2%ce%af%ce%bb%ce%b1-120-%cf%84-%ce%bc-%ce%b4%ce%b9%ce%b1%cf%84%ce%af%ce%b8%ce%b5%cf%84%ce%b1%ce%b9-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%cf%83%cf%84%ce%b7-%ce%b6%ce%ac/1056/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-16-%cf%83%cf%84%cf%81%ce%ad%ce%bc%ce%bc%ce%b1%cf%84%ce%b1-%ce%b5%ce%bd%cf%84%cf%8c%cf%82-%ce%bf%ce%b9%ce%ba%ce%b9%cf%83%ce%bc%ce%bf%cf%8d-%ce%ba/1549/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/villa-alcyone-%cf%85%cf%80%ce%b5%cf%81%cf%80%ce%bf%ce%bb%cf%85%cf%84%ce%b5%ce%bb%ce%ae%cf%82-%ce%b2%ce%af%ce%bb%ce%b1-%ce%bc%ce%b5-%cf%80%ce%b1%ce%bd%ce%bf%cf%81%ce%b1%ce%bc%ce%b9%ce%ba%ce%ae-%ce%b8/1505/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-%ce%b5%ce%bd%cf%84%cf%8c%cf%82-%ce%bf%ce%b9%ce%ba%ce%b9%cf%83%ce%bc%ce%bf%cf%8d-%ce%ac%ce%b3%ce%b9%ce%bf%cf%82-%ce%bb%ce%ad%cf%89%ce%bd-%ce%b6/1555/,http 404
+2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%be%ce%b5%ce%bd%ce%bf%ce%b4%ce%bf%cf%87%ce%b5%ce%af%ce%bf-%ce%b4%ce%b9%ce%b1%ce%bc%ce%b5%cf%81%ce%b9%cf%83%ce%bc%ce%ac%cf%84%cf%89%ce%bd-%ce%bb%ce%b1%ce%b3%ce%b1%ce%bd%ce%ac%cf%82-%ce%b6%ce%b1/1464/,http 404
+2026-12-14,connectionrealestate.gr,https://www.connectionrealestate.gr/property/517,http 410
+2026-12-14,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/3971,http 410
