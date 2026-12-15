@@ -11256,3 +11256,42 @@ date,source_domain,url,reason
 2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/415112,sold / not available
 2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/540616,sold / not available
 2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/406445,sold / not available
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/4d372bc6-1d8e-4259-99fa-0b2154c6a75e/palioyri-470000-17000,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/6abb0646-c564-46ba-9944-0d162bc65325/psakoydia-520000-2500,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/6e50e892-d7d9-4346-8d93-717889669d86/palioyri-100000-5099,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/8f22d30d-0fca-4680-9560-1f5300d2e1bf/nikhth-100000-4500,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/bd4839d2-6844-43f7-b9e9-c4e52f673551/pylaia-200000-215,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/d52e8433-2d54-4541-8a1e-4cfd8d5b8f9c/nea-moydania-270000-4250,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/fcc8ef8b-9fb4-4ca2-a65d-e9f5e7e4d025/ydroysa-1560000-260000,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/33c2b72b-b6a3-4a21-914d-550c61b8e41f/stayroypolh-135000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/348f4d0f-cb88-4af5-b1d6-a86144a31a7f/thessalonikh-papafeio-90000-56,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5a528871-5643-42d3-a703-a40eaaa941e9/thessalonikh-40-ekklhsies-75000-25,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/7a37c2ea-d88e-4fbd-8c0e-0d2594a6d459/thessalonikh-ntepw-185000-100,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/94449582-2dfc-45c8-92df-591bb37d8190/thessalonikh-kentro-210000-44,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-15,casanova.com.gr,https://casanova.com.gr/el/property/545183,http 404
+2026-12-15,casanova.com.gr,https://casanova.com.gr/el/property/545148,http 404
+2026-12-15,domisisproperties.gr,https://domisisproperties.gr/property/3126,http 410
+2026-12-15,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14400,http 410
+2026-12-15,monopoly.com.gr,https://monopoly.com.gr/el/property/MC916,http 404
+2026-12-15,bee-one.gr,https://bee-realestate.gr/property?lang=el&id=55177997-1fd3-483f-a4e7-2d4b454252d2,redirects to https://bee-realestate.gr/errorPage
+2026-12-15,bee-one.gr,https://bee-realestate.gr/property?lang=el&id=918fe931-d544-46b3-8106-01b841331506,redirects to https://bee-realestate.gr/errorPage
+2026-12-15,bee-panoramic.gr,https://bee-realestate.gr/property?lang=el&id=918fe931-d544-46b3-8106-01b841331506,redirects to https://bee-realestate.gr/errorPage
+2026-12-15,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12267,http 404
+2026-12-15,g-mas.gr,https://www.g-mas.gr/en/properties/thessaloniki-apartment-1091/,http 404
+2026-12-15,acb.gr,https://plrealestate.gr/property/7331,http 410
+2026-12-15,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=9055,http 410
+2026-12-15,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=9241,http 410
+2026-12-15,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=8905,http 410
+2026-12-15,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=9249,http 410
+2026-12-15,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=9052,http 410
+2026-12-15,thesskatoikia.gr,https://www.thesskatoikia.gr/property/1193,http 410
+2026-12-15,nore.gr,https://nore.gr/property/21553,http 410
+2026-12-15,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12413,http 410
+2026-12-15,citybuild.gr,https://www.citybuild.gr/property/2399,http 410
+2026-12-15,xrimainvestments.gr,https://www.xrimainvestments.gr/property/1557,http 410
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/541204,sold / not available
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/548265,sold / not available
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/548453,sold / not available
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/543700,sold / not available
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/548188,sold / not available
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/503869,sold / not available
