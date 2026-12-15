@@ -8959,3 +8959,30 @@ date,source_domain,url,reason
 2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%b5%ce%be%ce%b1%ce%b9%cf%81%ce%b5%cf%84%ce%b9%ce%ba%cf%8c-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-120-%cf%84%ce%bc-%cf%87%cf%89%cf%81%ce%b9%cf%83%ce%bc%ce%ad%ce%bd%ce%bf-%cf%83/1218/,http 404
 2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%ce%ba%cf%84%ce%ae%cf%81%ce%b9%ce%bf-%ce%b3%cf%81%ce%b1%cf%86%ce%b5%ce%af%cf%89%ce%bd-%cf%83%cf%84%ce%bf%ce%bd-%cf%85%ce%bc%ce%b7%cf%84%cf%84%cf%8c/1117/,http 404
 2026-12-14,leonprimeestates.gr,https://leonprimeestates.gr/property/%cf%84%cf%81%ce%b9%cf%8e%cf%81%ce%bf%cf%86%ce%b7-%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-250-%cf%84-%ce%bc-%cf%81%ce%b1%cf%88%ce%ac%ce%bd%ce%b7-%ce%bf%ce%bb%cf%8d%ce%bc%cf%80%ce%bf%cf%85/1334/,http 404
+2026-12-15,intrum.gr,https://marketplace.intrum.gr/listings/1967,left the servicer marketplace
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/64d6d6d7-9cf3-4c8d-80de-808f6ef42139/athhna-plateia-papadiamanth-450000-128,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/680b52d0-4c40-439f-b4c8-43e539f65183/kallithea-kentro-295000-125,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-15,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/6a924b34-3716-43cb-a4a3-ec7bb3894624/athhna-lofos-lamprakh-200000-79,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-15,makeadeal.gr,https://makeadeal.gr/properties/commercial-store-351-sq-m-in-piraeus-port/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/commercial-store-351-sq-m-in-piraeus-port/
+2026-12-15,makeadeal.gr,https://makeadeal.gr/properties/139-m%c2%b2-penthouse-maisonette-with-sea-views-in-kallipoli-piraeus/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/139-m%c2%b2-penthouse-maisonette-with-sea-views-in-kal
+2026-12-15,makeadeal.gr,https://makeadeal.gr/properties/%ce%b8%ce%b5%cf%83%cf%83%ce%b1%ce%bb%ce%bf%ce%bd%ce%af%ce%ba%ce%b7-%ce%b5%ce%bc%cf%80%ce%bf%cf%81%ce%b9%ce%ba%cf%8c-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-50-500%cf%84%ce%bc/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/%ce%b8%ce%b5%cf%83%cf%83%ce%b1%ce%bb%ce%bf%ce%bd%ce%af
+2026-12-15,rep.gr,https://www.rep.gr/property/12884?language=ru,http 410
+2026-12-15,lionrealestate.gr,https://www.lionrealestate.gr/property/11847,http 410
+2026-12-15,ellika.gr,https://www.ellika.gr/el/katoikia/dytika-proastia/nea-filadelfeia-monokatoikia-287tm-poleitai,redirects to https://www.ellika.gr/el/epikoinonia
+2026-12-15,mellonproperties.gr,https://www.mellonproperties.gr/property/2974,http 410
+2026-12-15,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%ba%ce%b7%cf%86%ce%b9%cf%83%ce%b9%ce%ac-%cf%81%ce%b5%cf%84%ce%b9%cf%81%ce%ad-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%cf%81%ce%ba267/,http 404
+2026-12-15,planethomes.gr,https://www.planethomes.gr/akinito/51316-2/,http 404
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/442230,sold / not available
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/539258,sold / not available
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/503948,sold / not available
+2026-12-15,goldenhome.gr,https://goldenhome.gr/property/view/458662,sold / not available
+2026-12-15,intercasa.gr,https://intercasa.gr/property/7003,http 410
+2026-12-15,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-608/,sold / not available
+2026-12-15,charokopos.gr,https://www.charokopos.gr/property/708,http 410
+2026-12-15,re1.gr,https://www.re1.gr/property/51401/poleitai-triari-ypo-kataskefi-orofodiamerisma-me-parking-efosmos-thessaloniki,http 404
+2026-12-15,re1.gr,https://www.re1.gr/property/69985/ependytiki-efkairia-me-katastima-48-tm-sti-samo-me-gyalines-vitrines,http 404
+2026-12-15,connectionrealestate.gr,https://www.connectionrealestate.gr/property/515,http 410
+2026-12-15,connectionrealestate.gr,https://www.connectionrealestate.gr/property/516,http 410
+2026-12-15,connectionrealestate.gr,https://www.connectionrealestate.gr/property/499,http 410
+2026-12-15,connectionrealestate.gr,https://www.connectionrealestate.gr/property/500,http 410
+2026-12-15,luxliving.gr,https://www.luxliving.gr/property/2332,http 410
