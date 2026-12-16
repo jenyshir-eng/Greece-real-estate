@@ -11453,3 +11453,49 @@ date,source_domain,url,reason
 2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/545053,sold / not available
 2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/543271,sold / not available
 2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/470126,sold / not available
+2026-12-16,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b38b6d64-81e0-4972-b9e0-362fb5093441/thessalonikh-katw-toympa-550-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b80e56c6-71b3-4418-85e0-250e604b8c0c/triandria-1300-110,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/bbae0430-81de-477b-b1cf-c31fd6e47871/thessalonikh-xhrokrhnh-400-20,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/c4266c5d-6006-4931-b3ed-2d08ca4cf67f/thessalonikh-anw-toympa-500-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/cb561163-4551-4c38-8c02-f8f841281692/wraiokastro-650-120,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/e4951c60-ce88-4eb6-9c96-2db090dc26bc/pylaia-900-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/f037083b-3fa1-4fde-83bc-ef71bc09c266/thessalonikh-anw-toympa-520-57,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/f53f51bb-4183-4b18-bd3e-03943017a571/triandria-560-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-16,casanova.com.gr,https://casanova.com.gr/el/property/545155,http 404
+2026-12-16,casanova.com.gr,https://casanova.com.gr/el/property/544818,http 404
+2026-12-16,casanova.com.gr,https://casanova.com.gr/el/property/545095,http 404
+2026-12-16,greekexclusiveproperties.com,https://www.greekexclusiveproperties.com/property/2-bedroom-maisonette-for-rent-glyfada-terpsithea-111-sqm/,redirects to https://www.greekexclusiveproperties.com/property-city/athens/
+2026-12-16,thgr.gr,https://thgr.gr/el/property/25063,http 404
+2026-12-16,thgr.gr,https://thgr.gr/el/property/26267,http 404
+2026-12-16,thgr.gr,https://thgr.gr/el/property/80109,http 404
+2026-12-16,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/112105,http 404
+2026-12-16,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122922,http 404
+2026-12-16,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122833,http 404
+2026-12-16,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122110,http 404
+2026-12-16,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121956,http 404
+2026-12-16,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/119372,http 404
+2026-12-16,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/120958,http 404
+2026-12-16,antoniouhome.gr,https://www.antoniouhome.gr/property/428,http 410
+2026-12-16,diamanti.realestate,https://diamanti.realestate/property/6757,http 410
+2026-12-16,gfrealestate.gr,https://www.gfrealestate.gr/property/993,http 410
+2026-12-16,grekodom.gr,https://www.grekodom.gr/realtyobject/31365-poleitai-epiheirisi-250-m2-stin-kassand,http 404
+2026-12-16,grekodom.gr,https://www.grekodom.gr/realtyobject/36627-poleitai-diamerisma-57-m2-sti-thessalon,http 404
+2026-12-16,greenandgrey.gr,https://www.greenandgrey.gr/property/3300,http 410
+2026-12-16,greenandgrey.gr,https://www.greenandgrey.gr/property/3175,http 410
+2026-12-16,mproperties.gr,https://www.mproperties.gr/property/7981,http 410
+2026-12-16,progresorealestate.gr,https://www.progresorealestate.gr/property/5534,http 410
+2026-12-16,progresorealestate.gr,https://www.progresorealestate.gr/property/5132,http 404
+2026-12-16,realestatepoint.gr,https://index.cy/rent/11884103-3-bedroom-house-for-rent-in-paphos-district/,http 404
+2026-12-16,pro-capital.gr,https://www.pro-capital.gr/property/6658,http 404
+2026-12-16,nore.gr,https://nore.gr/property/21372,http 410
+2026-12-16,xrimainvestments.gr,https://www.xrimainvestments.gr/property/1232,http 410
+2026-12-16,citybuild.gr,https://www.citybuild.gr/property/2315,http 410
+2026-12-16,invista.gr,https://invista.gr/62169/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A3%CF%85%CE%BD%CE%BF%CE%B9%CE%BA%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%9D%CF%8C%CE%BC%CE%BF%CF%85-751,http 404
+2026-12-16,invista.gr,https://invista.gr/62169/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A3%CF%85%CE%BD%CE%BF%CE%B9%CE%BA%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CE%9D%CF%8C%CE%BC%CE%BF%CF%85-751?locale=en_US,http 404
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/544040,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/530106,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/388784,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/544209,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/545672,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/422030,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/547531,sold / not available
