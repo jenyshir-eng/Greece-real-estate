@@ -9206,3 +9206,37 @@ date,source_domain,url,reason
 2026-12-16,re1.gr,https://www.re1.gr/property/60754/poleitai-polytelis-vila-480-tm-me-gymnastirio-kai-polles-aneseis-irakleio,http 404
 2026-12-16,re1.gr,https://www.re1.gr/property/68066/poleitai-grafeio-74tm-athina-dimos-zografou-zografou,http 404
 2026-12-16,re1.gr,https://www.re1.gr/property/68034/poleitai-katastima-120tm-athina-dimos-amarousiou-marousi,http 404
+2026-12-16,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/88183799-17bc-4ec4-991c-f8d443f0a192/maroysi-paradeisos-195000-86,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/88c11c5a-51d9-4b78-aa93-c995ac4af465/peiraias-pasalimani-marina-zeas-489000-280,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/88f7d623-884e-43c3-af9c-0fed57503293/paroikia-2200000-6000,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/89a83e3d-dc00-4f38-ad87-556858da713a/khfisia-nea-khfisia-270000-78,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/8a930a54-28a7-4c43-9f1d-e3962c6e2b5b/hrakleio-prasinos-lofos-210000-63,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/8ad24171-10e1-4b76-a414-e6e3d44a05bb/aigalew-ierapolh-128000-60,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/8bf28347-f6fc-49d3-8d60-7a3fc1dac9a4/maroysi-karpathika-340000-110,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-16,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/8c879a2c-4770-41a5-9f76-6d473813a918/athhna-lofos-lamprakh-185000-64,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-16,attikahome.com,https://attikahome.com/property/1471,http 410
+2026-12-16,ependytiki.gr,https://www.ependytiki.gr/property/27824,http 410
+2026-12-16,ependytiki.gr,https://www.ependytiki.gr/property/27629,http 404
+2026-12-16,leondoradoinvestments.com,https://www.leondoradoinvestments.com/property/1431,http 410
+2026-12-16,lionrealestate.gr,https://www.lionrealestate.gr/property/11239,http 410
+2026-12-16,realestateone.gr,https://realestateone.gr/el/property/1553553,redirects to https://realestateone.gr/el/404
+2026-12-16,realestateone.gr,https://realestateone.gr/el/property/1556870,redirects to https://realestateone.gr/el/404
+2026-12-16,realestateone.gr,https://realestateone.gr/el/property/1554629,redirects to https://realestateone.gr/el/404
+2026-12-16,intercasa.gr,https://intercasa.gr/property/7574,http 404
+2026-12-16,intercasa.gr,https://intercasa.gr/property/3393,http 410
+2026-12-16,intercasa.gr,https://intercasa.gr/property/7373,http 404
+2026-12-16,neon-realestate.gr,https://neon-realestate.gr/property/2736103-diamerisma-pros-enoikiasi-kallithea-100-t-m-e900/,http 404
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/547068,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/547066,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/547067,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/538834,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/547139,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/544168,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/547185,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/434600,sold / not available
+2026-12-16,goldenhome.gr,https://goldenhome.gr/property/view/543604,sold / not available
+2026-12-16,hellenicgrounds.gr,https://hellenicgrounds.gr/property/penthouse-apartment-with-large-terrace-in-varkiza/1619/,http 404
+2026-12-16,re1.gr,https://www.re1.gr/property/68066/zografou-grafeio-74-tm-me-3-xorous-kai-goniaki-thesi,http 404
+2026-12-16,re1.gr,https://www.re1.gr/property/68034/eniaios-xoros-120tm-sto-kentro-tou-amarousiou-idaniko-gia-eboriki-xrisi,http 404
+2026-12-16,re1.gr,https://www.re1.gr/property/68456/poleitai-aytoteles-ktirio-910tm-athina-dimos-agias-paraskefis,http 404
+2026-12-16,luxliving.gr,https://www.luxliving.gr/property/2292,http 404
