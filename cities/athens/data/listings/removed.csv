@@ -9343,3 +9343,31 @@ date,source_domain,url,reason
 2026-12-17,re1.gr,https://www.re1.gr/property/61984/poleitai-isogeios-epaggelmatikos-xoros-108-tm-stin-isyxi-geitonia-keramidaki,http 404
 2026-12-17,re1.gr,https://www.re1.gr/property/61982/poleitai-isogeio-katastima-180-tm-me-ayli-sti-lexaio-korinthias,http 404
 2026-12-17,re1.gr,https://www.re1.gr/property/68692/epaggelmatikos-xoros-36-tm-ston-xolargo-idanikos-gia-ependysi,http 404
+2026-12-17,intrum.gr,https://marketplace.intrum.gr/listings/925,left the servicer marketplace
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/9af252cc-597d-4acc-9c21-9ee52dce271b/acharnes-lathea-180000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/9c3a0470-b518-40ca-8625-7a3d8ab40ab4/glyfada-anw-glyfada-806806-129,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/9d713ca6-a4c9-4d39-bff5-131b9a865a87/athhna-erythros-235000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/9eae5ff3-7d6a-4517-8cb2-b80a42938589/hrakleio-tria-asteria-195000-105,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,ependytiki.gr,https://www.ependytiki.gr/property/27383,http 410
+2026-12-17,ependytiki.gr,https://www.ependytiki.gr/property/27990,http 410
+2026-12-17,attikahome.com,https://attikahome.com/print/1474,http 410
+2026-12-17,attikahome.com,https://attikahome.com/print/1471,http 410
+2026-12-17,makeadeal.gr,https://makeadeal.gr/properties/paleo-psychiko-295m%c2%b2-renovated-neoclassical-detached-house-with-garden/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/paleo-psychiko-295m%c2%b2-renovated-neoclassical-detac
+2026-12-17,makeadeal.gr,https://makeadeal.gr/properties/luxury-renovated-apartment-140m%c2%b2-rigillis-kolonaki/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/luxury-renovated-apartment-140m%c2%b2-rigillis-kolonak
+2026-12-17,makeadeal.gr,https://makeadeal.gr/el/properties/%cf%80%ce%bf%ce%bb%cf%85%cf%84%ce%b5%ce%bb%ce%ad%cf%82-%ce%b1%ce%bd%ce%b1%ce%ba%ce%b1%ce%b9%ce%bd%ce%b9%cf%83%ce%bc%ce%ad%ce%bd%ce%bf-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-140/,redirects to https://makeadeal.gr/server-security-challenge?return=/el/properties/%cf%80%ce%bf%ce%bb%cf%85%cf%84%ce%b5%ce%bb%ce%ad%cf
+2026-12-17,makeadeal.gr,https://makeadeal.gr/properties/premier-commercial-hub-6392m%c2%b2-high-visibility-corner-building-in-nea-filothei-marousi/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/premier-commercial-hub-6392m%c2%b2-high-visibility-cor
+2026-12-17,makeadeal.gr,https://makeadeal.gr/el/properties/%cf%80%ce%ac%cf%84%cf%81%ce%b1-%ce%ba%ce%ad%ce%bd%cf%84%cf%81%ce%bf-140%cf%84%ce%bc-%ce%b3%cf%89%ce%bd%ce%b9%ce%b1%ce%ba%cf%8c-%ce%ba%ce%b1%cf%84%ce%ac%cf%83%cf%84%ce%b7%ce%bc%ce%b1-%cf%80%cf%81%ce%bf/,redirects to https://makeadeal.gr/server-security-challenge?return=/el/properties/%cf%80%ce%ac%cf%84%cf%81%ce%b1-%ce%ba%ce%ad%ce%bd%c
+2026-12-17,makeadeal.gr,https://makeadeal.gr/properties/patra-corner-shop-for-lease-140m%c2%b2/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/patra-corner-shop-for-lease-140m%c2%b2/
+2026-12-17,makeadeal.gr,https://makeadeal.gr/el/properties/%ce%bc%ce%b5%ce%b3%ce%ac%ce%bb%ce%bf-%cf%80%ce%b1%cf%81%ce%b1%ce%b8%ce%b1%ce%bb%ce%ac%cf%83%cf%83%ce%b9%ce%bf-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-30-000%cf%84%ce%bc-%cf%83%cf%84%ce%bf/,redirects to https://makeadeal.gr/server-security-challenge?return=/el/properties/%ce%bc%ce%b5%ce%b3%ce%ac%ce%bb%ce%bf-%cf%80%ce%b1%c
+2026-12-17,makeadeal.gr,https://makeadeal.gr/properties/expansive-30000m%c2%b2-coastal-plot-in-pisolimnionas-andros-with-development-potential/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/expansive-30000m%c2%b2-coastal-plot-in-pisolimnionas-a
+2026-12-17,makeadeal.gr,https://makeadeal.gr/properties/piraeus-port-office-127m%c2%b2/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/piraeus-port-office-127m%c2%b2/
+2026-12-17,makeadeal.gr,https://makeadeal.gr/el/properties/%ce%b3%cf%81%ce%b1%cf%86%ce%b5%ce%af%ce%bf-127m%c2%b2-%cf%83%cf%84%ce%bf-%ce%bb%ce%b9%ce%bc%ce%ac%ce%bd%ce%b9-%cf%84%ce%bf%cf%85-%cf%80%ce%b5%ce%b9%cf%81%ce%b1%ce%b9%ce%ac/,redirects to https://makeadeal.gr/server-security-challenge?return=/el/properties/%ce%b3%cf%81%ce%b1%cf%86%ce%b5%ce%af%ce%bf-127m%c2%
+2026-12-17,lionrealestate.gr,https://www.lionrealestate.gr/property/11926,http 410
+2026-12-17,grecahouse.com,https://grecahouse.com/el/properties/108572-diamerisma-exarcheia-neapoli-exarcheia-43sqm,http 404
+2026-12-17,re1.gr,https://www.re1.gr/property/69678/monokatoikia-198-tm-se-isyxi-topothesia-sti-malesina-ependytiki-efkairia,http 404
+2026-12-17,re1.gr,https://www.re1.gr/property/62338/poleitai-epaggelmatikos-xoros-180-tm-stin-patra-etoimos-pros-xrisi,http 404
+2026-12-17,re1.gr,https://www.re1.gr/property/54258/anakalypste-tin-paradosiaki-mezoneta-95-tm-sti-milato-pros-polisi,http 404
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/432156,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/530289,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/545881,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/482258,sold / not available
