@@ -9305,3 +9305,41 @@ date,source_domain,url,reason
 2026-12-17,grekodom.com,https://www.grekodom.com/realtyobject/31957-for-sale-flat-75-m2-in-limassol,http 404
 2026-12-17,grekodom.com,https://www.grekodom.com/realtyobject/31958-for-sale-flat-70-m2-in-limassol,http 404
 2026-12-17,connectionrealestate.gr,https://www.connectionrealestate.gr/property/527,http 410
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/9450628b-4861-4688-9540-810e5161c8a7/khfisia-nea-khfisia-440000-147,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/94ea2a94-0f26-40df-a965-e670a0f9dff3/peiraias-eyaggelistria-98000-53,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/955bd9c3-2bd0-44eb-be79-fa190fe42be2/korydallos-plateia-eleytherias-165000-97,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/962ef3d1-3074-4d40-947c-0d502a1c61d4/athhna-kypselh-170000-121,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/97c52816-49d2-4bf7-be90-313a887341af/maroysi-alsos-kthmatos-syggroy-360000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-17,theakos.gr,https://www.theakos.eu/property/866,http 410
+2026-12-17,brokerhouse.gr,https://www.brokerhouse.gr/property/7662,http 410
+2026-12-17,attikahome.com,https://attikahome.com/property/1466,http 410
+2026-12-17,magnaestate.gr,https://www.magnaestate.gr/property/2191,sold / not available
+2026-12-17,magnaestate.gr,https://www.magnaestate.gr/property/2185,sold / not available
+2026-12-17,infinityproperty.gr,https://www.infinityproperty.gr/property/for-rent-industrial-industrial-space-athens-east-koropi-10000m%c2%b2-e65000/6131/,http 404
+2026-12-17,theprosperty.com,https://theprosperty.com/listings/21596/,http 404
+2026-12-17,tsrealestate.gr,https://tsrealestate.gr/el/property/16605,http 404
+2026-12-17,tsrealestate.gr,https://tsrealestate.gr/el/property/16601,http 404
+2026-12-17,tsrealestate.gr,https://tsrealestate.gr/el/property/16557,http 404
+2026-12-17,tsrealestate.gr,https://tsrealestate.gr/el/property/16565,http 404
+2026-12-17,tsrealestate.gr,https://tsrealestate.gr/el/property/16563,http 404
+2026-12-17,tsrealestate.gr,https://tsrealestate.gr/el/property/16338,http 404
+2026-12-17,mellonproperties.gr,https://www.mellonproperties.gr/property/2976,http 410
+2026-12-17,vasilopoulosestates.gr,https://vasilopoulosestates.gr/listing/%ce%bd%ce%b5%cf%8c%ce%b4%ce%bc%ce%b7%cf%84%ce%bf-%ce%b4%ce%b9%ce%b1%ce%bc-%cf%83%cf%84%ce%bf-%cf%80%ce%b1%ce%bb-%cf%86%ce%ac%ce%bb%ce%b7%cf%81%ce%bf-%ce%b4%cf%80%cf%8678/,http 404
+2026-12-17,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2430,http 404
+2026-12-17,planethomes.gr,https://www.planethomes.gr/akinito/45403-2/,http 404
+2026-12-17,planethomes.gr,https://www.planethomes.gr/akinito/51901-2/,http 404
+2026-12-17,grekodom.com,https://www.grekodom.com/realtyobject/10595-for-sale-land-4000-m2-in-kassandra-chal,http 404
+2026-12-17,grekodom.com,https://www.grekodom.com/realtyobject/10593-for-sale-land-1200-m2-in-kassandra-chal,http 404
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/546088,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/543273,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/539261,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/522891,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/484353,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/530503,sold / not available
+2026-12-17,goldenhome.gr,https://goldenhome.gr/property/view/436314,sold / not available
+2026-12-17,re1.gr,https://www.re1.gr/property/68692/katastima-36tm-ston-xolargo-exairetiki-efkairia-ependysis,http 404
+2026-12-17,re1.gr,https://www.re1.gr/property/68028/anakalypste-tin-epixeirisi-640-tm-stin-agia-paraskefi-idaniki-gia-eborika-katastimata,http 404
+2026-12-17,re1.gr,https://www.re1.gr/property/68456/diathesimo-ktirio-910tm-stin-agia-paraskefi-amesi-prosvasi-se-metro,http 404
+2026-12-17,re1.gr,https://www.re1.gr/property/61984/poleitai-isogeios-epaggelmatikos-xoros-108-tm-stin-isyxi-geitonia-keramidaki,http 404
+2026-12-17,re1.gr,https://www.re1.gr/property/61982/poleitai-isogeio-katastima-180-tm-me-ayli-sti-lexaio-korinthias,http 404
+2026-12-17,re1.gr,https://www.re1.gr/property/68692/epaggelmatikos-xoros-36-tm-ston-xolargo-idanikos-gia-ependysi,http 404
