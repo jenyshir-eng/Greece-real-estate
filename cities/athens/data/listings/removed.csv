@@ -9462,3 +9462,43 @@ date,source_domain,url,reason
 2026-12-18,projecthomerealestate.gr,https://www.projecthomerealestate.gr/property/24196,http 410
 2026-12-18,re1.gr,https://www.re1.gr/property/68028/poleitai-katastima-640tm-athina-dimos-athinaion-patisia,http 404
 2026-12-18,re1.gr,https://www.re1.gr/property/63163/poleitai-monokatoikia-77-tm-ston-efosmo-idaniki-gia-oikogeneies,http 404
+2026-12-18,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/seaview-apartment-in-athens-for-sale-id-a4-9595,left the sitemap
+2026-12-18,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/two-bedroom-apartment-in-glyfada-for-sale-id-a4-12249-2,left the sitemap
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/acedd80d-5b11-49be-849d-dfedd92250b2/athhna-koyntoyriwtika-240000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ad0af6d0-41ac-4532-84cf-d4833990e002/vyrwnas-192000-58,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ae1c7c61-b502-42f8-ab0e-1cf7c1cfd54c/athhna-panathhnaiko-stadio-167000-53,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/aebbc08c-e7ac-4c4c-a7a7-0ce5ce41c046/voyla-anw-voyla-950000-127,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b15041a9-ccd5-47c3-9e46-a9f82733a297/keratea-550000-260,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b191a02d-d402-4a07-912e-49986e2d2c36/glyfada-anw-glyfada-155000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,goulasmesitis.gr,https://goulasmesitis.gr/property/341,http 410
+2026-12-18,lionrealestate.gr,https://www.lionrealestate.gr/property/12257,http 404
+2026-12-18,lionrealestate.gr,https://www.lionrealestate.gr/property/12019,http 410
+2026-12-18,lionrealestate.gr,https://www.lionrealestate.gr/property/12023,http 410
+2026-12-18,metroland.gr,https://metroland.gr/property/548667,http 410
+2026-12-18,metroland.gr,https://metroland.gr/property/548521,http 410
+2026-12-18,theprosperty.com,https://theprosperty.com/listings/21710/,http 404
+2026-12-18,tsrealestate.gr,https://tsrealestate.gr/el/property/16616,http 404
+2026-12-18,tsrealestate.gr,https://tsrealestate.gr/el/property/16671,http 404
+2026-12-18,tsrealestate.gr,https://tsrealestate.gr/el/property/16670,http 404
+2026-12-18,tsrealestate.gr,https://tsrealestate.gr/el/property/16669,http 404
+2026-12-18,tsrealestate.gr,https://tsrealestate.gr/el/property/16583,http 404
+2026-12-18,tsrealestate.gr,https://tsrealestate.gr/el/property/16576,http 404
+2026-12-18,tsrealestate.gr,https://tsrealestate.gr/el/property/16578,http 404
+2026-12-18,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19324,http 410
+2026-12-18,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19323,http 410
+2026-12-18,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19321,http 410
+2026-12-18,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19325,http 410
+2026-12-18,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19318,http 410
+2026-12-18,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19317,http 410
+2026-12-18,intercasa.gr,https://intercasa.gr/property/5412,http 410
+2026-12-18,intercasa.gr,https://intercasa.gr/property/7736,http 410
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/443260,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/541279,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/547805,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/547594,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/474769,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/537363,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/518253,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/545353,sold / not available
+2026-12-18,re1.gr,https://www.re1.gr/property/69538/foteini-monokatoikia-198tm-se-oikopedo-1000tm-stin-malesina,http 404
+2026-12-18,re1.gr,https://www.re1.gr/property/69563/diamerisma-70-tm-me-1-ypnodomatio-sto-neo-psyxiko-idaniko-gia-ependysi,http 404
