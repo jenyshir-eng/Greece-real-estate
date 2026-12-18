@@ -11740,3 +11740,49 @@ date,source_domain,url,reason
 2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/530289,sold / not available
 2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/545881,sold / not available
 2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/390970,sold / not available
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/f51a1ced-650f-4fb9-b470-73412d43daf9/kassandreia-140000-3200,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/00030fb9-468c-4df6-8839-f9ea9af12a11/kalamaria-145000-38,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/03e1a9c8-c901-4c29-b765-74efc7969bcb/thessalonikh-charilaoy-115000-40,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/0525bc4a-7388-4371-abfa-b92a6c99830e/thessalonikh-analhpsh-175000-55,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/08baece0-7b08-4c6b-9bef-c6e64ff91d4f/thessalonikh-40-ekklhsies-235000-92,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/0ab7bec9-0f30-425d-b465-acc37d8e76e3/thessalonikh-kentro-98000-48,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/0b26d0b8-5cfe-4a92-9ff0-1a401357569f/thessalonikh-analhpsh-175000-71,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/0c10cbe5-aa44-4feb-b7f7-8183f1d43128/epanomi-140000-126,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-18,hometarget.gr,https://hometarget.gr/el/property/4204,http 404
+2026-12-18,aarealestate.gr,https://www.aarealestate.gr/property/310,http 410
+2026-12-18,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14451,http 410
+2026-12-18,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14440,http 410
+2026-12-18,theprosperty.com,https://theprosperty.com/listings/21710/,http 404
+2026-12-18,makler.gr,https://makler.gr/en/property/oikopedo-pros-polisi-315-t-m/,http 404
+2026-12-18,monopoly.com.gr,https://monopoly.com.gr/el/property/88334,http 404
+2026-12-18,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122437,http 404
+2026-12-18,agarealestate.gr,https://www.agarealestate.gr/property/2817,http 410
+2026-12-18,agarealestate.gr,https://www.agarealestate.gr/property/2816,http 410
+2026-12-18,aki-nito.gr,https://aki-nito.gr/el/property/3102,http 404
+2026-12-18,akinita-kosmidis.gr,https://www.akinita-kosmidis.gr/property/709,http 404
+2026-12-18,hellenic-home.gr,https://www.hellenic-home.gr/property.php?id=9045,http 410
+2026-12-18,liberty.com.gr,https://liberty.com.gr/property/3512,http 410
+2026-12-18,liberty.com.gr,https://liberty.com.gr/property/3513,http 410
+2026-12-18,eightrealestate.gr,https://www.eightrealestate.gr/property/3181,http 404
+2026-12-18,smarthousegreece.gr,https://www.smarthousegreece.gr/property/1117,http 404
+2026-12-18,realestatepoint.gr,https://index.cy/rent/12864278-2-bedroom-apartment-for-rent-in-limassol-district/,http 404
+2026-12-18,onasishome.com,https://www.onasishome.com/property/977,http 404
+2026-12-18,onasishome.com,https://www.onasishome.com/property/978,http 404
+2026-12-18,onasishome.com,https://www.onasishome.com/property/979,http 404
+2026-12-18,gougleri.eu,https://gougleri.eu/property/713,http 410
+2026-12-18,nore.gr,https://nore.gr/property/21589,http 410
+2026-12-18,nore.gr,https://nore.gr/property/20938,http 410
+2026-12-18,thehacienda.gr,https://www.thehacienda.gr/property/7552,http 410
+2026-12-18,oikein.gr,https://www.oikein.gr/property/5574,http 410
+2026-12-18,bitsimis-real-homes.gr,https://www.bitsimis-real-homes.gr/property/3049,http 410
+2026-12-18,veltiston.gr,https://veltiston.gr/property/1586,http 404
+2026-12-18,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/4806,http 404
+2026-12-18,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/5268,http 404
+2026-12-18,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/3922,http 404
+2026-12-18,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/6850,http 404
+2026-12-18,citybuild.gr,https://www.citybuild.gr/property/2410,http 410
+2026-12-18,citybuild.gr,https://www.citybuild.gr/property/2383,http 410
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/532605,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/454497,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/547333,sold / not available
+2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/282557,sold / not available
