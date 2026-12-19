@@ -1,5 +1,6 @@
 https://aenaossarealty.gr/property/3300	100000
 https://aki-nito.gr/el/property/4311	85000
+https://aki-nito.gr/el/property/4701	60000
 https://aki-nito.gr/el/property/4898	70000
 https://aki-nito.gr/el/property/4950	70000
 https://aki-nito.gr/el/property/4951	70000
@@ -83,6 +84,7 @@ https://nore.gr/property/20925	87000
 https://nore.gr/property/21336	70000
 https://politia.gr/el/property/10433	90000
 https://rethess.com/property/976	92000
+https://rethess.com/property/995	95000
 https://rewize.com/akinito/3013	90000
 https://rewize.com/akinito/5015	95000
 https://rewize.com/akinito/5518	168000

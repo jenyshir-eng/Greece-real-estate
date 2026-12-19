@@ -11867,3 +11867,46 @@ date,source_domain,url,reason
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/533536,sold / not available
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/539712,sold / not available
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/542233,sold / not available
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/68ab3aa1-ffd7-4b43-b5b9-821e4eae1058/thessalonikh-papafeio-77000-35,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/74a3c035-0dcf-47bf-bc25-75e9fc6ce8ee/thessalonikh-analhpsh-150000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/7f5a14da-f023-499f-b02d-3c2d02e47fb2/kallithea-sivitanideios-265000-60,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,hometarget.gr,https://hometarget.gr/el/property/4030,http 404
+2026-12-19,maddrealestate.gr,https://www.maddrealestate.gr/property/1123,http 410
+2026-12-19,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121272,http 404
+2026-12-19,agarealestate.gr,https://www.agarealestate.gr/property/2781,http 410
+2026-12-19,agarealestate.gr,https://www.agarealestate.gr/property/2724,http 410
+2026-12-19,eliteps.gr,https://eliteps.gr/el/property/12469,http 404
+2026-12-19,eliteps.gr,https://eliteps.gr/sq/property/12469,http 404
+2026-12-19,eliteps.gr,https://eliteps.gr/el/property/10201,http 404
+2026-12-19,eliteps.gr,https://eliteps.gr/sq/property/10201,http 404
+2026-12-19,antoniouhome.gr,https://www.antoniouhome.gr/property/433,http 410
+2026-12-19,casa-dk.gr,https://www.casa-dk.gr/property/722/Apothiki-Thessaloniki%20kentro?language=en,http 410
+2026-12-19,casa-dk.gr,https://www.casa-dk.gr/property/722/Apothiki-Thessaloniki%20kentro?language=de,http 410
+2026-12-19,casa-dk.gr,https://www.casa-dk.gr/property/722/Apothiki-Thessaloniki%20kentro?language=se,http 410
+2026-12-19,casa-dk.gr,https://www.casa-dk.gr/property/722/Apothiki-Thessaloniki%20kentro?language=bg,http 410
+2026-12-19,casa-dk.gr,https://www.casa-dk.gr/property/722/Apothiki-Thessaloniki%20kentro?language=ru,http 410
+2026-12-19,casa-dk.gr,https://www.casa-dk.gr/print/722,http 410
+2026-12-19,georgakos.com,https://www.georgakos.com/property/38454,http 404
+2026-12-19,georgakos.com,https://www.georgakos.com/property/41185,http 410
+2026-12-19,thehacienda.gr,https://www.thehacienda.gr/property/7724,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/property/1589?language=fr,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/property/1589?language=de,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/property/1589?language=se,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/property/1589?language=bg,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/property/1589?language=ru,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/print/1589,http 410
+2026-12-19,rethess.com,https://rethess.com/property/969,http 410
+2026-12-19,invista.gr,https://invista.gr/62191/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9C%CF%80%CF%8C%CF%84%CF%83%CE%B1%CF%81%CE%B7,http 404
+2026-12-19,invista.gr,https://invista.gr/62191/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9C%CF%80%CF%8C%CF%84%CF%83%CE%B1%CF%81%CE%B7?locale=en_US,http 404
+2026-12-19,invista.gr,https://invista.gr/61631/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A3%CF%84%CF%81%CE%B5%CE%BC%CF%80%CE%B5%CE%BD%CE%B9%CF%8E%CF%84%CE%B7,http 404
+2026-12-19,invista.gr,https://invista.gr/61631/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A3%CF%84%CF%81%CE%B5%CE%BC%CF%80%CE%B5%CE%BD%CE%B9%CF%8E%CF%84%CE%B7?locale=en_US,http 404
+2026-12-19,invista.gr,https://invista.gr/59832/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9C%CF%80%CF%8C%CF%84%CF%83%CE%B1%CF%81%CE%B7,http 404
+2026-12-19,invista.gr,https://invista.gr/59832/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9C%CF%80%CF%8C%CF%84%CF%83%CE%B1%CF%81%CE%B7?locale=en_US,http 404
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/536937,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/443260,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/539261,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/503948,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/515568,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/546379,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/420258,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/490701,sold / not available
