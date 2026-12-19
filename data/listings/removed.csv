@@ -11824,3 +11824,46 @@ date,source_domain,url,reason
 2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/540725,sold / not available
 2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/521128,sold / not available
 2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/525494,sold / not available
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/31a279ac-1308-4323-b0b6-eb98159d9c33/thessalonikh-panepisthmia-108000-28,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3d075e0c-1a74-4fa7-b4da-9c2d495bd321/thessaloniki-agia-triada-270000-125,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/597eccc1-a551-4089-991e-98a5f8f1cc82/thermh-1150000-450,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,angelou-realestate.gr,https://www.angelou-realestate.gr/single-property-page.php?id=850&sr=1,redirects to https://www.angelou-realestate.gr/noresults.php?id=
+2026-12-19,eliteps.gr,https://eliteps.gr/el/property/12255,http 404
+2026-12-19,eliteps.gr,https://eliteps.gr/sq/property/12255,http 404
+2026-12-19,elgrekorealestate.com,https://www.elgrekorealestate.com/gr/property/show/2740446/,http 404
+2026-12-19,theprosperty.com,https://theprosperty.com/listings/21436/,http 404
+2026-12-19,agarealestate.gr,https://www.agarealestate.gr/property/2785,http 410
+2026-12-19,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121731,http 404
+2026-12-19,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121625,http 404
+2026-12-19,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121598,http 404
+2026-12-19,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121472,http 404
+2026-12-19,casa-dk.gr,https://www.casa-dk.gr/property/722/Apothiki-Thessaloniki%20kentro?language=gr,http 410
+2026-12-19,delta-akinita.gr,https://www.delta-akinita.gr/property/645,http 404
+2026-12-19,grekostarproperties.com,https://www.grekostarproperties.com/property/356,http 410
+2026-12-19,rewize.com,https://rewize.com/akinito/4683,sold / not available
+2026-12-19,rewize.com,https://rewize.com/akinito/8219,sold / not available
+2026-12-19,eightrealestate.gr,https://www.eightrealestate.gr/property/3938,http 404
+2026-12-19,eightrealestate.gr,https://www.eightrealestate.gr/property/3340,http 404
+2026-12-19,mproperties.gr,https://www.mproperties.gr/property/7937,http 410
+2026-12-19,panorama.estate,https://www.panorama.estate/property/1070,http 410
+2026-12-19,progresorealestate.gr,https://www.progresorealestate.gr/property/1617,http 404
+2026-12-19,mesitikodimou.gr,https://www.mesitikodimou.gr/property/452,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/property/1589,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/property/1589?language=gr,http 410
+2026-12-19,veltiston.gr,https://veltiston.gr/property/1589?language=en,http 410
+2026-12-19,bitsimis-real-homes.gr,https://www.bitsimis-real-homes.gr/property/2665,http 410
+2026-12-19,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/4024,http 404
+2026-12-19,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/7404,http 404
+2026-12-19,invista.gr,https://invista.gr/62249/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9A%CE%B1%CF%81%CE%B1%CE%BC%CF%80%CE%BF%CF%85%CF%81%CE%BD%CE%B1%CE%BA%CE%B9,http 404
+2026-12-19,invista.gr,https://invista.gr/62249/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%9A%CE%B1%CF%81%CE%B1%CE%BC%CF%80%CE%BF%CF%85%CF%81%CE%BD%CE%B1%CE%BA%CE%B9?locale=en_US,http 404
+2026-12-19,invista.gr,https://invista.gr/62071/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A6%CE%AC%CE%BB%CE%B7%CF%81%CE%BF,http 404
+2026-12-19,invista.gr,https://invista.gr/62071/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A6%CE%AC%CE%BB%CE%B7%CF%81%CE%BF?locale=en_US,http 404
+2026-12-19,invista.gr,https://invista.gr/62239/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CE%B3%CE%AF%CE%B1-%CE%A4%CF%81%CE%B9%CE%AC%CE%B4%CE%B1,http 404
+2026-12-19,invista.gr,https://invista.gr/62239/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CE%B3%CE%AF%CE%B1-%CE%A4%CF%81%CE%B9%CE%AC%CE%B4%CE%B1?locale=en_US,http 404
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/538834,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/544168,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/547139,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/547185,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/533536,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/539712,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/542233,sold / not available
