@@ -9585,3 +9585,16 @@ date,source_domain,url,reason
 2026-12-19,re1.gr,https://www.re1.gr/property/68584/apothiki-30tm-se-kentriki-topothesia-sto-pagrati-amesi-diathesimotita,http 404
 2026-12-19,re1.gr,https://www.re1.gr/property/68456/ktirio-910-tm-stin-agia-paraskefi-idaniko-gia-eboriki-xrisi,http 404
 2026-12-19,charokopos.gr,https://www.charokopos.gr/property/1565,http 410
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/bd70ff6f-ac34-4084-86b3-2822614e6449/athhna-anw-kypselh-110000-83,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/bdbf2e91-01b4-4e7c-ab34-417ec0018ee2/hrakleio-agia-triada-150000-72,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,attikahome.com,https://attikahome.com/property/1410,http 410
+2026-12-19,theprosperty.com,https://theprosperty.com/listings/21436/,http 404
+2026-12-19,realestateone.gr,https://realestateone.gr/el/property/1557928,redirects to https://realestateone.gr/el/404
+2026-12-19,planethomes.gr,https://www.planethomes.gr/akinito/43532-2/,http 404
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/381870,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/496953,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/521401,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/493352,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/493349,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/515568,sold / not available
+2026-12-19,re1.gr,https://www.re1.gr/property/63193/poleitai-diamerisma-168-tm-sto-kentro-tis-korinthou-me-thea-sti-thalassa,http 404
