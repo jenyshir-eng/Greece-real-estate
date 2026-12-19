@@ -200,6 +200,8 @@ https://aenaossarealty.gr/property/3314
 https://aenaossarealty.gr/property/3315
 https://aenaossarealty.gr/property/3316
 https://aenaossarealty.gr/property/3317
+https://aenaossarealty.gr/property/3319
+https://aenaossarealty.gr/property/3320
 https://aki-nito.gr/el/property/2575
 https://aki-nito.gr/el/property/3059
 https://aki-nito.gr/el/property/3099
@@ -5117,6 +5119,7 @@ https://eliteps.gr/sq/property/12497
 https://eliteps.gr/sq/property/12498
 https://eliteps.gr/sq/property/12499
 https://eliteps.gr/sq/property/12502
+https://eliteps.gr/sq/property/12503
 https://eliteps.gr/sq/property/12514
 https://eliteps.gr/sq/property/12517
 https://eliteps.gr/sq/property/12526
@@ -6594,6 +6597,7 @@ https://goldenhome.gr/property/view/322323
 https://goldenhome.gr/property/view/322642
 https://goldenhome.gr/property/view/322815
 https://goldenhome.gr/property/view/322848
+https://goldenhome.gr/property/view/322973
 https://goldenhome.gr/property/view/323020
 https://goldenhome.gr/property/view/32328
 https://goldenhome.gr/property/view/323300
@@ -7024,6 +7028,7 @@ https://goldenhome.gr/property/view/383860
 https://goldenhome.gr/property/view/383875
 https://goldenhome.gr/property/view/383939
 https://goldenhome.gr/property/view/384253
+https://goldenhome.gr/property/view/384343
 https://goldenhome.gr/property/view/384374
 https://goldenhome.gr/property/view/384422
 https://goldenhome.gr/property/view/384436
@@ -7931,6 +7936,11 @@ https://goldenhome.gr/property/view/446338
 https://goldenhome.gr/property/view/446390
 https://goldenhome.gr/property/view/446405
 https://goldenhome.gr/property/view/446432
+https://goldenhome.gr/property/view/44668
+https://goldenhome.gr/property/view/44669
+https://goldenhome.gr/property/view/44671
+https://goldenhome.gr/property/view/44673
+https://goldenhome.gr/property/view/44674
 https://goldenhome.gr/property/view/446848
 https://goldenhome.gr/property/view/446851
 https://goldenhome.gr/property/view/446952
@@ -8769,6 +8779,7 @@ https://goldenhome.gr/property/view/481914
 https://goldenhome.gr/property/view/481920
 https://goldenhome.gr/property/view/481928
 https://goldenhome.gr/property/view/481943
+https://goldenhome.gr/property/view/481952
 https://goldenhome.gr/property/view/482037
 https://goldenhome.gr/property/view/482056
 https://goldenhome.gr/property/view/482062
@@ -8901,6 +8912,7 @@ https://goldenhome.gr/property/view/486952
 https://goldenhome.gr/property/view/486980
 https://goldenhome.gr/property/view/487033
 https://goldenhome.gr/property/view/487062
+https://goldenhome.gr/property/view/487172
 https://goldenhome.gr/property/view/487193
 https://goldenhome.gr/property/view/487241
 https://goldenhome.gr/property/view/487252
@@ -9272,6 +9284,7 @@ https://goldenhome.gr/property/view/497928
 https://goldenhome.gr/property/view/497979
 https://goldenhome.gr/property/view/498008
 https://goldenhome.gr/property/view/498076
+https://goldenhome.gr/property/view/498091
 https://goldenhome.gr/property/view/498094
 https://goldenhome.gr/property/view/498125
 https://goldenhome.gr/property/view/498144
@@ -12892,6 +12905,7 @@ https://goldenhome.gr/property/view/540988
 https://goldenhome.gr/property/view/540990
 https://goldenhome.gr/property/view/540993
 https://goldenhome.gr/property/view/540994
+https://goldenhome.gr/property/view/540995
 https://goldenhome.gr/property/view/540996
 https://goldenhome.gr/property/view/541001
 https://goldenhome.gr/property/view/541002
@@ -15229,6 +15243,7 @@ https://goldenhome.gr/property/view/548203
 https://goldenhome.gr/property/view/548206
 https://goldenhome.gr/property/view/548208
 https://goldenhome.gr/property/view/548214
+https://goldenhome.gr/property/view/548215
 https://goldenhome.gr/property/view/548216
 https://goldenhome.gr/property/view/548217
 https://goldenhome.gr/property/view/548218
@@ -15775,6 +15790,7 @@ https://goldenhome.gr/property/view/550045
 https://goldenhome.gr/property/view/550074
 https://goldenhome.gr/property/view/550087
 https://goldenhome.gr/property/view/550088
+https://goldenhome.gr/property/view/550100
 https://goldenhome.gr/property/view/550116
 https://goldenhome.gr/property/view/550121
 https://goldenhome.gr/property/view/550122
@@ -15900,6 +15916,7 @@ https://goldenhome.gr/property/view/86908
 https://goldenhome.gr/property/view/87422
 https://goldenhome.gr/property/view/8746
 https://goldenhome.gr/property/view/87479
+https://goldenhome.gr/property/view/88240
 https://goldenhome.gr/property/view/88660
 https://goldenhome.gr/property/view/89704
 https://goldenhome.gr/property/view/89927
@@ -17161,6 +17178,7 @@ https://index.cy/el/sale/10137885-3-bedroom-apartment-for-sale-in-germasogeia-li
 https://index.cy/el/sale/10163697-3-bedroom-apartment-for-sale-in-paphos-universal/
 https://index.cy/el/sale/10213256-2-bedroom-apartment-for-sale-in-larnaca-agios-nikolaos/
 https://index.cy/el/sale/10213471-1-bedroom-apartment-for-sale-in-larnaca/
+https://index.cy/el/sale/10213649-1-bedroom-apartment-for-sale-in-larnaca/
 https://index.cy/el/sale/10221023-2-bedroom-apartment-for-sale-in-tersefanou-larnaca-district/
 https://index.cy/el/sale/10325245-1-bedroom-apartment-for-sale-in-limassol-omonoia/
 https://index.cy/el/sale/10326028-2-bedroom-apartment-for-sale-in-tombs-of-the-kings-paphos-district/
@@ -17314,6 +17332,7 @@ https://index.cy/el/sale/12351672-4-bedroom-house-for-sale-in-limassol-district/
 https://index.cy/el/sale/12352280-1-bedroom-apartment-for-sale-in-potamos-germasogeias-limassol-district/
 https://index.cy/el/sale/12352312-1-bedroom-apartment-for-sale-in-potamos-germasogeias-limassol-district/
 https://index.cy/el/sale/12352598-1-bedroom-apartment-for-sale-in-livadia-larnakas-larnaca-district/
+https://index.cy/el/sale/12352729-3-bedroom-apartment-for-sale-in-livadia-larnakas-larnaca-district/
 https://index.cy/el/sale/12352743-1-bedroom-apartment-for-sale-in-livadia-larnakas-larnaca-district/
 https://index.cy/el/sale/12353551-3-bedroom-apartment-for-sale-in-limassol-district/
 https://index.cy/el/sale/12353851-2-bedroom-apartment-for-sale-in-paphos-universal/
@@ -17341,6 +17360,7 @@ https://index.cy/el/sale/12366036-2-bedroom-apartment-for-sale-in-limassol-distr
 https://index.cy/el/sale/12366166-3-bedroom-apartment-for-sale-in-agia-marinouda-paphos-district/
 https://index.cy/el/sale/12366179-2-bedroom-apartment-for-sale-in-agia-marinouda-paphos-district/
 https://index.cy/el/sale/12520883-2-bedroom-apartment-for-sale-in-germasogeia-limassol-district/
+https://index.cy/el/sale/12520900-1-bedroom-apartment-for-sale-in-germasogeia-limassol-district/
 https://index.cy/el/sale/12523574-2-bedroom-apartment-for-sale-in-paphos-agios-pavlos/
 https://index.cy/el/sale/12523597-2-bedroom-apartment-for-sale-in-limassol-neapolis/
 https://index.cy/el/sale/12534292-2-bedroom-apartment-for-sale-in-agia-marinouda-paphos-district/
@@ -26961,6 +26981,7 @@ https://lamprakirealestate.gr/property/14477
 https://lamprakirealestate.gr/property/14478
 https://lamprakirealestate.gr/property/14479
 https://lamprakirealestate.gr/property/14480
+https://lamprakirealestate.gr/property/14481
 https://lamprakirealestate.gr/property/3459
 https://lamprakirealestate.gr/property/6653
 https://lamprakirealestate.gr/property/6984
@@ -27253,6 +27274,7 @@ https://lrealestate.gr/property.php?id=2202
 https://lrealestate.gr/property.php?id=2203
 https://lrealestate.gr/property.php?id=2204
 https://lrealestate.gr/property.php?id=2205
+https://lrealestate.gr/property.php?id=2206
 https://lrealestate.gr/property.php?id=230
 https://lrealestate.gr/property.php?id=290
 https://lrealestate.gr/property.php?id=318
@@ -34957,6 +34979,7 @@ https://thermaikosrealest.gr/el/property/10041
 https://thermaikosrealest.gr/el/property/10042
 https://thermaikosrealest.gr/el/property/10055
 https://thermaikosrealest.gr/el/property/10139
+https://thermaikosrealest.gr/el/property/10141
 https://thermaikosrealest.gr/el/property/10171
 https://thermaikosrealest.gr/el/property/10219
 https://thermaikosrealest.gr/el/property/10348
@@ -35043,6 +35066,7 @@ https://thermaikosrealest.gr/el/property/11561
 https://thermaikosrealest.gr/el/property/11572
 https://thermaikosrealest.gr/el/property/11574
 https://thermaikosrealest.gr/el/property/11575
+https://thermaikosrealest.gr/el/property/11590
 https://thermaikosrealest.gr/el/property/11626
 https://thermaikosrealest.gr/el/property/11627
 https://thermaikosrealest.gr/el/property/11646
@@ -35122,6 +35146,8 @@ https://thermaikosrealest.gr/el/property/11903
 https://thermaikosrealest.gr/el/property/11905
 https://thermaikosrealest.gr/el/property/11906
 https://thermaikosrealest.gr/el/property/11907
+https://thermaikosrealest.gr/el/property/11909
+https://thermaikosrealest.gr/el/property/11910
 https://thermaikosrealest.gr/el/property/11912
 https://thermaikosrealest.gr/el/property/11913
 https://thermaikosrealest.gr/el/property/11916
@@ -35130,6 +35156,7 @@ https://thermaikosrealest.gr/el/property/11922
 https://thermaikosrealest.gr/el/property/11923
 https://thermaikosrealest.gr/el/property/11927
 https://thermaikosrealest.gr/el/property/11928
+https://thermaikosrealest.gr/el/property/11938
 https://thermaikosrealest.gr/el/property/11958
 https://thermaikosrealest.gr/el/property/11959
 https://thermaikosrealest.gr/el/property/11960
@@ -38817,6 +38844,7 @@ https://www.bitsimis-real-homes.gr/property/3076
 https://www.bitsimis-real-homes.gr/property/3078
 https://www.bitsimis-real-homes.gr/property/3079
 https://www.bitsimis-real-homes.gr/property/3080
+https://www.bitsimis-real-homes.gr/property/3081
 https://www.bitsimis-real-homes.gr/property/695
 https://www.bitsimis-real-homes.gr/property/695?language=en
 https://www.bluestonerealty.gr/el/akinito/15373024
@@ -41937,6 +41965,7 @@ https://www.ellasestate.com/el/property/for-sale-maisonette-120-sq-m-in-elani-ha
 https://www.ellasestate.com/el/property/for-sale-maisonette-135-sq-m-in-elani-halkidiki/
 https://www.ellasestate.com/el/property/for-sale-maisonette-139-sq-m-in-pefkochori-halkidiki/
 https://www.ellasestate.com/el/property/for-sale-maisonette-180-sq-m-in-elia-nikitis-halkidiki/
+https://www.ellasestate.com/el/property/for-sale-maisonette-290-sq-m-in-panorama-thessaloniki/
 https://www.ellasestate.com/el/property/for-sale-maisonette-3-3-k1-109-m%c2%b2-in-kalamaria-thessaloniki/
 https://www.ellasestate.com/el/property/for-sale-maisonette-3-5-k1-157-m%c2%b2-in-kalamaria-thessaloniki/
 https://www.ellasestate.com/el/property/for-sale-maisonette-300-sq-m-in-pylaia/
@@ -53169,6 +53198,7 @@ https://www.hellenic-home.gr/property/9265
 https://www.hellenic-home.gr/property/9266
 https://www.hellenic-home.gr/property/9267
 https://www.hellenic-home.gr/property/9268
+https://www.hellenic-home.gr/property/9269
 https://www.home365gr.gr/el/properties/1090652
 https://www.home365gr.gr/el/properties/1090663
 https://www.home365gr.gr/el/properties/1090733
@@ -53478,6 +53508,7 @@ https://www.houseland-estate.gr/property/6788
 https://www.houseland-estate.gr/property/6790
 https://www.houseland-estate.gr/property/6791
 https://www.houseland-estate.gr/property/6792
+https://www.houseland-estate.gr/property/6793
 https://www.idealproperties.gr/property/1012
 https://www.idealproperties.gr/property/1016
 https://www.idealproperties.gr/property/1092
@@ -58484,6 +58515,7 @@ https://www.oikia-thess.gr/property/1174
 https://www.oikia-thess.gr/property/294
 https://www.oikia-thess.gr/property/329
 https://www.oikia-thess.gr/property/330
+https://www.oikia-thess.gr/property/377
 https://www.oikia-thess.gr/property/434
 https://www.oikia-thess.gr/property/435
 https://www.oikia-thess.gr/property/517
@@ -67123,6 +67155,7 @@ https://www.remaxexcellence.gr/el/properties/2835151
 https://www.residencepro.gr/property/1704306
 https://www.residencepro.gr/property/1896983
 https://www.residencepro.gr/property/2060364
+https://www.residencepro.gr/property/2132622
 https://www.residencepro.gr/property/2132625
 https://www.residencepro.gr/property/2160815
 https://www.residencepro.gr/property/2161789
@@ -67211,6 +67244,7 @@ https://www.residencepro.gr/property/2530195
 https://www.residencepro.gr/property/2530196
 https://www.residencepro.gr/property/2530197
 https://www.residencepro.gr/property/2530198
+https://www.residencepro.gr/property/2530199
 https://www.roman-realestate.com/halkidiki/halkidiki-od-50-000-60-000
 https://www.roman-realestate.com/halkidiki/halkidiki-od-60-000
 https://www.roman-realestate.com/halkidiki/kasandra-100-000-300-000
@@ -67468,7 +67502,13 @@ https://www.smarthousegreece.gr/property/1394
 https://www.smarthousegreece.gr/property/1395
 https://www.smarthousegreece.gr/property/1396
 https://www.smarthousegreece.gr/property/1397
+https://www.smarthousegreece.gr/property/1398
+https://www.smarthousegreece.gr/property/1399
 https://www.smarthousegreece.gr/property/140
+https://www.smarthousegreece.gr/property/1401
+https://www.smarthousegreece.gr/property/1402
+https://www.smarthousegreece.gr/property/1403
+https://www.smarthousegreece.gr/property/254
 https://www.smarthousegreece.gr/property/295
 https://www.smarthousegreece.gr/property/469
 https://www.smarthousegreece.gr/property/478
@@ -79606,6 +79646,7 @@ https://www.thehacienda.gr/property/7715
 https://www.thehacienda.gr/property/7717
 https://www.thehacienda.gr/property/7718
 https://www.thehacienda.gr/property/7720
+https://www.thehacienda.gr/property/7721
 https://www.thehacienda.gr/property/7722
 https://www.thehacienda.gr/property/7724
 https://www.thehacienda.gr/property/7725
@@ -79685,6 +79726,7 @@ https://www.thessaloniki-realestate.gr/en/property/plot-mesimeri-3-3498/
 https://www.thessaloniki-realestate.gr/en/property/plot-nea-mesimvria-3-3132/
 https://www.thessaloniki-realestate.gr/en/property/plot-neapoli-3-4152/
 https://www.thessaloniki-realestate.gr/en/property/plot-oreokastro-3-3531/
+https://www.thessaloniki-realestate.gr/en/property/plot-polichni-3-2681/
 https://www.thessaloniki-realestate.gr/en/property/plot-portaria-3-4167/
 https://www.thessaloniki-realestate.gr/en/property/plot-pylea-3-3383/
 https://www.thessaloniki-realestate.gr/en/property/plot-pylea-3-3726/

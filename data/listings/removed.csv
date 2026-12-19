@@ -11910,3 +11910,35 @@ date,source_domain,url,reason
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/546379,sold / not available
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/420258,sold / not available
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/490701,sold / not available
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b25d948d-ad41-43e7-a338-cae0ea9e4840/neapolh-130000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/bbe62f2c-54c0-4b4e-9230-0ae83f072d4a/thessalonikh-vardarh-145000-52,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,residencepro.gr,https://www.residencepro.gr/property/2530197,http 410
+2026-12-19,residencepro.gr,https://www.residencepro.gr/property/2132625,http 410
+2026-12-19,eliteps.gr,https://eliteps.gr/el/property/12414,http 404
+2026-12-19,eliteps.gr,https://eliteps.gr/sq/property/12414,http 404
+2026-12-19,thermaikosrealest.gr,https://thermaikosrealest.gr/el/property/12114,http 404
+2026-12-19,thessaloniki-realestate.gr,https://www.thessaloniki-realestate.gr/en/property/plot-polichni-3-2681/,http 404
+2026-12-19,mproperties.gr,https://www.mproperties.gr/property/8004,http 404
+2026-12-19,spiti365.gr,https://www.spiti365.gr/property/1735,http 410
+2026-12-19,quantapro.gr,https://www.quantapro.gr/property/2343,http 410
+2026-12-19,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12316,http 410
+2026-12-19,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12317,http 410
+2026-12-19,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12314,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21593,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21594,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21595,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21601,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21602,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21603,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21604,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21605,http 410
+2026-12-19,nore.gr,https://nore.gr/property/21606,http 410
+2026-12-19,stavrosioannidis.com,https://stavrosioannidis.com/en/property/450,redirects to https://stavrosioannidis.com/en/404
+2026-12-19,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/7943,http 410
+2026-12-19,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/5240,http 404
+2026-12-19,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/5241,http 404
+2026-12-19,tzikas-realestate.gr,https://www.tzikas-realestate.gr/property/6871,http 404
+2026-12-19,oikia-thess.gr,https://www.oikia-thess.gr/property/1119,http 410
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/544381,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/536618,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/510900,sold / not available
