@@ -9631,3 +9631,20 @@ date,source_domain,url,reason
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/395418,sold / not available
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/548569,sold / not available
 2026-12-19,vmproperties.gr,https://vmproperties.gr/property/88-3972,http 404
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c49fd830-3b20-40c6-86d2-b216ac2a05a7/athhna-nirvana-190000-110,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c4ba47cc-e85a-4d2e-9506-0b0ec85ea2ea/ekalh-1050000-396,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c4c3bfda-04dd-4852-8015-a18919c021fa/athhna-agios-thwmas-460000-112,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c52b03ae-85f9-4ab8-863a-5e1b6b3b80f4/nea-erythraia-kastri-2500000-650,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c559e817-a25b-4138-b175-b6fa715425d3/vyrwnas-185000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c738735b-5959-4a9c-8052-71d1b95244d1/athhna-plateia-amerikhs-160000-89,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c7876cff-c7a9-4f7b-960f-a63217078c18/glyfada-terpsithea-269150-48,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,ependytiki.gr,https://www.ependytiki.gr/property/27993,http 410
+2026-12-19,lionrealestate.gr,https://www.lionrealestate.gr/property/11940,http 410
+2026-12-19,metroland.gr,https://metroland.gr/property/548562,http 410
+2026-12-19,metroland.gr,https://metroland.gr/property/548757,http 410
+2026-12-19,realestateone.gr,https://realestateone.gr/el/property/1553767,redirects to https://realestateone.gr/el/404
+2026-12-19,in-c.gr,https://www.in-c.gr/akinito/oikopedo-pros-polisi-chalandri-2929,http 404
+2026-12-19,assosproperties.gr,https://www.assosproperties.gr/property/2155,http 410
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/480114,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/545585,sold / not available
+2026-12-19,intercasa.gr,https://intercasa.gr/property/3838,http 410
