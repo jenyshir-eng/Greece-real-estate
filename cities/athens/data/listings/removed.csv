@@ -9540,3 +9540,48 @@ date,source_domain,url,reason
 2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/530106,sold / not available
 2026-12-18,goldenhome.gr,https://goldenhome.gr/property/view/537634,sold / not available
 2026-12-18,re1.gr,https://www.re1.gr/property/69079/agia-galini-akinito-467-tm-se-kentriki-topothesia-idaniko-gia-ependyseis,http 404
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b881ed2c-3dbf-4ad5-b03a-b4d1fc83401f/nikaia-chalkhdona-100000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b8910e4a-a8ac-427a-849b-e528fd3ff56a/thrakomakedones-240000-115,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b8d493ad-1a16-4723-a1b8-a37cbd885497/athhna-nirvana-220000-72,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b924a750-0c10-4533-808f-74fb23b97626/athhna-syntagma-250000-26,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ba1fcc15-a809-4462-8494-4c025704ad8e/aigalew-swthrakh-185000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/bb0f6547-c532-4cf7-99a4-fc618f7ac4ce/paiania-230000-98,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/bc484fc0-fbcd-4297-9d00-3d1e2c2a39b4/athhna-gkyzh-120000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-19,magnaestate.gr,https://www.magnaestate.gr/property/2695,http 410
+2026-12-19,magnaestate.gr,https://www.magnaestate.gr/property/2633,http 404
+2026-12-19,remax-fb.gr,https://remax-fb.gr/property/6628/Diamerisma-Cholargos,http 410
+2026-12-19,makeadeal.gr,https://makeadeal.gr/properties/scenic-seaside-retreat-spacious-219m%c2%b2-maisonette-in-nea-epidavros-with-stunning-sea-views/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/scenic-seaside-retreat-spacious-219m%c2%b2-maisonette-
+2026-12-19,makeadeal.gr,https://makeadeal.gr/properties/300m%c2%b2-under-construction-maisonette-with-pool-in-paleo-psichiko/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/300m%c2%b2-under-construction-maisonette-with-pool-in-
+2026-12-19,makeadeal.gr,https://makeadeal.gr/properties/neoclassical-elegance-305m%c2%b2-corner-apartment-in-prime-kolonaki-location/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/neoclassical-elegance-305m%c2%b2-corner-apartment-in-p
+2026-12-19,makeadeal.gr,https://makeadeal.gr/el/properties/%ce%b3%cf%89%ce%bd%ce%b9%ce%b1%ce%ba%cf%8c-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-305%cf%84%ce%bc-%cf%83%ce%b5-%cf%80%cf%81%ce%bf%ce%bd%ce%bf%ce%bc%ce%b9%ce%b1%ce%ba%ce%ae-%cf%84/,redirects to https://makeadeal.gr/server-security-challenge?return=/el/properties/%ce%b3%cf%89%ce%bd%ce%b9%ce%b1%ce%ba%cf%8c-%ce%b4%c
+2026-12-19,makeadeal.gr,https://makeadeal.gr/properties/strategic-development-opportunity-700m%c2%b2-plot-on-syggrou-avenue-kallithea/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/strategic-development-opportunity-700m%c2%b2-plot-on-s
+2026-12-19,makeadeal.gr,https://makeadeal.gr/properties/267m%c2%b2-sea-view-plot-in-neo-ikonio-perama-with-building-potential/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/267m%c2%b2-sea-view-plot-in-neo-ikonio-perama-with-bui
+2026-12-19,makeadeal.gr,https://makeadeal.gr/properties/serenity-and-views-4195m%c2%b2-buildable-plot-in-syneti-andros-with-captivating-sea-vistas/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/serenity-and-views-4195m%c2%b2-buildable-plot-in-synet
+2026-12-19,makeadeal.gr,https://makeadeal.gr/el/properties/%ce%b5%ce%be%ce%b1%ce%b9%cf%81%ce%b5%cf%84%ce%b9%ce%ba%cf%8c-%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-%cf%83%cf%84%ce%bf-%cf%87%ce%b1%ce%bb%ce%ac%ce%bd%ce%b4%cf%81%ce%b9-4250%cf%84%ce%bc/,redirects to https://makeadeal.gr/server-security-challenge?return=/el/properties/%ce%b5%ce%be%ce%b1%ce%b9%cf%81%ce%b5%cf%84%ce%b9%ce
+2026-12-19,makeadeal.gr,https://makeadeal.gr/properties/240m%c2%b2-plot-with-high-buildability-in-neo-ikonio-perama/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/240m%c2%b2-plot-with-high-buildability-in-neo-ikonio-p
+2026-12-19,makeadeal.gr,https://makeadeal.gr/el/properties/%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-240m%c2%b2-%ce%bc%ce%b5-%cf%85%cf%88%ce%b7%ce%bb%cf%8c-%cf%83%cf%85%ce%bd%cf%84%ce%b5%ce%bb%ce%b5%cf%83%cf%84%ce%ae-%ce%b4%cf%8c%ce%bc%ce%b7%cf%83/,redirects to https://makeadeal.gr/server-security-challenge?return=/el/properties/%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-24
+2026-12-19,tsrealestate.gr,https://tsrealestate.gr/el/property/16607,http 404
+2026-12-19,tsrealestate.gr,https://tsrealestate.gr/el/property/16608,http 404
+2026-12-19,tsrealestate.gr,https://tsrealestate.gr/el/property/16606,http 404
+2026-12-19,tsrealestate.gr,https://tsrealestate.gr/el/property/16356,http 404
+2026-12-19,realestategalakoutis.gr,https://www.realestategalakoutis.gr/property/1187,http 404
+2026-12-19,metroland.gr,https://metroland.gr/property/548654,http 404
+2026-12-19,lionrealestate.gr,https://www.lionrealestate.gr/property/11978,http 410
+2026-12-19,ambassador.estate,https://www.ambassador.estate/property/4265,http 410
+2026-12-19,prestigiarealty.com,https://www.prestigiarealty.com/el/property/exceptional-306-sq-m-duplex-penthouse-with-private-pool-in-glyfada,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/382778,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/543228,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/546730,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/547317,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/516654,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/364496,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/542113,sold / not available
+2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/530239,sold / not available
+2026-12-19,akinitalachanas.gr,https://akinitalachanas.gr/property/4738,http 410
+2026-12-19,projecthomerealestate.gr,https://www.projecthomerealestate.gr/property/22406,http 410
+2026-12-19,neon-realestate.gr,https://neon-realestate.gr/property/2721209-diamerisma-pros-enoikiasi-kallithea-60-t-m-e650/,http 404
+2026-12-19,neon-realestate.gr,https://neon-realestate.gr/property/2721249-diamerisma-pros-enoikiasi-kallithea-60-t-m-e650/,http 404
+2026-12-19,neon-realestate.gr,https://neon-realestate.gr/property/2707888-diamerisma-pros-enoikiasi-gkazi-metaxourgeio-votanikos-70-t-m-e700/,http 404
+2026-12-19,re1.gr,https://www.re1.gr/property/68584/apothiki-30tm-se-kentriki-topothesia-sto-pagrati-amesi-diathesimotita,http 404
+2026-12-19,re1.gr,https://www.re1.gr/property/68456/ktirio-910-tm-stin-agia-paraskefi-idaniko-gia-eboriki-xrisi,http 404
+2026-12-19,charokopos.gr,https://www.charokopos.gr/property/1565,http 410
