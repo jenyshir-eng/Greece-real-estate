@@ -9648,3 +9648,36 @@ date,source_domain,url,reason
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/480114,sold / not available
 2026-12-19,goldenhome.gr,https://goldenhome.gr/property/view/545585,sold / not available
 2026-12-19,intercasa.gr,https://intercasa.gr/property/3838,http 410
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c90b1cca-4701-414b-8c92-629d76fc52ce/paiania-750000-440,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c919ffb2-1c3f-4187-84d4-9ac223599a9f/athhna-agios-pantelehmonas-32000-28,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c91ae8fc-c7d5-4859-8efa-b78b9b29205f/kallithea-charokopoy-174000-95,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c9cca4c8-9f96-4f34-86c2-388135704e49/athhna-anw-kypselh-140000-77,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ca0f14e3-d03f-42f1-855d-4dc047dcf385/alimos-kythhriwn-pani-330000-74,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ca3ab853-bb6e-4fc9-92ff-1d9bc8c900cb/glyfada-anw-glyfada-974545-136,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/cabc7a0d-54ea-4685-8378-52d1540a08f8/acharnes-agios-petros-300000-180,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/cc03f456-1402-4836-bd1d-ca52f5f4fae0/athhna-nirvana-137000-42,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/cc6a78ff-2965-470e-bc74-f73b0a905ab1/khfisia-kefalari-750000-124,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,olympicrealty.gr,https://olympicrealty.gr/property/diamerisma-276/?cakin=3333,http 404
+2026-12-20,makeadeal.gr,https://makeadeal.gr/properties/stamata-sanctuary-sprawling-667m%c2%b2-multi-home-estate-amidst-lush-gardens-in-athens-north/,redirects to https://makeadeal.gr/server-security-challenge?return=/properties/stamata-sanctuary-sprawling-667m%c2%b2-multi-home-esta
+2026-12-20,martinosrealestate.gr,https://www.martinosrealestate.gr/property/339975,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16629,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16626,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16625,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16624,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16622,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16619,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16618,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16630,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16631,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16623,http 404
+2026-12-20,in-c.gr,https://www.in-c.gr/akinito/monokatoikia-pros-polisi-chalandri-1426208,http 404
+2026-12-20,in-c.gr,https://www.in-c.gr/akinito/oikopedo-pros-polisi-chalandri-1426212,http 404
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/546022,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/480173,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/543906,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/539712,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/520993,sold / not available
+2026-12-20,vmproperties.gr,https://vmproperties.gr/property/87-3501,http 404
+2026-12-20,homezyrealestate.gr,https://homezyrealestate.gr/el/akinito/20741235,http 404
+2026-12-20,re1.gr,https://www.re1.gr/property/70862/idaniko-studio-30-tm-pros-polisi-stin-ano-nea-smyrni,http 404
+2026-12-20,luxliving.gr,https://www.luxliving.gr/property/2625,http 404
