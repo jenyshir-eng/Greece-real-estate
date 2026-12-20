@@ -9681,3 +9681,24 @@ date,source_domain,url,reason
 2026-12-20,homezyrealestate.gr,https://homezyrealestate.gr/el/akinito/20741235,http 404
 2026-12-20,re1.gr,https://www.re1.gr/property/70862/idaniko-studio-30-tm-pros-polisi-stin-ano-nea-smyrni,http 404
 2026-12-20,luxliving.gr,https://www.luxliving.gr/property/2625,http 404
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/cd7c9beb-9376-45c3-a78c-6774083b758e/athhna-koykaki-48000-10,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/cdb8ac62-507d-4914-a9cc-d4164dd1a9f6/athhna-ampelokhpoi-169000-86,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/cf61aafe-767f-442d-a1ec-89dea7af6a09/kalyvia-thorikoy-lagonhsi-paralia-300000-160,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/cfabebe1-9b8b-4881-a0a0-1b37d6f021ac/drosia-345000-85,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/d063943b-2dd1-4819-bb53-bdb9974a72e6/chalandri-dhmarcheio-180000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/d1341233-2736-443c-8738-53fd679f86b7/athhna-alepotrypa-58000-62,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/d20b2a3d-f414-4319-801a-cb6cc43cd324/maroysi-psalidi-430000-165,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-20,ependytiki.gr,https://www.ependytiki.gr/property/28077,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16621,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16620,http 404
+2026-12-20,tsrealestate.gr,https://tsrealestate.gr/el/property/16617,http 404
+2026-12-20,metroland.gr,https://metroland.gr/property/548695,http 410
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/544115,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/548565,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/528236,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/548984,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/528197,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/492501,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/547717,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/539705,sold / not available
+2026-12-20,goldenhome.gr,https://goldenhome.gr/property/view/467002,sold / not available
