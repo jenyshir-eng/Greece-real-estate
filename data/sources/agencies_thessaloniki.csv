@@ -414,7 +414,7 @@ GREENPOWER,independent,,,,no_site,,,,,ΔΙΟΓΕΝΟΥΣ 1ΕΥΟΣΜΟΣ,δυτ�
 Gnpproperties,independent,gnpproperties.gr,https://gnpproperties.gr,,bot_check_cloudflare,,,,,,,,,,,,spitogatos(search),https://www.spitogatos.gr/mesites/Gnpproperties/20970,,,
 Golden Ground International,independent,goldenground.gr,https://goldenground.gr,,bot_check_other,,,,,,,,,,,,user master list 2026-09-27,,,,
 Golden House Thessaloniki,independent,goldenhousethessaloniki.gr,https://goldenhousethessaloniki.gr,,http_403,,,,,,,,,,,,web search,,,,
-HABITAT REAL ESTATE OE,independent,habitatrealestate.gr,https://habitatrealestate.gr,,error,,,,,ΖΕΥΞΙΔΟΣ 1 ΚΕΝΤΡΟ,κέντρο θεσσαλονίκης,,,,179357104000,1,smasth.gr,,,,
+HABITAT REAL ESTATE OE,independent,habitatrealestate.gr,https://habitatrealestate.gr,https://www.habitatrealestate.gr/el/home,ok,yes,maybe,3,,ΖΕΥΞΙΔΟΣ 1 ΚΕΝΤΡΟ,κέντρο θεσσαλονίκης,,,,179357104000,1,smasth.gr,,,,
 HOME AGENCY (Ζαχαριά Βασιλική Π.),independent,homeagency.gr,https://www.homeagency.gr,,http_403,,,,,Καποδιστρίου 36,Καλαμαριά - Νέα Κρήνη,55132,40.5688271596731,22.9598297540528,,,vrisko.gr,,,https://www.vrisko.gr/details/7a667153443h24a7d36f7h1e1fd16db6,thessalonikis
 HOME CENTER,independent,home-center.gr,https://home-center.gr,,http_403,,,,,ΚΑΡΑΟΛΗ ΔΗΜΗΤΡΙΟΥ 117 ΕΥΟΣΜΟΣ,δυτική θεσσαλονίκη,,,,041664106000,1,smasth.gr,,,,
 HOME TIME (Σάκκου Αλεξάνδρα Κ.),independent,realestatehometime.gr,https://realestatehometime.gr,,http_403,,,,,Φιλιππουπόλεως 75,Αμπελόκηποι,56123,40.6540770999999,22.9240378227866,,,vrisko.gr,,,https://www.vrisko.gr/details/0g0d4h5acgbedc3544dgd44f4711a365,thessalonikis
