@@ -9810,3 +9810,17 @@ date,source_domain,url,reason
 2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/365643,sold / not available
 2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/542731,sold / not available
 2026-12-21,re1.gr,https://www.re1.gr/property/70877/poleitai-monokatoikia-70-tm-se-oikopedo-500-tm-stin-eretria-magoula,http 404
+2026-12-21,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/eef26fce-cb32-4978-9026-25b266109193/metamorfwsh-kentro-130000-109,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-21,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f029be4d-bbf5-4370-aa11-ebf36f371f18/kryoneri-kentro-220000-140,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-21,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f0ae6e7b-57f4-42f7-909d-660e75f11181/kallithea-ote-69000-30,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-21,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f217feab-12f1-4510-bd96-c3ee8b80607c/rafhna-375000-230,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-21,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f231aaaa-065f-4ec5-97cc-0aed000eed62/nea-filadelfeia-attikhs-madytos-250000-112,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-21,ependytiki.gr,https://www.ependytiki.gr/property/22691,http 410
+2026-12-21,ependytiki.gr,https://www.ependytiki.gr/property/26557,http 410
+2026-12-21,realestateone.gr,https://realestateone.gr/el/property/1555623,redirects to https://realestateone.gr/el/404
+2026-12-21,mellonproperties.gr,https://www.mellonproperties.gr/property/3054,http 410
+2026-12-21,planethomes.gr,https://www.planethomes.gr/akinito/34723-2/,http 404
+2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/543291,sold / not available
+2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/453661,sold / not available
+2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/504575,sold / not available
+2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/269543,sold / not available
