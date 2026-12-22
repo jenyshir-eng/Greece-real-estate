@@ -9911,3 +9911,21 @@ date,source_domain,url,reason
 2026-12-22,grekodom.com,https://www.grekodom.com/realtyobject/3289-for-sale-land-5700-m2-in-corfu,http 404
 2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/536155,sold / not available
 2026-12-22,connectionrealestate.gr,https://www.connectionrealestate.gr/property/503,http 410
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/dd278ac5-2860-46e0-a780-535623100873/agia-paraskeyh-peykakia-1910-160,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f6e4113d-167d-43c2-905e-2877f1cb2f7a/hlioypolh-anw-hlioypolh-2000-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f96416d4-ad3e-45d0-b14d-796c606b96eb/athhna-lofos-skoyze-500-65,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/fb8e6bdd-7dd2-44d6-9162-a0322cfdc660/athhna-moyseio-1600-135,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-gis-oikopedon/270538a6-3b4e-423f-92b6-bfdf16ac17d8/acharnes-lathea-600-1400,http 302 -> https://www.xe.gr/property/r/enoikiaseis-gis-oikopedon
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/01526a32-0774-4f98-9a41-ae7e09a4f888/athhna-anw-kypselh-850-81,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0155f5ff-690a-423d-b455-b24011981764/athhna-kolwnaki-2000-87,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-22,politia.com.gr,https://politia.com.gr/property/10725,http 410
+2026-12-22,rep.gr,https://www.rep.gr/property/12843?language=fr,http 404
+2026-12-22,ktirioact.gr,https://www.ktirioact.gr/property/12410,http 410
+2026-12-22,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=261cb961-5328-47ce-9b8a-01d5028ffb3a,redirects to https://bee-realestate.gr/errorPage
+2026-12-22,planethomes.gr,https://www.planethomes.gr/akinito/45626-2/,http 404
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/543851,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/537893,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/502541,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/512834,sold / not available
+2026-12-22,neon-realestate.gr,https://neon-realestate.gr/property/2843885-diamerisma-pros-enoikiasi-kallithea-100-t-m-e900/,http 404
+2026-12-22,terra-greca.gr,https://terra-greca.gr/akinita/331283-studio-%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bd%ce%ad%ce%b1-%cf%83%ce%bc%cf%8d%cf%81%ce%bd/,http 404
