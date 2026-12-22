@@ -9824,3 +9824,34 @@ date,source_domain,url,reason
 2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/453661,sold / not available
 2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/504575,sold / not available
 2026-12-21,goldenhome.gr,https://goldenhome.gr/property/view/269543,sold / not available
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f4f8bdee-fbab-49e5-9570-b5aa40793705/athhna-agios-nikolaos-53000-52,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f5a11451-d02b-4e5c-8f3b-2ab96a10a1ec/peristeri-anthoypolh-290000-95,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f81cbf79-4536-4227-b07e-7b43fa5c138e/chalandri-anw-neo-chalandri-230000-104,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f8851213-9080-46a6-bac2-a9ac48ab6fff/maroysi-anavryta-465000-160,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f8904797-3bab-419f-867d-426d670d5e60/kranidi-8000000-556,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/fa377307-60f8-4358-b4ce-1527dace3d35/kaisarianh-skopeythrio-266000-92,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/fa8e60ae-ff50-413c-854f-e74d4821e321/ampelokhpoi-190000-93,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/fac1a358-17f7-478f-a692-b24c2f73846c/athhna-pedion-arews-550000-210,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/fd5c8301-aa62-4530-9c1c-098be073820a/athhna-moyseio-225000-125,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,magnaestate.gr,https://www.magnaestate.gr/property/2709,http 410
+2026-12-22,rep.gr,https://www.rep.gr/property/12843?language=en,http 404
+2026-12-22,rep.gr,https://www.rep.gr/property/12843?language=de,http 404
+2026-12-22,rep.gr,https://www.rep.gr/property/12843?language=bg,http 404
+2026-12-22,rep.gr,https://www.rep.gr/property/12843?language=ru,http 404
+2026-12-22,leondoradoinvestments.com,https://www.leondoradoinvestments.com/property/1304,http 410
+2026-12-22,dedesrealestate.gr,https://dedesrealestates.gr/akinito/monokatoikia-122t-m-kineta/,http 404
+2026-12-22,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-palaio-psychiko-2060224,http 404
+2026-12-22,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-palaio-psychiko-2060223,http 404
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/544834,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/544369,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/547022,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/545038,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/527167,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/544189,sold / not available
+2026-12-22,intercasa.gr,https://intercasa.gr/property/5456,http 410
+2026-12-22,intercasa.gr,https://intercasa.gr/property/7581,http 404
+2026-12-22,grekodom.com,https://www.grekodom.com/realtyobject/65670-for-sale-land-4200-m2-in-thessaloniki,http 404
+2026-12-22,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-608/,sold / not available
+2026-12-22,re1.gr,https://www.re1.gr/property/68850/poleitai-monokatoikia-210tm-messinia-dimos-kalamatas-thouria,http 404
+2026-12-22,charokopos.gr,https://www.charokopos.gr/property/1529,http 410
+2026-12-22,terra-greca.gr,https://terra-greca.gr/akinita/1723344-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b7%ce%bb%ce%b9%ce%bf%cf%8d%cf%80%ce%bf%ce%bb%ce%b7-80-%cf%84/,http 404
