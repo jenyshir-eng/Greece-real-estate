@@ -9897,3 +9897,17 @@ date,source_domain,url,reason
 2026-12-22,homezyrealestate.gr,https://homezyrealestate.gr/el/akinito/17337554,http 404
 2026-12-22,connectionrealestate.gr,https://www.connectionrealestate.gr/property/191,http 410
 2026-12-22,connectionrealestate.gr,https://www.connectionrealestate.gr/property/444,http 410
+2026-12-22,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/athens-building-for-sale-in-exarchia-id-ab-1444,left the sitemap
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/6ef33776-42e4-4dba-a1cd-107b19b7e7ed/rodos-1200-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/8bcebd02-d93d-45b3-9a40-eb6c845c18c6/nikaia-aspra-chwmata-550-53,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/b462d731-914a-4450-a62c-4b8603345feb/peiraias-terpsithea-16000-830,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/c453da10-f8b9-4e37-bc88-b985f4a97749/athhna-kolwnaki-1900-123,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,connectproperty.gr,https://www.connectproperty.gr/property/680,http 410
+2026-12-22,magnaestate.gr,https://www.magnaestate.gr/property/2178?language=en,sold / not available
+2026-12-22,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=8478d1a8-a460-4a18-a8a6-dcf1730a2883,redirects to https://bee-realestate.gr/errorPage
+2026-12-22,kanellidis.gr,https://kanellidis.gr/property/1242,http 410
+2026-12-22,intercasa.gr,https://intercasa.gr/property/7045,http 410
+2026-12-22,grekodom.com,https://www.grekodom.com/realtyobject/22565-for-sale-land-9375-m2-in-corfu,http 404
+2026-12-22,grekodom.com,https://www.grekodom.com/realtyobject/3289-for-sale-land-5700-m2-in-corfu,http 404
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/536155,sold / not available
+2026-12-22,connectionrealestate.gr,https://www.connectionrealestate.gr/property/503,http 410
