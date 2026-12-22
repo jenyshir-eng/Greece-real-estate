@@ -9855,3 +9855,45 @@ date,source_domain,url,reason
 2026-12-22,re1.gr,https://www.re1.gr/property/68850/poleitai-monokatoikia-210tm-messinia-dimos-kalamatas-thouria,http 404
 2026-12-22,charokopos.gr,https://www.charokopos.gr/property/1529,http 410
 2026-12-22,terra-greca.gr,https://terra-greca.gr/akinita/1723344-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b7%ce%bb%ce%b9%ce%bf%cf%8d%cf%80%ce%bf%ce%bb%ce%b7-80-%cf%84/,http 404
+2026-12-22,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/four-bedroom-maisonette-for-sale-in-glyfada-id-a4-10254,left the sitemap
+2026-12-22,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/luxury-seaview-maisonette-for-sale-in-glyfada-id-a4-9485,left the sitemap
+2026-12-22,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/6609,left the servicer marketplace
+2026-12-22,intrum.gr,https://marketplace.intrum.gr/listings/1108,left the servicer marketplace
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/fee34671-ccff-43c0-bac6-c02d385c504c/vrilhssia-kentro-440000-117,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ff2d90d1-f6a1-4ca5-98a4-61d678cfd966/artemis-139000-108,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ff38215b-aa74-4c1a-a2a2-549b10bb5d4b/alimos-kalamaki-330000-127,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ff4ac14e-b4fc-47bb-9c43-888b405ec284/athhna-sepolia-200000-92,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/fffdb8bd-d371-407c-9dcc-8b6f7314024e/alimos-kefallhnwn-2530000-218,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/0a9ac074-67d5-42fc-8dda-33daacc28f23/drama-400-260,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/0d915397-7945-4409-8e5f-25d48182532c/peiraias-kentrikos-limenas-400-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/3c1305b2-583e-4590-b9a0-08a08b5a3203/athhna-plateia-kaniggos-1000-170,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/5390ef69-f8ae-45de-aa50-21dd06c01e50/athhna-kentro-900-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/58c28d7e-fc9c-406b-b523-52026bf8c2f3/keratsini-amfialh-250-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/5e74c0bb-caf6-4825-b8a5-9af2dc20c65b/argyroypolh-kentro-750-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-22,connectproperty.gr,https://www.connectproperty.gr/property/587,http 410
+2026-12-22,brokerhouse.gr,https://www.brokerhouse.gr/property/7664,http 410
+2026-12-22,magnaestate.gr,https://www.magnaestate.gr/property/2673,http 410
+2026-12-22,impr.gr,https://www.impr.gr/property/2539,http 410
+2026-12-22,rep.gr,https://www.rep.gr/print/12843,http 404
+2026-12-22,rep.gr,https://www.rep.gr/property/12934,http 404
+2026-12-22,lionrealestate.gr,https://www.lionrealestate.gr/property/12249,http 410
+2026-12-22,dedesrealestate.gr,https://dedesrealestates.gr/akinito/viomichanikos-choros-300t-m-enoikiasi/,http 404
+2026-12-22,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-palaio-psychiko-2060227,http 404
+2026-12-22,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-palaio-psychiko-2060226,http 404
+2026-12-22,in-c.gr,https://www.in-c.gr/akinito/mezoneta-pros-polisi-palaio-psychiko-2060225,http 404
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/505491,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/541383,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/235096,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/523135,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/531809,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/541270,sold / not available
+2026-12-22,grekodom.com,https://www.grekodom.com/realtyobject/19851-for-sale-land-10262-m2-in-chalkidiki,http 404
+2026-12-22,grekodom.com,https://www.grekodom.com/realtyobject/18360-for-sale-detached-house-110-m2-in-kassa,http 404
+2026-12-22,vorilasrealestate.gr,https://www.vorilasrealestate.gr/property/199,http 404
+2026-12-22,charokopos.gr,https://www.charokopos.gr/property/1120,http 410
+2026-12-22,re1.gr,https://www.re1.gr/property/68519/poleitai-monokatoikia-80tm-fthiotida-dimos-lokron-theologos,http 404
+2026-12-22,homezyrealestate.gr,https://homezyrealestate.gr/el/akinito/21237717,http 404
+2026-12-22,homezyrealestate.gr,https://homezyrealestate.gr/el/akinito/21115184,http 404
+2026-12-22,homezyrealestate.gr,https://homezyrealestate.gr/el/akinito/17337554,http 404
+2026-12-22,connectionrealestate.gr,https://www.connectionrealestate.gr/property/191,http 410
+2026-12-22,connectionrealestate.gr,https://www.connectionrealestate.gr/property/444,http 410
