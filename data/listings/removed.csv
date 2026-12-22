@@ -12249,3 +12249,25 @@ date,source_domain,url,reason
 2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/547022,sold / not available
 2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/545038,sold / not available
 2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/527167,sold / not available
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e051a99c-0788-4a02-ad06-d2cd023b9cb3/kavala-200000-110,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e246f009-c77b-4093-b8c9-e2812b4024d5/kalamaria-380000-119,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e4d41bdf-9ca4-44a0-a89d-7004dfaba8fe/thessalonikh-analhpsh-129000-48,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e7458534-ec97-4565-8010-1fa960c2d64c/peyka-350000-180,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e91d4c74-e2b3-4197-9560-14d55d0b2119/edessa-230000-200,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/f724b54a-b8c5-446b-9ea5-b4428eadcde2/sykies-148000-80,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-22,eliteps.gr,https://eliteps.gr/el/property/12923,http 404
+2026-12-22,eliteps.gr,https://eliteps.gr/el/property/12814,http 404
+2026-12-22,eliteps.gr,https://eliteps.gr/sq/property/12923,http 404
+2026-12-22,eliteps.gr,https://eliteps.gr/sq/property/12814,http 404
+2026-12-22,bee-panoramic.gr,https://bee-realestate.gr/property?lang=el&id=8478d1a8-a460-4a18-a8a6-dcf1730a2883,redirects to https://bee-realestate.gr/errorPage
+2026-12-22,greenandgrey.gr,https://www.greenandgrey.gr/property/3337,http 410
+2026-12-22,grekodom.gr,https://www.grekodom.gr/realtyobject/22565-poleitai-gi-9375-m2-stin-kerkura,http 404
+2026-12-22,papastefanou.gr,https://www.papastefanou.gr/property/3224,http 410
+2026-12-22,pro-capital.gr,https://www.pro-capital.gr/property/6644,http 404
+2026-12-22,nore.gr,https://nore.gr/property/21140,http 410
+2026-12-22,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12411,http 410
+2026-12-22,realestatepoint.gr,https://index.cy/rent/12900856-3-bedroom-house-for-rent-in-chlorakas-paphos-district/,http 404
+2026-12-22,citybuild.gr,https://www.citybuild.gr/property/2398,http 410
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/531809,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/500350,sold / not available
+2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/541270,sold / not available
