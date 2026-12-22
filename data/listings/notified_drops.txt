@@ -20,6 +20,7 @@ https://arcusrealestate.gr/el/properties/123344	148000
 https://arcusrealestate.gr/el/properties/123407	93000
 https://asimis-realestate.gr/property.php?id=817	130000
 https://asimis-realestate.gr/property.php?id=837	130000
+https://asimis-realestate.gr/property.php?id=841	130000
 https://casanova.com.gr/el/property/544529	70000
 https://casanova.com.gr/el/property/545116	83000
 https://casanova.com.gr/el/property/545125	70000
@@ -78,6 +79,7 @@ https://monopoly.com.gr/el/property/97445	70000
 https://monopoly.com.gr/el/property/97445	72000
 https://monopoly.com.gr/el/property/98282	125000
 https://monopoly.com.gr/el/property/mc6774	125000
+https://nore.gr/property/12769	75000
 https://nore.gr/property/20496	70000
 https://nore.gr/property/20496	72000
 https://nore.gr/property/20852	59000
@@ -240,6 +242,7 @@ https://www.olympusrealestate.gr/property.php?id=51838	69000
 https://www.olympusrealestate.gr/property.php?id=51857	57000
 https://www.olympusrealestate.gr/property.php?id=51882	120000
 https://www.olympusrealestate.gr/property.php?id=51898	95000
+https://www.olympusrealestate.gr/property.php?id=51900	85000
 https://www.omikronestate.gr/property/513	85000
 https://www.omikronestate.gr/property/527	87000
 https://www.omikronestate.gr/property/537	80000
