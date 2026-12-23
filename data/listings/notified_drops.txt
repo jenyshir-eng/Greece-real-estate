@@ -12,6 +12,7 @@ https://arcusrealestate.gr/el/properties/121472	74000
 https://arcusrealestate.gr/el/properties/121972	180000
 https://arcusrealestate.gr/el/properties/121977	225000
 https://arcusrealestate.gr/el/properties/122453	98000
+https://arcusrealestate.gr/el/properties/122885	92000
 https://arcusrealestate.gr/el/properties/123046	86000
 https://arcusrealestate.gr/el/properties/123046	98000
 https://arcusrealestate.gr/el/properties/123086	122000
@@ -32,6 +33,7 @@ https://diamanti.realestate/property/6723	335000
 https://diamanti.realestate/property/6727	127000
 https://diamondgroup5.com/el/property-details/31577	92000
 https://diamondgroup5.com/el/property-details/31577	95000
+https://diamondgroup5.com/el/property-details/31611	130000
 https://domisisproperties.gr/property/3017	52000
 https://domisisproperties.gr/property/3019	98000
 https://edmaestate.gr/property.php?id=1356	100000
@@ -51,6 +53,7 @@ https://invista.gr/60529/%CE%9D%CE%B5%CF%8C%CE%B4%CE%BC%CE%B7%CF%84%CE%B7-%CE%94
 https://invista.gr/60667/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CE%BD%CF%84%CE%B9%CE%B3%CE%BF%CE%BD%CE%B9%CE%B4%CF%8E%CE%BD	108000
 https://invista.gr/61985/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%92%CE%B1%CF%81%CE%B4%CE%AC%CF%81%CE%B7%CF%82	39990
 https://invista.gr/61995/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%A3%CE%BA%CE%B5%CF%80%CE%AC%CF%81%CE%BD%CE%B7	129000
+https://invista.gr/62047/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%99%CF%80%CF%80%CE%BF%CE%BA%CF%81%CE%AC%CF%84%CE%B5%CE%B9%CE%BF	120000
 https://katikia.com.gr/el/property/2501	58000
 https://kosmopolishouse.gr/akinita/gkarsoniera-012/	105000
 https://kosmopolishouse.gr/akinita/gkarsoniera-012/	85000
@@ -124,6 +127,7 @@ https://www.best-house.gr/akinito/502-diamerisma-67tm-z7579	90000
 https://www.bitsimis-real-homes.gr/property/2695	95000
 https://www.bitsimis-real-homes.gr/property/2922	105000
 https://www.bluestonerealty.gr/el/akinito/17338870	240000
+https://www.bluestonerealty.gr/el/akinito/19685189	99000
 https://www.casa-dk.gr/property/777	105000
 https://www.citybuild.gr/property/2190	160000
 https://www.citybuild.gr/property/2207	87000
@@ -258,6 +262,7 @@ https://www.progresorealestate.gr/property/5206	130000
 https://www.progresorealestate.gr/property/5613	70000
 https://www.rbproperties.gr/property/521	69000
 https://www.realestateprofessionals.gr/property/1086	98000
+https://www.remax-today.eu/property/21915/Diamerisma-Ampelokipoi	80000
 https://www.remax-today.eu/property/21925/Gkarsoniera-Michaniona	90000
 https://www.remax.gr/property/348789-polisi-gkarsoniera-studio-3hrokrhnh	62000
 https://www.remax.gr/property/370678-polisi-diamerisma-nea-brasna	105000
