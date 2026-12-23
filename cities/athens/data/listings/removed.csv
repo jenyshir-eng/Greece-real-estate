@@ -9929,3 +9929,55 @@ date,source_domain,url,reason
 2026-12-22,goldenhome.gr,https://goldenhome.gr/property/view/512834,sold / not available
 2026-12-22,neon-realestate.gr,https://neon-realestate.gr/property/2843885-diamerisma-pros-enoikiasi-kallithea-100-t-m-e900/,http 404
 2026-12-22,terra-greca.gr,https://terra-greca.gr/akinita/331283-studio-%ce%b3%ce%ba%ce%b1%cf%81%cf%83%ce%bf%ce%bd%ce%b9%ce%ad%cf%81%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%bd%ce%ad%ce%b1-%cf%83%ce%bc%cf%8d%cf%81%ce%bd/,http 404
+2026-12-23,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/25568,left the servicer marketplace
+2026-12-23,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/27731,left the servicer marketplace
+2026-12-23,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/27734,left the servicer marketplace
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/03d83c3a-ab99-4ac0-91dd-35d75807cd68/chalandri-rizareios-2600-273,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/077ee5e9-9eae-414e-976a-74f9a802988b/athhna-agia-paraskeyh-550-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0c8ae13f-0e29-4f9a-bdf7-95e96a1e4fc6/filotheh-7000-510,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/16b7425b-b16c-4075-b0cd-9eec92866af3/vrilhssia-kentro-2400-161,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1ab97f6d-7683-43ce-9e30-29521824dc7b/glyfada-kentro-7000-191,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2b102dff-8aa6-465e-8723-edf4c56cecd9/peykh-katw-peykh-1700-155,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2e045d24-e32d-4656-bc26-de6adad45b28/palaio-falhro-amfithea-700-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/30725eeb-2dea-4f14-a0da-4f6cd9dca2bd/maroysi-paradeisos-950-116,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/31d65475-e743-49ff-8419-5a85b8e5295a/nea-smyrnh-agios-swsths-950-66,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/355d236d-4e8b-492c-86ef-58c8c9152dd8/nikaia-aspra-chwmata-600-62,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/49e7d57d-95fb-47a1-9798-49d33b1c5eaa/markopoylo-mesogaias-1200-115,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/4cfde35f-06fc-4e8b-911b-2635bde666d4/athhna-agios-loykas-420-31,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/50e39bb2-9b37-4b36-ab1d-6175342e4872/agia-paraskeyh-hpeiroy-550-30,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/51cdf7a5-c61a-4850-b597-1ad4a7f35c09/maroysi-nea-lesvos-2500-195,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/564fb065-92e0-4e2e-8085-0b83674c9b02/maroysi-kokkinia-1200-131,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/61e576c2-ac59-40b5-b664-5e3c793a8bc0/zwgrafoy-kentro-350-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/65bea022-c74a-4d3a-8c58-32dd83fcbe5c/chaidari-dasos-600-58,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6addd113-a5eb-4278-8786-e26efc168954/agios-dhmhtrios-attikhs-elia-700-96,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6dff93e3-35eb-48ec-ab59-e2669a7d1ec3/melissia-orio-vrilhssiwn-1400-140,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6e29270c-61d5-4a05-a76c-7143f707a598/acharnes-mposkiza-800-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6efc20a8-e645-4d59-aaa5-96cb3ad2c0ea/glyfada-pyrnari-5500-140,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6fc0b3bc-5894-428f-81c3-3331a1f05474/zefyri-550-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/852c468e-b4cc-4a0d-925b-44fdbb56563f/agios-dhmhtrios-attikhs-ethnikhs-antistasews-630-72,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/99a7dd1a-8653-42a7-9c57-d1c2ac9ac418/kallithea-kentro-580-59,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9dea5f29-a9a4-4635-b081-bc39e2edf56c/athhna-koykaki-1500-94,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,ependytiki.gr,https://www.ependytiki.gr/property/27741,http 410
+2026-12-23,grecahouse.com,https://grecahouse.com/el/properties/108868-diamerisma-vrilissia-ano-vrilissia-91sqm,http 404
+2026-12-23,metroland.gr,https://metroland.gr/property/548691,http 410
+2026-12-23,metroland.gr,https://metroland.gr/property/548371,http 410
+2026-12-23,theprosperty.com,https://theprosperty.com/listings/20471/,http 404
+2026-12-23,stratton.gr,https://www.stratton.gr/property/4129,http 410
+2026-12-23,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-enoikiasi-kifisia-3393,http 404
+2026-12-23,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-palaio-psychiko-3103,http 404
+2026-12-23,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19332,http 410
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/418529,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/512431,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/541646,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/536627,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/443347,sold / not available
+2026-12-23,kanellidis.gr,https://kanellidis.gr/property/1090,http 410
+2026-12-23,kanellidis.gr,https://kanellidis.gr/property/769/Diamerisma-Leof.%20Patision%20-%20Leof.%20Acharnon?language=gr,http 404
+2026-12-23,vmproperties.gr,https://vmproperties.gr/property/89-3795,http 404
+2026-12-23,vmproperties.gr,https://vmproperties.gr/property/87-3997,http 404
+2026-12-23,intercasa.gr,https://intercasa.gr/property/6216,http 410
+2026-12-23,intercasa.gr,https://intercasa.gr/property/6912,http 410
+2026-12-23,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-2-607/,sold / not available
+2026-12-23,charokopos.gr,https://www.charokopos.gr/property/1515,http 404
+2026-12-23,connectionrealestate.gr,https://www.connectionrealestate.gr/property/536,http 410
+2026-12-23,connectionrealestate.gr,https://www.connectionrealestate.gr/property/528,http 410
