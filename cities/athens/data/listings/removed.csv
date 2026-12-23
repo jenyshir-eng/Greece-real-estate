@@ -10057,3 +10057,24 @@ date,source_domain,url,reason
 2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/523563,sold / not available
 2026-12-23,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-605/,http 404
 2026-12-23,terra-greca.gr,https://terra-greca.gr/akinita/2594681-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%ba%ce%b1%ce%bb%ce%bb%ce%b9%ce%b8%ce%ad%ce%b1-102-%cf%84/,http 404
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/e1f39124-0d20-44d8-9bc2-bf570cf45634/peristeri-anthoypolh-650000-496,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/ecfde411-7fa3-4566-bfb2-796f453ee3f7/metamorfwsh-palies-koykoyvaoynes-2100000-1200,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/ecfe1b83-0a4c-4d7d-9430-f787a79f3a26/kallithea-sivitanideios-300000-500,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/0f0ebd1f-067d-461b-94b3-cb962951445c/maroysi-agios-thwmas-1800000-1471,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/0f5640a0-b11a-4875-a92b-4813633fce5f/glyka-nera-plagia-ymhttoy-320000-585,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/12c9570d-a731-46a4-aea9-35935a11ed7a/artemis-155000-520,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/4fd65afd-6f0b-4677-a91d-4c6f2fe8f199/acharnes-40000-825,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/5c10f94e-ba63-462a-b353-6068a4dc08a1/kythnos-150000-4797,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/84023b40-b932-4a58-ab30-db67225997a0/drosia-320000-923,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/b0cabb88-961d-4d05-93a4-d86fc03c6201/anw-liosia-kentro-95000-290,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-23,brokerhouse.gr,https://www.brokerhouse.gr/property/7563,http 410
+2026-12-23,politia.com.gr,https://politia.com.gr/property/11079,http 404
+2026-12-23,politia.com.gr,https://politia.com.gr/property/11090,http 404
+2026-12-23,rep.gr,https://www.rep.gr/property/12825,http 410
+2026-12-23,lionrealestate.gr,https://www.lionrealestate.gr/property/12223,http 410
+2026-12-23,metroland.gr,https://metroland.gr/property/548569,http 410
+2026-12-23,realestateone.gr,https://realestateone.gr/el/property/1554583,redirects to https://realestateone.gr/el/404
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/471216,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/433770,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/547125,sold / not available
+2026-12-23,intercasa.gr,https://intercasa.gr/property/6411,http 410
