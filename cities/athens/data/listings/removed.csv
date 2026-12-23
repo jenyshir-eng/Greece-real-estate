@@ -9981,3 +9981,55 @@ date,source_domain,url,reason
 2026-12-23,charokopos.gr,https://www.charokopos.gr/property/1515,http 404
 2026-12-23,connectionrealestate.gr,https://www.connectionrealestate.gr/property/536,http 410
 2026-12-23,connectionrealestate.gr,https://www.connectionrealestate.gr/property/528,http 410
+2026-12-23,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/23639,left the servicer marketplace
+2026-12-23,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/8749,left the servicer marketplace
+2026-12-23,intrum.gr,https://marketplace.intrum.gr/listings/814,left the servicer marketplace
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/a0ae8998-8324-47d7-aa2f-62c10a6a33ba/peristeri-mpoyrnazi-500-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/af1888d3-5142-4d08-afed-f86252060f9c/melissia-orio-vrilhssiwn-1400-140,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b25ef083-b885-4aaa-ab75-dba1e63de2f0/athhna-agia-paraskeyh-700-100,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b7976d85-6822-470c-82a5-8e58c5073600/athhna-kolwnaki-470-22,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/bafcd236-fc1a-4248-9f80-ecea10e5a029/khfisia-nea-khfisia-3800-150,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/bfe57b8b-b42e-44fb-93fa-43887de37ef9/ellhniko-katw-soyrmena-1500-63,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/c1a7f2dd-7dd8-4ef8-8098-6712359a5ddb/chalandri-katw-chalandri-700-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/c87375b5-9bfc-4b61-84e7-b8f9e12ae964/athhna-koyntoyriwtika-550-41,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/cd61fcec-02e4-4103-b59d-9817bbbf0dc5/acharnes-kentro-palaio-menidi-720-78,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/d194171f-152b-4e4d-83b7-71606fc0c5ee/ellhniko-anw-soyrmena-900-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/d8814dd8-41fc-441f-a368-50a5b9b1d2dc/nea-smyrnh-agios-swsths-550-67,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,greekproperty.gr,https://www.greekproperty.gr/property/2122,http 410
+2026-12-23,magnaestate.gr,https://www.magnaestate.gr/property/2164?language=gr,sold / not available
+2026-12-23,magnaestate.gr,https://www.magnaestate.gr/property/2164?language=en,sold / not available
+2026-12-23,magnaestate.gr,https://www.magnaestate.gr/property/2165,sold / not available
+2026-12-23,magnaestate.gr,https://www.magnaestate.gr/property/2170?language=gr,sold / not available
+2026-12-23,magnaestate.gr,https://www.magnaestate.gr/property/2170?language=en,sold / not available
+2026-12-23,metroland.gr,https://metroland.gr/property/432997,http 410
+2026-12-23,stratton.gr,https://www.stratton.gr/property/1961,http 410
+2026-12-23,realestateone.gr,https://realestateone.gr/el/property/1554180,redirects to https://realestateone.gr/el/404
+2026-12-23,dedesrealestate.gr,https://dedesrealestates.gr/akinito/monokatoikia-170t-m-korinthos-enoikiasi/,http 404
+2026-12-23,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-kolonaki-lykavittos-2975,http 404
+2026-12-23,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-kolonaki-lykavittos-2905,http 404
+2026-12-23,vmproperties.gr,https://vmproperties.gr/property/89-3951,http 404
+2026-12-23,topos-solutions.gr,https://topos-solutions.gr/property/ktirio-pros-pwlisi-agia-paraskevi-250tm/,http 404
+2026-12-23,topos-solutions.gr,https://topos-solutions.gr/property/1099191-vrilissia/,http 404
+2026-12-23,topos-solutions.gr,https://topos-solutions.gr/property/1568994-ano-patima-chalandri/,http 404
+2026-12-23,kanellidis.gr,https://kanellidis.gr/property/769/Diamerisma-Leof.%20Patision%20-%20Leof.%20Acharnon?language=en,http 404
+2026-12-23,kanellidis.gr,https://kanellidis.gr/property/769/Diamerisma-Leof.%20Patision%20-%20Leof.%20Acharnon?language=de,http 404
+2026-12-23,kanellidis.gr,https://kanellidis.gr/property/769/Diamerisma-Leof.%20Patision%20-%20Leof.%20Acharnon?language=se,http 404
+2026-12-23,kanellidis.gr,https://kanellidis.gr/property/769/Diamerisma-Leof.%20Patision%20-%20Leof.%20Acharnon?language=bg,http 404
+2026-12-23,kanellidis.gr,https://kanellidis.gr/property/769/Diamerisma-Leof.%20Patision%20-%20Leof.%20Acharnon?language=ru,http 404
+2026-12-23,kanellidis.gr,https://kanellidis.gr/print/769,http 404
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/549348,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/549273,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/291243,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/549302,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/534585,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/529340,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/532038,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/508699,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/540630,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/538255,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/543720,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/427748,sold / not available
+2026-12-23,grekodom.com,https://www.grekodom.com/realtyobject/18937-for-sale-land-15500-m2-in-kassandra-cha,http 404
+2026-12-23,re1.gr,https://www.re1.gr/property/68597/anexartiti-monokatoikia-67tm-stin-pallini-amesi-prosvasi-se-agora-kai-sxoleia,http 404
+2026-12-23,luxliving.gr,https://www.luxliving.gr/property/1534,http 404
+2026-12-23,terra-greca.gr,https://terra-greca.gr/akinita/1041646-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%ba%ce%bf%ce%bb%cf%89%ce%bd%ce%ac%ce%ba%ce%b9-%ce%bb%cf%85/,http 404
