@@ -10033,3 +10033,27 @@ date,source_domain,url,reason
 2026-12-23,re1.gr,https://www.re1.gr/property/68597/anexartiti-monokatoikia-67tm-stin-pallini-amesi-prosvasi-se-agora-kai-sxoleia,http 404
 2026-12-23,luxliving.gr,https://www.luxliving.gr/property/1534,http 404
 2026-12-23,terra-greca.gr,https://terra-greca.gr/akinita/1041646-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%ba%ce%bf%ce%bb%cf%89%ce%bd%ce%ac%ce%ba%ce%b9-%ce%bb%cf%85/,http 404
+2026-12-23,intrum.gr,https://marketplace.intrum.gr/listings/2564,left the servicer marketplace
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/e2491366-161b-438b-9a1e-0ce199392cfb/peiraias-kentro-1050-104,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/e3346ca5-70ab-4af2-8d88-d32960321541/agia-paraskeyh-dhmodidaskalwn-650-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/e53c152a-bdf9-4cfe-9642-1f5c884351cd/tayros-attikhs-kentro-850-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/eb3a58db-0440-4d32-b8fd-57b050efa92e/chaidari-agia-grhgoroysa-500-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/f82d793e-6dd4-4804-afbe-ad4253fbc4c1/athhna-anw-kypselh-690-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/f9e11881-503a-41d8-a50a-37ee8e21bc85/acharnes-kentro-palaio-menidi-670-54,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/390f120f-fbed-45cf-b97d-d6136bd49208/thhva-167500-296,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/6fc68a93-96f7-4b44-b720-2f0b9b21eb8b/thhva-67050-149,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/b008b3a7-2e41-4e58-bbf2-da50722cdfa8/livadeia-57600-189,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/cafc9df1-60be-4f16-aed4-2d472cdc2ede/korwpi-128000-150,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/d61ec5fd-f139-4879-9383-76e06a2b5b1b/peiraias-vrywnh-1800000-920,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/d8f2bcdc-03b9-4371-8f8e-60ab565f84bb/tayros-attikhs-kentro-60000-48,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-23,ependytiki.gr,https://www.ependytiki.gr/property/27952,http 410
+2026-12-23,remax-fb.gr,https://remax-fb.gr/property/6014,http 410
+2026-12-23,realestateone.gr,https://realestateone.gr/el/property/1556557,redirects to https://realestateone.gr/el/404
+2026-12-23,realestateone.gr,https://realestateone.gr/el/property/1555220,redirects to https://realestateone.gr/el/404
+2026-12-23,assosproperties.gr,https://www.assosproperties.gr/property/2161,http 410
+2026-12-23,grekodom.com,https://www.grekodom.com/realtyobject/9008-for-sale-detached-house-165-m2-in-kassan,http 404
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/539313,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/525328,sold / not available
+2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/523563,sold / not available
+2026-12-23,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-605/,http 404
+2026-12-23,terra-greca.gr,https://terra-greca.gr/akinita/2594681-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%ba%ce%b1%ce%bb%ce%bb%ce%b9%ce%b8%ce%ad%ce%b1-102-%cf%84/,http 404
