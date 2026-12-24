@@ -10078,3 +10078,36 @@ date,source_domain,url,reason
 2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/433770,sold / not available
 2026-12-23,goldenhome.gr,https://goldenhome.gr/property/view/547125,sold / not available
 2026-12-23,intercasa.gr,https://intercasa.gr/property/6411,http 410
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/bc216461-9571-4202-912a-2f44780540f0/acharnes-parnhtha-200000-9894,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/db6ef099-6783-4afc-be20-541cfc47a9ee/kamatero-75000-174,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/e283ce7b-33a4-459d-ad16-95278f04080d/katw-dimhnio-63000-418,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/f67c98dd-f702-4545-8ee6-5d1c8059663b/ntrafi-120000-680,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/f7abdabb-fda1-45fb-8fc7-b8457fc0d303/acharnes-megala-schoina-a-120000-498,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/0d5a92b8-3790-4fdf-a872-3590f5997287/athhna-nea-kypselh-190000-105,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/24378921-b8ac-407b-8a78-707a887c8fe7/agia-paraskeyh-paradeisos-370000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,tsrealestate.gr,https://tsrealestate.gr/el/property/16668,http 404
+2026-12-24,realestateone.gr,https://realestateone.gr/el/property/1555096,redirects to https://realestateone.gr/el/404
+2026-12-24,realestateone.gr,https://realestateone.gr/el/property/1558075,redirects to https://realestateone.gr/el/404
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/284667,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/543185,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/537034,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/545958,sold / not available
+2026-12-24,vmproperties.gr,https://vmproperties.gr/property/1-329,http 404
+2026-12-24,vmproperties.gr,https://vmproperties.gr/property/84-345,http 404
+2026-12-24,vmproperties.gr,https://vmproperties.gr/property/84-419,http 404
+2026-12-24,vmproperties.gr,https://vmproperties.gr/property/84-428,http 404
+2026-12-24,vmproperties.gr,https://vmproperties.gr/property/84-482,http 404
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19343,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19342,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19341,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19336,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19340,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19338,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19335,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19333,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19334,http 410
+2026-12-24,giakoumidisproperties.gr,https://www.giakoumidisproperties.gr/property/534,http 410
+2026-12-24,neon-realestate.gr,https://neon-realestate.gr/property/2837041-diamerisma-pros-enoikiasi-ilion-90-t-m-e650/,http 404
+2026-12-24,neon-realestate.gr,https://neon-realestate.gr/property/2753812-diamerisma-pros-enoikiasi-kallithea-85-t-m-e1-200/,http 404
+2026-12-24,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-608/,http 404
+2026-12-24,re1.gr,https://www.re1.gr/property/68007/poleitai-aytoteles-ktirio-277tm-magnisia-dimos-volou-artemida,http 404
