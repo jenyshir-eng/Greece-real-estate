@@ -5173,6 +5173,7 @@ https://goldenhome.gr/property/view/476212
 https://goldenhome.gr/property/view/476241
 https://goldenhome.gr/property/view/476384
 https://goldenhome.gr/property/view/476392
+https://goldenhome.gr/property/view/476403
 https://goldenhome.gr/property/view/476437
 https://goldenhome.gr/property/view/476457
 https://goldenhome.gr/property/view/476543
@@ -12837,6 +12838,7 @@ https://grecahouse.com/el/properties/108838-mezoneta-voula-dikigorika-130sqm
 https://grecahouse.com/el/properties/108840-vila-agios-nikolaos-545sqm
 https://grecahouse.com/el/properties/108841-katastima-kolonaki-lykavittos-kolonaki-60sqm
 https://grecahouse.com/el/properties/108842-oikopedo-kalamata-paralia-vergas-205sqm
+https://grecahouse.com/el/properties/108843-agrotemachio-akrata-20003sqm
 https://grecahouse.com/el/properties/108861-diamerisma-palaio-faliro-agios-petros-59sqm
 https://grecahouse.com/el/properties/108862-diamerisma-palaio-faliro-agios-petros-41sqm
 https://grecahouse.com/el/properties/108863-diamerisma-palaio-faliro-agios-petros-43sqm
@@ -12872,12 +12874,17 @@ https://grecahouse.com/el/properties/108898-diamerisma-glyfada-ano-glyfada-35sqm
 https://grecahouse.com/el/properties/108911-mezoneta-glyfada-gkolf-244sqm
 https://grecahouse.com/el/properties/108912-aithousa-exarcheia-neapoli-neapoli-exarcheion-261sqm
 https://grecahouse.com/el/properties/108917-mezoneta-exarcheia-neapoli-exarcheia-41sqm
+https://grecahouse.com/el/properties/108919-aithousa-kentro-plateia-koumoundourou-188sqm
 https://grecahouse.com/el/properties/108920-diamerisma-cholargos-faneromeni-172sqm
 https://grecahouse.com/el/properties/108921-diamerisma-agia-paraskevi-kollegio-105sqm
 https://grecahouse.com/el/properties/108923-diamerisma-peristeri-nea-sepolia-51sqm
 https://grecahouse.com/el/properties/108924-diamerisma-peristeri-nea-sepolia-46sqm
 https://grecahouse.com/el/properties/108925-diamerisma-peristeri-nea-sepolia-50sqm
 https://grecahouse.com/el/properties/108926-diamerisma-peristeri-nea-sepolia-53sqm
+https://grecahouse.com/el/properties/108927-gkarsoniera-gkazi-metaxourgeio-votanikos-kerameikos-38sqm
+https://grecahouse.com/el/properties/108928-gkarsoniera-gkazi-metaxourgeio-votanikos-kerameikos-51sqm
+https://grecahouse.com/el/properties/108929-diamerisma-gkazi-metaxourgeio-votanikos-kerameikos-63sqm
+https://grecahouse.com/el/properties/108930-diamerisma-gkazi-metaxourgeio-votanikos-kerameikos-64sqm
 https://grecahouse.com/el/properties/11163-mezoneta-ypoloipo-attikis-rafina-kallitechnoupoli-300sqm
 https://grecahouse.com/el/properties/11221-oikopedo-athina-notia-proastia-glyfada-terpsithea-583sqm
 https://grecahouse.com/el/properties/11225-katastima-athina-kentro-kolonaki-lykavittos-kolonaki-150sqm
@@ -37102,6 +37109,7 @@ https://www.equalestate.gr/el/properties/2656695
 https://www.equalestate.gr/el/properties/2661788
 https://www.equalestate.gr/el/properties/2668346
 https://www.equalestate.gr/el/properties/2680324
+https://www.equalestate.gr/el/properties/2697898
 https://www.equalestate.gr/el/properties/2716386
 https://www.equalestate.gr/el/properties/2721444
 https://www.equalestate.gr/el/properties/2722249
@@ -37159,6 +37167,7 @@ https://www.equalestate.gr/el/properties/2858516
 https://www.equalestate.gr/el/properties/2858709
 https://www.equalestate.gr/el/properties/2858710
 https://www.equalestate.gr/el/properties/2893208
+https://www.equalestate.gr/el/properties/2893634
 https://www.equalestate.gr/el/properties/2893743
 https://www.equalestate.gr/el/properties/2893778
 https://www.equalestate.gr/el/properties/2893946
@@ -40641,6 +40650,7 @@ https://www.greekproperty.gr/property/2142
 https://www.greekproperty.gr/property/2143
 https://www.greekproperty.gr/property/2144
 https://www.greekproperty.gr/property/2145
+https://www.greekproperty.gr/property/2146
 https://www.greekproperty.gr/property/810
 https://www.greekproperty.gr/property/992
 https://www.greekproperty.gr/property/993
@@ -47536,6 +47546,7 @@ https://www.isqm.gr/el/properties/2310230
 https://www.isqm.gr/el/properties/2310332
 https://www.isqm.gr/el/properties/2321461
 https://www.isqm.gr/el/properties/2329606
+https://www.isqm.gr/el/properties/2336051
 https://www.isqm.gr/el/properties/2374715
 https://www.isqm.gr/el/properties/2375018
 https://www.isqm.gr/el/properties/2564997
@@ -47907,6 +47918,7 @@ https://www.leadestate.gr/properties/property_detail/4564
 https://www.leadestate.gr/properties/property_detail/4568
 https://www.leadestate.gr/properties/property_detail/4572
 https://www.leadestate.gr/properties/property_detail/4574
+https://www.leadestate.gr/properties/property_detail/4575
 https://www.leadestate.gr/properties/property_detail/4576
 https://www.leadestate.gr/properties/property_detail/4581
 https://www.leadestate.gr/properties/property_detail/4583
@@ -71420,6 +71432,7 @@ https://www.spitogatos.gr/aggelia/1118261014
 https://www.spitogatos.gr/aggelia/1118271035
 https://www.spitogatos.gr/aggelia/1118274408
 https://www.spitogatos.gr/aggelia/1118276948
+https://www.spitogatos.gr/aggelia/1118296513
 https://www.spitogatos.gr/aggelia/1118301994
 https://www.spitogatos.gr/aggelia/1118303691
 https://www.spitogatos.gr/aggelia/1118303898
@@ -71450,6 +71463,7 @@ https://www.spitogatos.gr/aggelia/1118378077
 https://www.spitogatos.gr/aggelia/1118382265
 https://www.spitogatos.gr/aggelia/1118382706
 https://www.spitogatos.gr/aggelia/1118392661
+https://www.spitogatos.gr/aggelia/1118400229
 https://www.spitogatos.gr/aggelia/1118408360
 https://www.spitogatos.gr/aggelia/1118409288
 https://www.spitogatos.gr/aggelia/1118429374
@@ -71635,6 +71649,7 @@ https://www.spitogatos.gr/aggelia/1119431834
 https://www.spitogatos.gr/aggelia/1119434029
 https://www.spitogatos.gr/aggelia/1119438008
 https://www.spitogatos.gr/aggelia/1119441255
+https://www.spitogatos.gr/aggelia/1119442035
 https://www.spitogatos.gr/aggelia/1119442201
 https://www.spitogatos.gr/aggelia/1119446917
 https://www.spitogatos.gr/aggelia/1119447208
@@ -78345,6 +78360,7 @@ https://www.spitogatos.gr/aggelia/1121484639
 https://www.spitogatos.gr/aggelia/1121484648
 https://www.spitogatos.gr/aggelia/1121484793
 https://www.spitogatos.gr/aggelia/1121484841
+https://www.spitogatos.gr/aggelia/1121484888
 https://www.spitogatos.gr/aggelia/1121485066
 https://www.spitogatos.gr/aggelia/1121485160
 https://www.spitogatos.gr/aggelia/1121485178
@@ -79112,6 +79128,10 @@ https://www.spitogatos.gr/aggelia/1121565854
 https://www.spitogatos.gr/aggelia/1121565890
 https://www.spitogatos.gr/aggelia/1121566060
 https://www.spitogatos.gr/aggelia/1121567499
+https://www.spitogatos.gr/aggelia/1121567773
+https://www.spitogatos.gr/aggelia/1121568201
+https://www.spitogatos.gr/aggelia/1121568376
+https://www.spitogatos.gr/aggelia/1121568893
 https://www.spitogatos.gr/aggelia/116723414
 https://www.spitogatos.gr/aggelia/116817419
 https://www.spitogatos.gr/aggelia/117886889
@@ -113706,6 +113726,7 @@ https://www.xe.gr/property/d/poliseis-katoikion/d59609e8-d616-456c-ac83-d306b155
 https://www.xe.gr/property/d/poliseis-katoikion/d5987562-fdbe-4270-9095-351a7db069cd/voyla-nea-kalymnos-700000-216
 https://www.xe.gr/property/d/poliseis-katoikion/d59eb0e1-49d8-4da9-a159-460de6331451/glyfada-anw-glyfada-806806-129
 https://www.xe.gr/property/d/poliseis-katoikion/d5ab3837-2537-421f-a4cf-c4c63e37007e/alimos-kalamaki-595000-175
+https://www.xe.gr/property/d/poliseis-katoikion/d5b720ef-287d-43c6-abff-e4c2c14222d2/agios-iwannhs-renths-kentro-137000-55
 https://www.xe.gr/property/d/poliseis-katoikion/d5b720ef-287d-43c6-abff-e4c2c14222d2/agios-iwannhs-renths-kentro-143000-55
 https://www.xe.gr/property/d/poliseis-katoikion/d5bf83af-5af6-4e58-a54e-068c9f5a4ae8/maroysi-neo-terma-365000-103
 https://www.xe.gr/property/d/poliseis-katoikion/d5bfcefb-7b97-4a78-adb1-c05cde074435/galatsi-lamprinh-400000-110

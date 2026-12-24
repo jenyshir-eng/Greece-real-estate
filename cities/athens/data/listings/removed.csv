@@ -10173,3 +10173,11 @@ date,source_domain,url,reason
 2026-12-24,re1.gr,https://www.re1.gr/property/70883/efryxoro-dyari-diamerisma-me-2-apothikes-pros-enoikiasi-62-martyron-irakleio-kritis,http 404
 2026-12-24,terra-greca.gr,https://terra-greca.gr/akinita/1222790-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%ba%ce%bf%cf%81%cf%89%cf%80%ce%af-150-%cf%84/,http 404
 2026-12-24,terra-greca.gr,https://terra-greca.gr/akinita/212507-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b1%ce%b9%ce%b3%ce%ac%ce%bb%ce%b5%cf%89-55-%cf%84/,http 404
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b0aff8d9-b2a2-4cf2-89ed-cb87ac95d153/artemis-550000-440,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b0c3a954-f21e-46d3-a7a4-3ea4a1e11eb7/athhna-neos-kosmos-135000-49,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b0d6db97-d5ef-4052-be69-5bb2252d2b09/athhna-lofos-skoyze-158000-80,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,ependytiki.gr,https://www.ependytiki.gr/property/20725,http 410
+2026-12-24,rep.gr,https://www.rep.gr/print/12868,http 410
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/466421,sold / not available
+2026-12-24,intercasa.gr,https://intercasa.gr/property/5512,http 410
+2026-12-24,re1.gr,https://www.re1.gr/property/59663/poleitai-garsoniera-30-tm-me-thermansi-fysikou-aeriou-sti-leoforo-stratou,http 404
