@@ -10144,3 +10144,32 @@ date,source_domain,url,reason
 2026-12-24,re1.gr,https://www.re1.gr/property/68353/exairetiki-mezoneta-200-tm-stin-osmaes-malesina-polytelis-kataskefi,http 404
 2026-12-24,re1.gr,https://www.re1.gr/property/69489/poleitai-garsoniera-34tm-messinia-dimos-kalamatas-bargiamaga,http 404
 2026-12-24,charokopos.gr,https://www.charokopos.gr/property/1580,http 410
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/6569b601-b0c6-47d9-872f-60606542fd05/glyfada-aixwnh-800000-129,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/67514bec-7ce9-4226-92d9-c460dbe0c6c6/nea-iwnia-kakkavas-170000-68,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/6b02de36-f707-4f1c-8d1f-2a2b7f5c43ee/agia-paraskeyh-670000-155,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/6ccf727e-4bbd-4296-a099-4b412fbf60d2/ellhniko-anw-soyrmena-319000-121,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/71dab71e-bc7c-4714-853a-c2240bb3f1a2/ntrafi-515000-420,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/87515528-5153-4135-8344-2d32c886a607/livadeia-53600-197,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,magnaestate.gr,https://www.magnaestate.gr/property/2680,http 404
+2026-12-24,magnaestate.gr,https://www.magnaestate.gr/property/2191,sold / not available
+2026-12-24,magnaestate.gr,https://www.magnaestate.gr/property/2185,sold / not available
+2026-12-24,politia.com.gr,https://politia.com.gr/property/11070,http 410
+2026-12-24,rep.gr,https://www.rep.gr/property/12843?language=se,http 404
+2026-12-24,rep.gr,https://www.rep.gr/property/12843?language=gr,http 404
+2026-12-24,rep.gr,https://www.rep.gr/property/12843,http 404
+2026-12-24,metroland.gr,https://metroland.gr/property/548531,http 410
+2026-12-24,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=8971449f-17a3-4854-b696-0c1a26667421,redirects to https://bee-realestate.gr/errorPage
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/549332,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/507560,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/545599,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/549428,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/450732,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/367500,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/409121,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/498557,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/505880,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/544819,sold / not available
+2026-12-24,re1.gr,https://www.re1.gr/property/70981/diamerisma-48-tm-me-anatolikomesimvrino-prosanatolismo-ston-xilton-ilisia-etoimo-pros-metakomisi,http 404
+2026-12-24,re1.gr,https://www.re1.gr/property/70883/efryxoro-dyari-diamerisma-me-2-apothikes-pros-enoikiasi-62-martyron-irakleio-kritis,http 404
+2026-12-24,terra-greca.gr,https://terra-greca.gr/akinita/1222790-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%ba%ce%bf%cf%81%cf%89%cf%80%ce%af-150-%cf%84/,http 404
+2026-12-24,terra-greca.gr,https://terra-greca.gr/akinita/212507-%ce%bc%ce%bf%ce%bd%ce%bf%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-%cf%80%cf%81%ce%bf%cf%82-%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b1%ce%b9%ce%b3%ce%ac%ce%bb%ce%b5%cf%89-55-%cf%84/,http 404
