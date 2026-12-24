@@ -10111,3 +10111,36 @@ date,source_domain,url,reason
 2026-12-24,neon-realestate.gr,https://neon-realestate.gr/property/2753812-diamerisma-pros-enoikiasi-kallithea-85-t-m-e1-200/,http 404
 2026-12-24,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-608/,http 404
 2026-12-24,re1.gr,https://www.re1.gr/property/68007/poleitai-aytoteles-ktirio-277tm-magnisia-dimos-volou-artemida,http 404
+2026-12-24,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/apartment-for-sale-in-sepolia-athens-id-a4-13180,left the sitemap
+2026-12-24,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/luxury-apartment-for-sale-in-elliniko-id-a4-10265,left the sitemap
+2026-12-24,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/luxury-apartment-in-elliniko-for-sale-id-a4-10267,left the sitemap
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2bdfd148-0627-4924-a106-bf2ff64343ca/athhna-agios-iwannhs-750000-92,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2f62c2e5-70a6-40a8-a59e-005c44cd0131/athhna-agios-iwannhs-222000-42,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3499e112-12dc-4bac-a75d-d6aa021460d9/athhna-agios-thwmas-70000-25,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3dece3df-f854-4bc4-8723-8af65246cf80/nea-smyrnh-agios-swsths-125000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3fac6114-15ea-4abe-b7cf-531bf62a777e/glyfada-pyrnari-620000-203,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4895772b-ec23-41f6-ad8e-1e793c4d6856/palaio-falhro-kentro-297000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4b73a330-3311-4664-8739-95a57712f715/ilion-parko-antwnh-tritsh-295000-295,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/522456e0-78da-43b4-84fa-8c8be76967d6/acharnes-kentro-palaio-menidi-191000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/53bd8e0f-46e2-44d4-b44c-45091f08a835/cholargos-anw-cholargos-750000-166,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/579cbf25-7c4a-43a4-880a-92155b3fd5a3/athhna-pagkrati-147000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5a8f524e-3886-41e7-bbb7-9a1d9a527367/glyfada-aixwnh-440000-75,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5ddc46ed-3c88-45da-8695-3ee51f59fb69/athhna-anw-pathsia-92000-48,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5e1db7f6-49cf-4650-b271-6be4d20f409e/agia-paraskeyh-profhths-hlias-250000-75,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/6295c202-bde4-4089-b0d6-ef0b1a760658/drapetswna-agios-pantelehmwn-220000-89,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-24,rep.gr,https://www.rep.gr/property/12868?language=gr,http 410
+2026-12-24,realestateone.gr,https://realestateone.gr/el/property/1556887,redirects to https://realestateone.gr/el/404
+2026-12-24,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-kolonaki-lykavittos-1509602,http 404
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19339,http 410
+2026-12-24,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19327,http 410
+2026-12-24,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=527138a2-f694-468d-ad49-a98444541e67,redirects to https://bee-realestate.gr/errorPage
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/538035,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/538402,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/369430,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/545834,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/153225,sold / not available
+2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/499086,sold / not available
+2026-12-24,invistarealestate.gr,https://www.invistarealestate.gr/el-GR/id/26628/__(pros-enikiasi)-epaggelmatikos-choros-ktirio-anatoliki-attiki-bari/estate.html,redirects to https://www.invistarealestate.gr/
+2026-12-24,re1.gr,https://www.re1.gr/property/68353/exairetiki-mezoneta-200-tm-stin-osmaes-malesina-polytelis-kataskefi,http 404
+2026-12-24,re1.gr,https://www.re1.gr/property/69489/poleitai-garsoniera-34tm-messinia-dimos-kalamatas-bargiamaga,http 404
+2026-12-24,charokopos.gr,https://www.charokopos.gr/property/1580,http 410
