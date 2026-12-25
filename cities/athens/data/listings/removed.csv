@@ -10219,3 +10219,31 @@ date,source_domain,url,reason
 2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/543553,sold / not available
 2026-12-25,re1.gr,https://www.re1.gr/property/68007/ktirio-277tm-me-thea-kai-dynatotites-anaptyxis-stin-agia-kyriaki-artemida,http 404
 2026-12-25,re1.gr,https://www.re1.gr/property/68316/60-tm-diamerismagrafeio-sto-kentro-alexandroupolis-efkairia,http 404
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/942ada9f-2b36-42c4-8d24-a4537a627f8c/kallithea-lofos-filaretoy-160-15,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/b1ffbe50-a472-48f2-8192-18903ac9a28c/hlioypolh-katw-hlioypolh-7900-890,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/bfef8c46-02b6-4d8c-b1e5-ae6be4f2a528/athhna-koykaki-1200-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/e9bc996d-28a7-4dc8-889b-6ad2c2144c3f/athhna-plateia-kaniggos-900-30,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/f5f3ff8a-7d0c-475a-bf59-ec8ebd863f5e/chaidari-dasos-870-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/fec54861-4dd5-4045-a492-d7c7a23f55b4/athhna-akadhmia-platwnos-500-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-gis-oikopedon/60860657-80a7-4f3b-b9a7-1854795acf88/acharnes-pyrgoythi-1200-1670,http 302 -> https://www.xe.gr/property/r/enoikiaseis-gis-oikopedon
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-gis-oikopedon/be06dd3d-3bec-4fee-b202-01fb9203f1d9/acharnes-parnhtha-400-1500,http 302 -> https://www.xe.gr/property/r/enoikiaseis-gis-oikopedon
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/014c2959-c73e-4e6f-8c84-31cc14095ce5/neo-psychiko-plateia-eleytherias-2700-136,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/03fbdc74-4516-4f66-8398-ebe8273fd7b0/athhna-votanikos-550-47,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,epreal.gr,https://www.epreal.gr/el/properties/2738939,redirects to https://www.epreal.gr/el/properties
+2026-12-25,rep.gr,https://www.rep.gr/property/12868,http 410
+2026-12-25,rep.gr,https://www.rep.gr/property/12893,http 410
+2026-12-25,realestateone.gr,https://realestateone.gr/el/property/1556828,redirects to https://realestateone.gr/el/404
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/501402,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/498636,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/541221,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/548208,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/544446,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/541043,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/524915,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/544209,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/549016,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/406445,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/322642,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/545053,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/470126,sold / not available
+2026-12-25,intercasa.gr,https://intercasa.gr/property/5460,http 404
