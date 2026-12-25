@@ -12558,3 +12558,25 @@ date,source_domain,url,reason
 2026-12-25,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121897,http 404
 2026-12-25,thehacienda.gr,https://www.thehacienda.gr/property/7479,http 410
 2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/522224,sold / not available
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/13fb48b2-378c-4d88-8f0f-cab42ee9e5da/thessalonikh-ntepw-500-58,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/4384114a-464e-4265-acc3-b8be7030e27b/thessalonikh-kentro-1450-143,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/010eb613-9bdb-46ea-ae0c-0f1b12796782/thessalonikh-xhrokrhnh-420-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/060b725a-3841-4382-b35d-ca486d8c0145/kalamaria-700-96,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/082d3b92-6df1-4987-924f-fbfb26657e67/ampelokhpoi-600-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0bad3596-f0a5-4edb-8242-498251a03f9e/thessalonikh-vardarh-750-60,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1d9a96a4-385f-477c-a5a3-f8f3341e5109/thessalonikh-papafeio-300-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1fa7eae4-a9fe-4a1f-ac1d-472b5540f1d0/thessalonikh-katw-toympa-450-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2412d0d0-c18b-437d-9538-683e2137daae/thessalonikh-ntepw-1000-81,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/24814ceb-e4fe-4781-baf6-859847c714e2/thessalonikh-vardarh-600-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2b2f9baa-577b-44c0-9e7f-f001788a4c93/pylaia-900-110,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/3309096e-3fd8-4f14-8f7f-2e356157699e/pylaia-900-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/334fc606-da59-4cec-8af5-057c4b361ed1/thessalonikh-ntepw-650-52,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/376ccdb8-fdea-4db2-af2c-33226ce6b9bc/thessalonikh-katw-toympa-600-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/527509,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/538402,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/537030,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/520993,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/408177,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/544971,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/369430,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/508699,sold / not available
