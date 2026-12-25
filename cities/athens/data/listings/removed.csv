@@ -10247,3 +10247,24 @@ date,source_domain,url,reason
 2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/545053,sold / not available
 2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/470126,sold / not available
 2026-12-25,intercasa.gr,https://intercasa.gr/property/5460,http 404
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/06d482ee-0f17-46ae-ba39-bde4d52c4349/athhna-ampelokhpoi-900-93,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/0dc90a79-84bd-4244-b681-873a7d4e4587/athhna-nirvana-500-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/16526fb7-bc85-4eb8-9467-942cb0e76651/nea-smyrnh-kentro-570-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/19eacb73-8a96-46d7-8573-739809e5f9be/athhna-pagkrati-450-30,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1b0dfb7e-714f-4e1e-8d25-9e0962e750cb/palaio-falhro-ghpeda-850-77,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/1ebee9b4-da31-4183-89b3-842fab10fe04/hlioypolh-katw-hlioypolh-600-55,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/22c38917-ef78-48af-93d9-97f8b825b629/voyla-nea-kalymnos-9500-220,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2570c14c-df0d-4f3b-9539-a1cc729a9416/athhna-stathmos-larishs-780-61,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/26343af6-1d48-452c-9d5c-9effac91b3b3/alimos-anw-kalamaki-1380-106,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/265af461-1307-4e50-864b-e6147e914c0d/peiraias-maniatika-750-95,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-25,lionrealestate.gr,https://www.lionrealestate.gr/property/12196,http 410
+2026-12-25,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19337,http 410
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/543262,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/545923,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/545927,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/475617,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/315150,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/522600,sold / not available
+2026-12-25,re1.gr,https://www.re1.gr/property/68317/100-tm-diamerismagrafeio-sto-kentro-alexandroupolis-idaniko-gia-epaggelmaties,http 404
+2026-12-25,re1.gr,https://www.re1.gr/property/68317/poleitai-katastima-100tm-evros-dimos-alexandroupolis-alexandroupoli,http 404
+2026-12-25,re1.gr,https://www.re1.gr/property/68316/poleitai-katastima-60tm-evros-dimos-alexandroupolis-alexandroupoli,http 404
