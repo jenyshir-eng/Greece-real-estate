@@ -10199,3 +10199,23 @@ date,source_domain,url,reason
 2026-12-25,re1.gr,https://www.re1.gr/property/68690/poleitai-diamerisma-61-tm-me-energeiaki-klasi-a+-stin-ellinorson,http 404
 2026-12-25,re1.gr,https://www.re1.gr/property/70981/foteino-diamerisma-48-tm-sta-ilisia-xilton-me-anatolikomesimvrino-prosanatolismo,http 404
 2026-12-25,charokopos.gr,https://www.charokopos.gr/property/1549,http 410
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ff3fa1cf-ec4c-4ad9-b73d-95b5c4dd1237/keratsini-amfialh-295000-116,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/08f06812-8ee1-4b77-bae2-c6ce4b0cfc7e/athhna-psyrrh-750-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/14dd9da7-e5bf-42d3-8c3c-1ee5032a66dd/kentro-420-28,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/17626b90-3fe8-42fa-b6df-e68539296aca/argyroypolh-kentro-750-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/3460ee0d-bfd6-4614-a89d-c903c916a31e/athhna-gkyzh-1400-132,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/4306f98f-3536-402e-915a-033a9b1cb6d4/athhna-ippokratoys-400-40,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/4e62bd2f-aa65-44fb-8004-5f62f9f1ba7b/athhna-erythros-800-82,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/506f0611-b77e-43f1-a369-464eb5ffd146/khfisia-adames-oikismos-peloponnhsiwn-4500-400,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/55cb28b8-f0a2-4ed1-987b-f3269bedc4c6/kallithea-lofos-filaretoy-360-37,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/5ffd02a3-8415-4972-b054-990b121e7bfd/athhna-kolwnaki-2900-138,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/637f8689-ef3c-4321-bcec-7a355eb42e94/athhna-nosokomeio-paidwn-1500-240,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-25,tsrealestate.gr,https://tsrealestate.gr/el/property/16732,http 404
+2026-12-25,royalresidentialinvestments.gr,https://www.royalresidentialinvestments.gr/property/19331,http 410
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/543294,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/408177,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/544971,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/537967,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/543553,sold / not available
+2026-12-25,re1.gr,https://www.re1.gr/property/68007/ktirio-277tm-me-thea-kai-dynatotites-anaptyxis-stin-agia-kyriaki-artemida,http 404
+2026-12-25,re1.gr,https://www.re1.gr/property/68316/60-tm-diamerismagrafeio-sto-kentro-alexandroupolis-efkairia,http 404
