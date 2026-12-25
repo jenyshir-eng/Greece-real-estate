@@ -12549,3 +12549,12 @@ date,source_domain,url,reason
 2026-12-25,papastefanou.gr,https://www.papastefanou.gr/property/4698,http 410
 2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/543604,sold / not available
 2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/545519,sold / not available
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/83e8730b-e5ed-4171-ad34-5d341b0c1fac/athhna-kypselh-95000-52,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/9f4d3e7f-04db-420b-9194-708f748375de/thessalonikh-papafeio-148000-40,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/d370a7c1-0cdf-4613-a1a3-0e1045b0b7f2/eykarpia-205000-115,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/fb527705-ddca-4bcb-a996-15552718386f/thermh-206000-73,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,keyland.gr,https://www.keyland.gr/property/6043,http 404
+2026-12-25,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121997,http 404
+2026-12-25,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/121897,http 404
+2026-12-25,thehacienda.gr,https://www.thehacienda.gr/property/7479,http 410
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/522224,sold / not available

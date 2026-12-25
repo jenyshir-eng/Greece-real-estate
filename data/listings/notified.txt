@@ -11012,6 +11012,7 @@ https://goldenhome.gr/property/view/524985
 https://goldenhome.gr/property/view/525016
 https://goldenhome.gr/property/view/525021
 https://goldenhome.gr/property/view/525029
+https://goldenhome.gr/property/view/525030
 https://goldenhome.gr/property/view/525034
 https://goldenhome.gr/property/view/525037
 https://goldenhome.gr/property/view/525061
@@ -17940,6 +17941,7 @@ https://index.cy/el/sale/12641902-4-bedroom-house-for-sale-in-peyia-paphos-distr
 https://index.cy/el/sale/12644129-1-bedroom-apartment-for-sale-in-oroklini-larnaca-district/
 https://index.cy/el/sale/12644146-1-bedroom-apartment-for-sale-in-oroklini-larnaca-district/
 https://index.cy/el/sale/12644163-1-bedroom-apartment-for-sale-in-oroklini-larnaca-district/
+https://index.cy/el/sale/12645740-3-bedroom-apartment-for-sale-in-agios-tychonas-limassol-district/
 https://index.cy/el/sale/12670948-1-bedroom-apartment-for-sale-in-limassol-district/
 https://index.cy/el/sale/12671525-2-bedroom-apartment-for-sale-in-germasogeia-limassol-district/
 https://index.cy/el/sale/12671627-2-bedroom-apartment-for-sale-in-limassol-linopetra/
@@ -24145,6 +24147,7 @@ https://index.cy/sale/13073767-2-bedroom-apartment-for-sale-in-mouttagiaka-limas
 https://index.cy/sale/13073783-1-bedroom-apartment-for-sale-in-limassol-tsiflikoudia/
 https://index.cy/sale/13073802-2-bedroom-apartment-for-sale-in-limassol-district/
 https://index.cy/sale/13073844-3-bedroom-apartment-for-sale-in-strovolos-acropolis-nicosia-district/
+https://index.cy/sale/13073875-3-bedroom-apartment-for-sale-in-limassol-zakaki/
 https://index.cy/sale/1307621-2-bedroom-apartment-for-sale-in-germasogeia-tourist-area-limassol-district/
 https://index.cy/sale/1379431-3-bedroom-apartment-for-sale-in-larnaca/
 https://index.cy/sale/1380997-3-bedroom-apartment-for-sale-in-larnaca/
@@ -38906,6 +38909,7 @@ https://www.akinita-kosmidis.gr/property/482/Diamerisma-Analipsi?language=en
 https://www.akinita-kosmidis.gr/property/486/Diamerisma-Stauroupoli
 https://www.akinita-kosmidis.gr/property/489/Diamerisma-Ntepo
 https://www.akinita-kosmidis.gr/property/491/Mezoneta-Ntepo
+https://www.akinita-kosmidis.gr/property/492
 https://www.akinita-kosmidis.gr/property/495/Diamerisma-Thermi
 https://www.akinita-kosmidis.gr/property/503/Diamerisma-Thermi
 https://www.akinita-kosmidis.gr/property/509/Diamerisma-Thermi
@@ -39996,6 +40000,7 @@ https://www.bitsimis-real-homes.gr/property/3080
 https://www.bitsimis-real-homes.gr/property/3081
 https://www.bitsimis-real-homes.gr/property/3082
 https://www.bitsimis-real-homes.gr/property/3083
+https://www.bitsimis-real-homes.gr/property/3084
 https://www.bitsimis-real-homes.gr/property/695
 https://www.bitsimis-real-homes.gr/property/695?language=en
 https://www.bitsimis-real-homes.gr/property/695?language=gr
@@ -45076,8 +45081,18 @@ https://www.estianet.com/property.php?id=2345
 https://www.estianet.com/property.php?id=2346
 https://www.estianet.com/property.php?id=2347
 https://www.estianet.com/property.php?id=2348
+https://www.estianet.com/property.php?id=2349
+https://www.estianet.com/property.php?id=2350
+https://www.estianet.com/property.php?id=2351
+https://www.estianet.com/property.php?id=2352
+https://www.estianet.com/property.php?id=2353
+https://www.estianet.com/property.php?id=2354
 https://www.estianet.com/property.php?id=2355
 https://www.estianet.com/property.php?id=2356
+https://www.estianet.com/property.php?id=2357
+https://www.estianet.com/property.php?id=2358
+https://www.estianet.com/property.php?id=2359
+https://www.estianet.com/property.php?id=2360
 https://www.estianet.com/property.php?id=2361
 https://www.filoktimatiki.gr/property/3970
 https://www.filoktimatiki.gr/property/4035
@@ -95540,6 +95555,7 @@ https://www.xe.gr/property/d/poliseis-katoikion/8b13e188-e0b1-439c-bd78-90777810
 https://www.xe.gr/property/d/poliseis-katoikion/8b1db878-90df-41cf-9b4e-8e867bae56dd/neapolh-95000-85
 https://www.xe.gr/property/d/poliseis-katoikion/8b2436ba-ea14-4cbb-8653-1c904540bd41/kalamaria-170000-50
 https://www.xe.gr/property/d/poliseis-katoikion/8b474fdd-14ef-4442-a71f-db87cf050c2d/thermh-360000-118
+https://www.xe.gr/property/d/poliseis-katoikion/8b5736ec-2412-46bf-b7d8-2bd7d98964c9/thessalonikh-anw-polh-95000-52
 https://www.xe.gr/property/d/poliseis-katoikion/8b7cb2ee-e196-45fd-85cd-800bc853d704/eyosmos-195000-90
 https://www.xe.gr/property/d/poliseis-katoikion/8b7f4d48-5bce-44a1-80b3-9d2e154dcb9d/thermh-225000-77
 https://www.xe.gr/property/d/poliseis-katoikion/8b8743b9-cabf-4f16-8af3-42e732e8d8bc/polygyros-150000-100
