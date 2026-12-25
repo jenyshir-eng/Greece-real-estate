@@ -10181,3 +10181,21 @@ date,source_domain,url,reason
 2026-12-24,goldenhome.gr,https://goldenhome.gr/property/view/466421,sold / not available
 2026-12-24,intercasa.gr,https://intercasa.gr/property/5512,http 410
 2026-12-24,re1.gr,https://www.re1.gr/property/59663/poleitai-garsoniera-30-tm-me-thermansi-fysikou-aeriou-sti-leoforo-stratou,http 404
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c1e40ef1-275c-4525-80d2-10e7174e1197/anoixh-kentro-890000-408,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c5e62d52-b84d-4f6e-a7f5-4a9c309ef2a1/zwgrafoy-kentro-345000-110,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/d32e5438-eb38-49fb-b223-354a73a2291f/nea-iwnia-kakkavas-250000-112,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/db07e5a5-000a-460f-b728-2e83ad57d881/athhna-profhths-hlias-115000-31,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/db30c538-3f3a-4d89-88f9-3bf3cb7b6dae/peiraias-terpsithea-1200000-510,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/dddd59fc-a984-4399-848f-3dc43ed757c7/varh-lathoyriza-1235000-236,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e4adef59-07bf-4e9b-addd-b8726b1463c9/khfisia-katw-khfisia-360000-129,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-25,metroland.gr,https://metroland.gr/property/548766,http 410
+2026-12-25,realestateone.gr,https://realestateone.gr/el/property/1556354,redirects to https://realestateone.gr/el/404
+2026-12-25,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-kolonaki-lykavittos-1289912,http 404
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/522224,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/519973,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/542616,sold / not available
+2026-12-25,goldenhome.gr,https://goldenhome.gr/property/view/415112,sold / not available
+2026-12-25,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-2-607/,http 404
+2026-12-25,re1.gr,https://www.re1.gr/property/68690/poleitai-diamerisma-61-tm-me-energeiaki-klasi-a+-stin-ellinorson,http 404
+2026-12-25,re1.gr,https://www.re1.gr/property/70981/foteino-diamerisma-48-tm-sta-ilisia-xilton-me-anatolikomesimvrino-prosanatolismo,http 404
+2026-12-25,charokopos.gr,https://www.charokopos.gr/property/1549,http 410
