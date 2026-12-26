@@ -10268,3 +10268,32 @@ date,source_domain,url,reason
 2026-12-25,re1.gr,https://www.re1.gr/property/68317/100-tm-diamerismagrafeio-sto-kentro-alexandroupolis-idaniko-gia-epaggelmaties,http 404
 2026-12-25,re1.gr,https://www.re1.gr/property/68317/poleitai-katastima-100tm-evros-dimos-alexandroupolis-alexandroupoli,http 404
 2026-12-25,re1.gr,https://www.re1.gr/property/68316/poleitai-katastima-60tm-evros-dimos-alexandroupolis-alexandroupoli,http 404
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/31eaa229-5a2a-45d9-86c7-65c41546dc38/athhna-sepolia-700-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/395c121e-acc3-4765-a23c-78e1924269e2/peiraias-freattyda-800-56,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/3cd68837-1c7f-422b-97b2-9a9dd106cac5/khfisia-kefalari-2100-155,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/3dd0365a-393d-4b25-8657-d21c233c7e8e/athhna-kolwnos-700-87,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/43f1cbea-aad0-48a3-af32-7d903c27ac92/zwgrafoy-700-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/51d50924-f5cb-4c99-ae5a-452252cbaa10/glyfada-gkolf-3000-160,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/5550b1cd-18fb-41a0-b5db-79a26ac34683/athhna-nirvana-880-78,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/5bb48eee-87ea-47c2-8ed8-6b0a0326a535/athhna-anw-kypselh-750-92,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6089226c-7584-4f59-96da-dbbe692fae59/kallithea-kentro-750-77,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/62bbf9e3-897f-43a0-ad92-ce7689ba2808/athhna-profhths-hlias-1100-188,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/64c6bcfc-ce46-4df7-ac05-419697a94b05/vyrwnas-analhpsh-750-52,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/65894755-c0f7-4bc1-bb46-0412df1ff7fa/kallithea-eyaggelistria-650-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/673c3083-7065-4be2-b8a0-1df59deecca3/athhna-agios-nikolaos-440-32,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6e35744b-e225-4b44-9f01-138a75952156/athhna-varnava-690-53,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-26,terraproperty.gr,https://terraproperty.gr/akinita/athina-kentro-neos-kosmos-oikopedo-3500-tm-pros-polisi-3494,http 404
+2026-12-26,rep.gr,https://www.rep.gr/property/12868?language=de,http 410
+2026-12-26,rep.gr,https://www.rep.gr/property/12868?language=se,http 410
+2026-12-26,rep.gr,https://www.rep.gr/property/12868?language=bg,http 410
+2026-12-26,rep.gr,https://www.rep.gr/property/12868?language=ru,http 410
+2026-12-26,in-c.gr,https://www.in-c.gr/akinito/monokatoikia-pros-polisi-ekali-2701,http 404
+2026-12-26,goldenhome.gr,https://goldenhome.gr/property/view/536645,sold / not available
+2026-12-26,goldenhome.gr,https://goldenhome.gr/property/view/540574,sold / not available
+2026-12-26,goldenhome.gr,https://goldenhome.gr/property/view/380174,sold / not available
+2026-12-26,goldenhome.gr,https://goldenhome.gr/property/view/499046,sold / not available
+2026-12-26,goldenhome.gr,https://goldenhome.gr/property/view/491672,sold / not available
+2026-12-26,goldenhome.gr,https://goldenhome.gr/property/view/539542,sold / not available
+2026-12-26,re1.gr,https://www.re1.gr/property/47361/parathalassio-oikopedo-goniako-stin-kineta-idaniko-gia-kataskefi-spitiou,http 404
+2026-12-26,charokopos.gr,https://www.charokopos.gr/property/1569,http 410
+2026-12-26,charokopos.gr,https://www.charokopos.gr/property/1579,http 410
