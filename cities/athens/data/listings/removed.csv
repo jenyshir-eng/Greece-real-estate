@@ -10465,3 +10465,31 @@ date,source_domain,url,reason
 2026-12-28,re1.gr,https://www.re1.gr/property/61371/exairetiki-efkairia-diamerisma-128-tm-stin-kerkyra-xora-me-thea-kai-3-yd,http 404
 2026-12-28,connectionrealestate.gr,https://www.connectionrealestate.gr/property/540,http 404
 2026-12-28,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/4174,http 410
+2026-12-28,intrum.gr,https://marketplace.intrum.gr/listings/1004,left the servicer marketplace
+2026-12-28,reauction.gr,https://www.reauction.gr/el/auctions/2724293,left the servicer marketplace
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/0fbfde9a-d8ba-447d-98b0-db494f590dbc/glyfada-kentro-2500-100,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/2aba0e62-9496-48fa-976f-0706145fbc9c/kallithea-tzitzifies-1400-110,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/4fe6edb4-6aad-444e-af30-c580a3bb0138/athhna-kentro-2800-180,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/a8004399-67a4-4abb-8750-e1a460ef4ad5/athhna-akadhmia-8000-695,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/c350c284-380e-4e09-9a75-ee2f70897261/argyroypolh-kentro-1500-260,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-28,epreal.gr,https://www.epreal.gr/el/properties/2893411,redirects to https://www.epreal.gr/el/properties
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108866-diamerisma-palaio-faliro-agios-petros-44sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108864-diamerisma-palaio-faliro-agios-petros-44sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108863-diamerisma-palaio-faliro-agios-petros-43sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108860-diamerisma-palaio-faliro-agios-petros-44sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108859-diamerisma-palaio-faliro-agios-petros-44sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108858-diamerisma-palaio-faliro-agios-petros-42sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108898-diamerisma-glyfada-ano-glyfada-35sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108897-diamerisma-glyfada-ano-glyfada-35sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108890-diamerisma-glyfada-ano-glyfada-35sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108889-diamerisma-glyfada-ano-glyfada-35sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108888-diamerisma-glyfada-ano-glyfada-35sqm,http 404
+2026-12-28,ktirioact.gr,https://www.ktirioact.gr/property/13205,http 410
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/545428,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/520440,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/549553,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/542722,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/540685,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/540381,sold / not available
+2026-12-28,re1.gr,https://www.re1.gr/property/61151/ependytika-oikopeda-ston-stayro-xtiste-ti-diki-sas-vila-186-tm,http 404
+2026-12-28,hellenicgrounds.gr,https://hellenicgrounds.gr/property/elegant-furnished-apartment-in-the-heart-of-glyfada/1819/,http 404
