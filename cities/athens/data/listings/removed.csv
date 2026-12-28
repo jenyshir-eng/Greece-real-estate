@@ -10493,3 +10493,20 @@ date,source_domain,url,reason
 2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/540381,sold / not available
 2026-12-28,re1.gr,https://www.re1.gr/property/61151/ependytika-oikopeda-ston-stayro-xtiste-ti-diki-sas-vila-186-tm,http 404
 2026-12-28,hellenicgrounds.gr,https://hellenicgrounds.gr/property/elegant-furnished-apartment-in-the-heart-of-glyfada/1819/,http 404
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/ffe4ee1d-3517-4a25-a425-8358e100d207/acharnes-12000-1200,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/030cf182-044f-4fa7-b736-a859645c3732/athhna-anw-kypselh-600-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/07862e5b-b8cd-4c22-979d-da125ac0ac6e/athhna-neos-kosmos-620-42,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/12f7d12a-be2e-488c-8b0a-53a2f9f26793/kallithea-charokopoy-650-86,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/16e652d1-089d-4659-bc59-3ad3fd74984a/peiraias-kallipolh-600-87,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-28,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/2644d490-d747-43ff-8376-c0fc5873f3ba/varh-kentro-850-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-28,brokerhouse.gr,https://www.brokerhouse.gr/property/7717,http 410
+2026-12-28,remax-fb.gr,https://remax-fb.gr/property/6596/Mezoneta-Melissia,http 410
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108810-diamerisma-peiraias-kaminia-55sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108809-diamerisma-peiraias-kaminia-39sqm,http 404
+2026-12-28,grecahouse.com,https://grecahouse.com/el/properties/108805-diamerisma-peiraias-kaminia-40sqm,http 404
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/248322,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/541249,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/493586,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/204400,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/494428,sold / not available
+2026-12-28,goldenhome.gr,https://goldenhome.gr/property/view/547964,sold / not available
