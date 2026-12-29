@@ -10545,3 +10545,33 @@ date,source_domain,url,reason
 2026-12-29,re1.gr,https://www.re1.gr/property/68697/poleitai-oikopedo-249000tm-lasithi-dimos-siteias-lastros,http 404
 2026-12-29,hellenicgrounds.gr,https://hellenicgrounds.gr/property/renovated-luxury-apartment-in-kavouri/2014/,http 404
 2026-12-29,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/4068,http 410
+2026-12-29,altamiraproperties.gr,https://marketplace.altamiraproperties.gr/listings/21683,left the servicer marketplace
+2026-12-29,intrum.gr,https://marketplace.intrum.gr/listings/1242,left the servicer marketplace
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/71418074-c4bb-4c31-a917-8dac53ddd099/athhna-koykaki-1200-100,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/7510eaec-96cf-4799-b0f5-a49d66a6bc63/chalandri-agia-anna-1000-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/8656e128-5ef6-40dc-aafb-f6c128c08b88/maroysi-orio-vrilhssiwn-1500-122,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/879bfede-dffd-4a34-b349-979b6add7274/athhna-anw-kypselh-650-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/8dfe5c96-6116-44ed-ba0c-c7a898b84531/maroysi-paradeisos-1250-110,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9b7d69ca-ded5-48e2-8fb3-0914d37f7869/ilion-fleva-650-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9d2a301e-38df-4909-948f-152bb89e9ac9/vyrwnas-analhpsh-540-73,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9e9cedef-0a5b-4ccf-8721-1e7ed266797d/thessalonikh-charilaoy-450-44,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9f641df7-7ea6-41b0-9792-74ed5cb68746/glyfada-terpsithea-1800-89,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/a120be49-d9f5-4fe0-87bc-7fbf1cf8a782/argyroypolh-kentro-1620-60,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/a58f14cb-5e21-45bc-a4e0-1e5e801b10af/peristeri-anthoypolh-430-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/aab6f2b6-79f1-43ef-a5f9-301e2e89ea04/kallithea-lofos-sikelias-750-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b75c6c16-fcc2-444f-a5c8-88c02ef7ad00/athhna-thhseio-1000-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/bcdc3268-2363-4937-9fb2-58367e5714d6/hlioypolh-panorama-astynomika-1100-120,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-29,vrettos-estate.gr,https://www.vrettos-estate.gr/portfolio-items/%ce%bc%ce%b5%ce%b6%ce%bf%ce%bd%ce%ad%cf%84%ce%b1-120%cf%84%ce%bc-%ce%b1%cf%87%ce%b1%cf%81%ce%bd%ce%ad%cf%82-%ce%bb%ce%b1%ce%b8%ce%ad%ce%b1/,http 404
+2026-12-29,brokerhouse.gr,https://www.brokerhouse.gr/property/7718,http 410
+2026-12-29,magnaestate.gr,https://www.magnaestate.gr/property/2178?language=en,sold / not available
+2026-12-29,remax-fb.gr,https://remax-fb.gr/property/6114,http 410
+2026-12-29,grecahouse.com,https://grecahouse.com/el/properties/108804-diamerisma-peiraias-kaminia-55sqm,http 404
+2026-12-29,grecahouse.com,https://grecahouse.com/el/properties/108499-diamerisma-ilioupoli-38sqm,http 404
+2026-12-29,grecahouse.com,https://grecahouse.com/el/properties/108625-diamerisma-ilioupoli-agia-marina-39sqm,http 404
+2026-12-29,grecahouse.com,https://grecahouse.com/el/properties/108619-diamerisma-ilioupoli-agia-marina-39sqm,http 404
+2026-12-29,metroland.gr,https://metroland.gr/property/548575,http 410
+2026-12-29,goldenhome.gr,https://goldenhome.gr/property/view/165700,sold / not available
+2026-12-29,goldenhome.gr,https://goldenhome.gr/property/view/470298,sold / not available
+2026-12-29,goldenhome.gr,https://goldenhome.gr/property/view/534670,sold / not available
+2026-12-29,goldenhome.gr,https://goldenhome.gr/property/view/547090,sold / not available
+2026-12-29,nikolaidisestate.gr,https://www.nikolaidisestate.gr/property/4119,http 410
