@@ -10641,3 +10641,25 @@ date,source_domain,url,reason
 2026-12-30,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-546/,sold / not available
 2026-12-30,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-570/,sold / not available
 2026-12-30,yourhomesold.gr,https://yourhomesold.gr/real_estate/property-20-547/,sold / not available
+2026-12-30,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/apartment-with-acropolis-view-for-sale-in-athens-id-a4-5369,left the sitemap
+2026-12-30,ktimatoemporiki.gr,https://ktimatoemporiki.gr/property/maisonette-for-sale-in-gazi-athens-id-a4-5383,left the sitemap
+2026-12-30,reinvest.gr,https://www.reinvest.gr/el/properties/1680241,left the servicer marketplace
+2026-12-30,reinvest.gr,https://www.reinvest.gr/el/properties/2081310,left the servicer marketplace
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/c6a3ea70-7953-4558-8544-b0efa826c999/athhna-ippokratoys-260000-107,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/52173c69-10ef-4819-9f95-0258a33c4652/skala-wrwpoy-15000-681,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/54179108-f516-4f11-9924-4d351a3ed9c1/athhna-treis-gefyres-249000-204,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2026-12-30,connectproperty.gr,https://www.connectproperty.gr/property/687,http 410
+2026-12-30,ependytiki.gr,https://www.ependytiki.gr/property/28073,http 410
+2026-12-30,metroland.gr,https://metroland.gr/property/547414,http 410
+2026-12-30,stratton.gr,https://www.stratton.gr/property/4161,http 404
+2026-12-30,realestateone.gr,https://realestateone.gr/el/property/1554352,redirects to https://realestateone.gr/el/404
+2026-12-30,in-c.gr,https://www.in-c.gr/akinito/diamerisma-pros-polisi-chalandri-3150,http 404
+2026-12-30,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2469,http 410
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/535357,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/455431,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/527996,sold / not available
+2026-12-30,akinitalachanas.gr,https://akinitalachanas.gr/property/4931,http 410
+2026-12-30,akinitalachanas.gr,https://akinitalachanas.gr/property/4932,http 410
+2026-12-30,charokopos.gr,https://www.charokopos.gr/property/1587,http 404
+2026-12-30,charokopos.gr,https://www.charokopos.gr/property/1588,http 404
+2026-12-30,hellenicgrounds.gr,https://hellenicgrounds.gr/property/exclusive-penthouse-with-private-rooftop-in-varkiza/1471/,http 404
