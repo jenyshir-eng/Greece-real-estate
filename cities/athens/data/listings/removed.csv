@@ -10712,3 +10712,17 @@ date,source_domain,url,reason
 2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/538616,sold / not available
 2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/523859,sold / not available
 2026-12-30,re1.gr,https://www.re1.gr/property/63299/ependytiki-efkairia-kafeteria-0-tm-sti-siteia-idaniko-gia-epixeirimatiki-anaptyxi,http 404
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/06656f7d-f76c-4fae-a454-b42f7e9a9acf/voyliagmenh-synoikismos-emporioy-320000-86,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/0f8af0cf-6594-46c6-98fe-0ec34e917867/athhna-moyseio-150000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/1101ebf0-f30d-4ec3-a079-7e3c6a9b2a87/ilion-parko-antwnh-tritsh-155000-84,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/1258676e-2d4a-4793-8a46-aab0ca03600a/athhna-ippokratoys-155000-70,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/1aafe326-6b04-4f7a-8a8f-07838f536f35/athhna-anw-petralwna-145000-55,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2dce56e4-2c5a-4525-8f4b-fa3e17129cc0/glyfada-anw-glyfada-550000-134,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,metroland.gr,https://metroland.gr/property/548759,http 410
+2026-12-30,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2456,http 410
+2026-12-30,prosperity-realestate.gr,https://www.prosperity-realestate.gr/property/2379,http 404
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/544588,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/541516,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/485615,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/534696,sold / not available
+2026-12-30,irisrealestate.gr,https://irisrealestate.gr/property/%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-3%ce%b1%cf%81%ce%b9-%cf%83%ce%b5-%cf%80%ce%bf%ce%bb%cf%85%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-id-%cf%803715/,http 404
