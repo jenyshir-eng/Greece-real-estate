@@ -12918,3 +12918,42 @@ date,source_domain,url,reason
 2026-12-29,goldenhome.gr,https://goldenhome.gr/property/view/541850,sold / not available
 2026-12-29,goldenhome.gr,https://goldenhome.gr/property/view/544843,sold / not available
 2026-12-29,goldenhome.gr,https://goldenhome.gr/property/view/85385,sold / not available
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/28bf34e2-25ca-477b-b6c3-3a285f89b092/sithwnia-1000000-200,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4807ea84-a98d-444a-a963-186393f61601/neos-marmaras-250000-150,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/4b1dfcc5-c341-491a-9b08-1014647ab559/thessalonikh-analhpsh-170000-60,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/514556b9-01ad-48e1-9d5c-6c7edcea5cee/polichnh-thessalonikhs-90000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/6c6f2e65-fecd-41af-8313-28581e6a0b03/thessalonikh-katw-toympa-135000-72,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-30,domisisproperties.gr,https://domisisproperties.gr/property/3133,http 410
+2026-12-30,mesitiki.net,https://mesitiki.net/el/property/1021,http 404
+2026-12-30,monopoly.com.gr,https://monopoly.com.gr/el/property/92619,http 404
+2026-12-30,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/117282,http 404
+2026-12-30,bee-one.gr,https://bee-realestate.gr/property?lang=el&id=71811058-d49a-46c8-857c-32698dc8c258,redirects to https://bee-realestate.gr/errorPage
+2026-12-30,abitazione.gr,https://www.abitazione.gr/property/2616,http 410
+2026-12-30,elegancerealestate.gr,https://www.elegancerealestate.gr/property/2508,http 410
+2026-12-30,house-center.gr,https://www.house-center.gr/property/1182,http 404
+2026-12-30,mesitiko-filon.gr,https://www.mesitiko-filon.gr/property/698,http 410
+2026-12-30,mesitiko-filon.gr,https://www.mesitiko-filon.gr/property/679,http 410
+2026-12-30,magdalinos.gr,https://www.magdalinos.gr/property/4370,http 404
+2026-12-30,georgakos.com,https://www.georgakos.com/property/41517,http 410
+2026-12-30,nore.gr,https://nore.gr/property/17504,http 410
+2026-12-30,thehacienda.gr,https://www.thehacienda.gr/property/7381,http 410
+2026-12-30,thehacienda.gr,https://www.thehacienda.gr/property/7690,http 410
+2026-12-30,thehacienda.gr,https://www.thehacienda.gr/property/7561,http 410
+2026-12-30,thehacienda.gr,https://www.thehacienda.gr/property/5449,http 410
+2026-12-30,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12371,http 410
+2026-12-30,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12345,http 410
+2026-12-30,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12346,http 410
+2026-12-30,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12380,http 410
+2026-12-30,skoreal.gr,https://skoreal.gr/property/25233,http 410
+2026-12-30,proterraproperties.gr,https://www.proterraproperties.gr/property/307/Biotechnikos%20Choros-Basilika?language=gr,http 410
+2026-12-30,proterraproperties.gr,https://www.proterraproperties.gr/property/307/Biotechnikos%20Choros-Basilika?language=en,http 410
+2026-12-30,mesitikopap.gr,https://www.mesitikopap.gr/property/4317,http 404
+2026-12-30,invista.gr,https://invista.gr/60192/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%98%CE%AD%CF%81%CE%BC%CE%B7-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF,http 404
+2026-12-30,invista.gr,https://invista.gr/61946/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CE%BD%CE%AC%CE%BB%CE%B7%CF%88%CE%B7,http 404
+2026-12-30,invista.gr,https://invista.gr/61946/%CE%94%CE%B9%CE%B1%CE%BC%CE%AD%CF%81%CE%B9%CF%83%CE%BC%CE%B1-%CE%91%CE%BD%CE%AC%CE%BB%CE%B7%CF%88%CE%B7?locale=en_US,http 404
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/366741,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/543294,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/536497,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/497410,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/429038,sold / not available
+2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/546798,sold / not available
