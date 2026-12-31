@@ -10768,3 +10768,20 @@ date,source_domain,url,reason
 2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/550027,sold / not available
 2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/549403,sold / not available
 2026-12-31,grekodom.com,https://www.grekodom.com/realtyobject/15162-for-sale-villa-450-m2-in-crete,http 404
+2026-12-31,intrum.gr,https://marketplace.intrum.gr/listings/2031,left the servicer marketplace
+2026-12-31,intrum.gr,https://marketplace.intrum.gr/listings/63,left the servicer marketplace
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b660e09e-67f9-477d-aeab-6ecfd8967070/keratea-140000-68,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b9adab09-7ead-42dc-93c0-27093d557148/sarwnida-330000-88,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/bbedde31-d0a8-4c8e-beac-d8a771641efe/nea-smyrnh-kentro-235000-164,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c9e21cc3-33b7-43fe-b185-ab2c2e4fd775/kaisarianh-nhar-hst-110000-27,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ce20705c-c65d-4a85-9228-b78ce012abb9/markopoylo-mesogaias-markopoylo-165000-90,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/d1f11cf4-f08d-460c-a964-994389510c1b/khfisia-kefalari-1750000-330,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/d22a12a6-63ca-44b8-aac1-2da9ef72d732/kallithea-tzitzifies-163000-71,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/d275f144-3eab-450b-83e2-120cf2363cd8/zwgrafoy-ilisia-325000-114,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e0162b74-68d2-4e24-aaf8-73659ea80bcd/varh-varkiza-1290000-207,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e1d26961-8509-46a1-a847-61cb4b3e769b/palaio-falhro-rema-pikrodafnhs-275000-72,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e265c884-c949-416c-88ab-e881900bc2c1/athhna-panormoy-195000-101,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e3d110b3-3399-4475-8e8b-f573516ec81a/paiania-423000-121,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/544174,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/387344,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/506178,sold / not available
