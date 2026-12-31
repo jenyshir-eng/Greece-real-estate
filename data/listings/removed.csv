@@ -13093,3 +13093,32 @@ date,source_domain,url,reason
 2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/548429,sold / not available
 2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/536952,sold / not available
 2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/302890,sold / not available
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/5ac1f05b-dd67-4fff-bee8-e8bbed09e4c1/pylaia-350-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/617092f9-c86f-4f9e-87d3-8c8cfffb5229/pylaia-1100-200,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6b988a8e-6b27-417d-8cb5-abe6db373751/pylaia-850-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/6f9d89a9-6183-42c5-8c92-ce747d824902/katerinh-480-122,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/741a63d1-2133-4fb3-8ce8-abd8e54d4347/ampelokhpoi-600-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/76a9934f-ffd5-498b-99e1-4937fb426833/eleytherio-kordelio-350-52,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/7afba9fc-8be2-4272-8bab-7fa291e8a11e/thessalonikh-40-ekklhsies-220-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/7c0a8876-cf81-45dd-8ce6-e852f343d292/thessalonikh-anw-toympa-500-60,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/7c762d23-cb30-4431-a05f-8381eb2b211b/thessalonikh-analhpsh-390-30,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/816e5fe2-6a68-4784-a03e-26079ac03d7c/thessalonikh-nea-elvetia-450-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/90505ffc-0eb2-4f03-adec-8cd504a68c4e/thessalonikh-kentro-220-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/933bcc4c-0e4f-4f92-9b4b-e7df1f5c8640/kalamaria-630-63,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9d72f0a5-ec71-4a58-9d89-f82071649ccd/eyosmos-500-61,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9fcb5bb7-4847-45a5-bfc6-4f8320b5905e/panorama-1500-180,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/a2f7d163-ecb2-4d8c-8ee0-07c4d1edb5c2/thessalonikh-anw-toympa-520-57,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/af01412c-0536-49c4-b5d9-4b657931e445/pylaia-900-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b4c2306e-7db4-48a4-b6b3-b06cb8283451/megalh-panagia-650-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2026-12-31,domisisproperties.gr,https://domisisproperties.gr/property/3117,http 410
+2026-12-31,delta-akinita.gr,https://www.delta-akinita.gr/property/712,http 404
+2026-12-31,papastefanou.gr,https://www.papastefanou.gr/property/4564,http 410
+2026-12-31,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12376,http 410
+2026-12-31,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12356,http 410
+2026-12-31,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12357,http 410
+2026-12-31,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12352,http 410
+2026-12-31,villaingr.com,https://www.villaingr.com/property/6586,http 410
+2026-12-31,xrimainvestments.gr,https://www.xrimainvestments.gr/property/1568,http 410
+2026-12-31,proterraproperties.gr,https://www.proterraproperties.gr/property/307/Biotechnikos%20Choros-Basilika,http 410
+2026-12-31,invista.gr,https://invista.gr/61585/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF,http 404
+2026-12-31,invista.gr,https://invista.gr/61585/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF?locale=en_US,http 404
