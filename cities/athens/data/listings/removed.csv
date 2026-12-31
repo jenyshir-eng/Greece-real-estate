@@ -10726,3 +10726,22 @@ date,source_domain,url,reason
 2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/485615,sold / not available
 2026-12-30,goldenhome.gr,https://goldenhome.gr/property/view/534696,sold / not available
 2026-12-30,irisrealestate.gr,https://irisrealestate.gr/property/%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-3%ce%b1%cf%81%ce%b9-%cf%83%ce%b5-%cf%80%ce%bf%ce%bb%cf%85%ce%ba%ce%b1%cf%84%ce%bf%ce%b9%ce%ba%ce%af%ce%b1-id-%cf%803715/,http 404
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3c1d39b3-bd32-4f5d-af37-641bf786fcb8/glyfada-gkolf-2850000-245,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3e8169ff-1518-4720-a46b-fb9e46f452e4/athhna-goyva-195000-58,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/416e4ffd-aa94-4c56-9b1c-03e84fb7ddde/athhna-plateia-amerikhs-81000-76,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/59dac534-9fa2-412b-8bbb-57f4fccc5106/ymhttos-kentro-320000-98,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,connectproperty.gr,https://www.connectproperty.gr/property/580,http 410
+2026-12-31,connectproperty.gr,https://www.connectproperty.gr/property/612,http 410
+2026-12-31,attikahome.com,https://attikahome.com/property.php?id=1349,http 410
+2026-12-31,realestateone.gr,https://realestateone.gr/el/property/1557817,redirects to https://realestateone.gr/el/404
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/546720,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/365274,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/548429,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/536952,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/302890,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/547801,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/545519,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/418340,sold / not available
+2026-12-31,grekodom.com,https://www.grekodom.com/realtyobject/32545-for-sale-villa-360-m2-on-the-olympic-co,http 404
+2026-12-31,irisrealestate.gr,https://irisrealestate.gr/property/%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-2%ce%b1%cf%81%ce%b9-id-%cf%84-198/,http 404
+2026-12-31,re1.gr,https://www.re1.gr/property/69988/monokatoikia-112-tm-ston-platano-karlovasou-idaniki-gia-iremi-zoi-kai-fysiki-omorfia,http 404
