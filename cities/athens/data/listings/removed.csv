@@ -10745,3 +10745,26 @@ date,source_domain,url,reason
 2026-12-31,grekodom.com,https://www.grekodom.com/realtyobject/32545-for-sale-villa-360-m2-on-the-olympic-co,http 404
 2026-12-31,irisrealestate.gr,https://irisrealestate.gr/property/%cf%80%cf%8e%ce%bb%ce%b7%cf%83%ce%b7-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-2%ce%b1%cf%81%ce%b9-id-%cf%84-198/,http 404
 2026-12-31,re1.gr,https://www.re1.gr/property/69988/monokatoikia-112-tm-ston-platano-karlovasou-idaniki-gia-iremi-zoi-kai-fysiki-omorfia,http 404
+2026-12-31,reinvest.gr,https://www.reinvest.gr/el/properties/1989638,left the servicer marketplace
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/7ed94141-6cee-4d9a-ba99-600e50284a17/petroypolh-kentro-110000-76,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/90de7e49-8d46-43b6-bd05-aca88df606f8/athhna-anw-kypselh-110000-65,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/95858966-ee66-41e6-ae2c-fb0a23558b75/vrilhssia-kentro-380000-115,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/9b02f267-fc71-4e6c-9f79-b5ff8098abd4/athhna-koykaki-320000-85,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/a2ce7e78-7a76-445a-9b98-be7b62eaaccb/kallithea-ote-120000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2026-12-31,buy2greece.com,https://www.buy2greece.com/properties/2531424-residential-complex-for-sale-karpenisi-240-sq-m-200-000-2531424,http 404
+2026-12-31,buy2greece.com,https://www.buy2greece.com/properties/2679378-apartment-for-sale-zografou-100-sq-m-325-000-2679378,http 404
+2026-12-31,magnaestate.gr,https://www.magnaestate.gr/property/2191,sold / not available
+2026-12-31,magnaestate.gr,https://www.magnaestate.gr/property/2185,sold / not available
+2026-12-31,grecahouse.com,https://grecahouse.com/el/properties/108610-diamerisma-ilioupoli-agia-marina-39sqm,http 404
+2026-12-31,grecahouse.com,https://grecahouse.com/el/properties/108607-diamerisma-dafni-ano-dafni-42sqm,http 404
+2026-12-31,grecahouse.com,https://grecahouse.com/el/properties/108606-diamerisma-dafni-ano-dafni-42sqm,http 404
+2026-12-31,grecahouse.com,https://grecahouse.com/el/properties/108604-diamerisma-dafni-ano-dafni-44sqm,http 404
+2026-12-31,rep.gr,https://www.rep.gr/property/12935,http 410
+2026-12-31,realestateone.gr,https://realestateone.gr/el/property/1557480,redirects to https://realestateone.gr/el/404
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/476392,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/547688,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/549921,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/550141,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/550027,sold / not available
+2026-12-31,goldenhome.gr,https://goldenhome.gr/property/view/549403,sold / not available
+2026-12-31,grekodom.com,https://www.grekodom.com/realtyobject/15162-for-sale-villa-450-m2-in-crete,http 404
