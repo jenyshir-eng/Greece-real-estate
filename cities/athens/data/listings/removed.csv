@@ -10838,3 +10838,25 @@ date,source_domain,url,reason
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/353320,sold / not available
 2027-01-01,intercasa.gr,https://intercasa.gr/property/4570,http 404
 2027-01-01,intercasa.gr,https://intercasa.gr/property/7146,http 410
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/8b967696-ee0c-4ad8-8c38-0df9fe8ba218/alimos-ektelwnistwn-eforiakwn-1100-95,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/8e05a4ad-915c-40ad-82ae-3c3bebc77cd5/athhna-kypselh-750-92,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9cf49522-a8e6-4a78-92be-0a7044e5afbb/peristeri-nea-zwh-580-61,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9d4b4152-153d-4e54-9b42-c3c6b543cb5c/athhna-a-nekrotafeio-2950-140,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9f1a4476-a9b7-49ad-b688-7809f616191c/athhna-gkyzh-800-88,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/a3818918-7f8f-4c65-b668-1abd14bac73a/khfisia-zhrineio-1150-101,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/a52473c5-305e-425f-9675-d0230f8db08c/alimos-anw-kalamaki-600-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/ad958cb5-ce87-40c9-8fa8-8f6f972cfc2b/kallithea-kentro-900-104,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b87ad3df-7693-4b86-932f-f902eaf07633/sarwnida-530-70,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/bd6461d9-1962-45e5-8551-947327346e5e/argyroypolh-trachwnes-250-16,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/c3bd4ad8-54c0-4b94-a545-189cab1a1a54/gerakas-garghttos-i-1050-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/d4fc74e5-d2da-46b5-a43f-7638cab33f91/glyfada-anw-glyfada-1250-93,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/ee8d0fd9-ce4b-4952-8aff-ff5a1cab1706/alimos-ektelwnistwn-eforiakwn-1200-144,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/f89154a0-2e7e-40e1-9fca-d5737d5f3780/psychiko-1400-110,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,lionrealestate.gr,https://www.lionrealestate.gr/property/12337,http 404
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/511525,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/541120,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/518510,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/541910,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/541699,sold / not available
+2027-01-01,irisrealestate.gr,https://irisrealestate.gr/property/%ce%b5%ce%bd%ce%bf%ce%af%ce%ba%ce%b9%ce%bf-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-3%ce%ac%cf%81%ce%b9-id-%ce%b54383/,http 404
+2027-01-01,intercasa.gr,https://intercasa.gr/property/4135,http 404
