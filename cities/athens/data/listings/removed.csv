@@ -10825,3 +10825,16 @@ date,source_domain,url,reason
 2027-01-01,re1.gr,https://www.re1.gr/property/69754/poleitai-grafeio-40-tm-sto-thessaloniki-kentro-monadiki-epaggelmatiki-efkairia,http 404
 2027-01-01,re1.gr,https://www.re1.gr/property/57847/enoikiazetai-epiplomeni-garsoniera-kentro-irakleio-kritis,http 404
 2027-01-01,cityvalue.gr,https://cityvalue.gr/property/140662-2/,http 404
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/56e10978-a4cb-48ef-b5f7-61e971b531c8/argyroypolh-kentro-1200-95,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/5e19cc7d-fa58-4b8a-a7a1-aaac81fe46d4/khfisia-katw-khfisia-2350-250,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/62678cea-f512-46f7-8623-a564469d374d/peykh-katw-peykh-1700-120,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/68899fd9-9f59-444c-bcee-6d3adf1dadf2/athhna-metaxoyrgeio-450-50,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/775dc20b-933a-4327-a6ee-ca491adfb09f/alimos-ektelwnistwn-eforiakwn-630-90,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/537244,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/543760,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/542585,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/540655,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/543269,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/353320,sold / not available
+2027-01-01,intercasa.gr,https://intercasa.gr/property/4570,http 404
+2027-01-01,intercasa.gr,https://intercasa.gr/property/7146,http 410
