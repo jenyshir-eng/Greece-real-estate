@@ -13217,3 +13217,10 @@ date,source_domain,url,reason
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/520440,sold / not available
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/541699,sold / not available
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/522660,sold / not available
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/dceaed60-0937-45e1-928d-4e84fc019903/kalamaria-128000-61,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e3479bfc-8893-4f39-b421-64dcf071b584/thessalonikh-analhpsh-220000-67,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/e641719d-4c96-423f-9ca4-e22484c679e1/afytos-110000-53,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/120904,http 404
+2027-01-01,pro-capital.gr,https://www.pro-capital.gr/property/7072,http 410
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/539689,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/542192,sold / not available
