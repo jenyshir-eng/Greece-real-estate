@@ -10860,3 +10860,26 @@ date,source_domain,url,reason
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/541699,sold / not available
 2027-01-01,irisrealestate.gr,https://irisrealestate.gr/property/%ce%b5%ce%bd%ce%bf%ce%af%ce%ba%ce%b9%ce%bf-%ce%b4%ce%b9%ce%b1%ce%bc%ce%ad%cf%81%ce%b9%cf%83%ce%bc%ce%b1-3%ce%ac%cf%81%ce%b9-id-%ce%b54383/,http 404
 2027-01-01,intercasa.gr,https://intercasa.gr/property/4135,http 404
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/1cd5f533-d782-45cc-aef1-61b6c519f4e7/athhna-moyseio-38000-30,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/40e2c0e2-3228-45ed-b4d9-cef3c5052a1b/athhna-thhseio-70000-87,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/85a532c7-a476-414e-86fa-292135855e9f/athhna-plateia-amerikhs-155000-185,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/a249474a-0449-4525-a3a9-ff07f3babf37/athhna-panormoy-440000-115,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/bf057102-472f-4534-a07d-ddc19a712865/athhna-a-nekrotafeio-1150000-450,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/d7674250-edae-423f-9c91-5d1b60780793/alimos-ektelwnistwn-eforiakwn-38000-16,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/e0592005-3aa3-4a1c-b572-f8d40f122b2b/athhna-moyseio-69000-50,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-epaggelmatikon-xoron/efcd66ce-acac-4278-ac7b-88611520720a/ilion-michelh-650000-750,http 302 -> https://www.xe.gr/property/r/poliseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/24af3242-41f6-40c2-85f5-5786b96909eb/glyka-nera-plagia-ymhttoy-320000-585,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/5a4be498-6c58-4f07-8dc3-9acb1ad73c9a/acharnes-mposkiza-135000-444,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/9a810411-0421-455c-9544-fc863a744749/acharnes-megala-schoina-a-95000-447,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/b0883279-2734-4765-8b1b-b1b20a09de6d/perani-50000-400,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-gis-oikopedon/eb840454-ccdc-4d9e-baa2-6cba9303671d/acharnes-megala-schoina-a-120000-645,http 302 -> https://www.xe.gr/property/r/poliseis-gis-oikopedon
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/043a2001-cfc4-439a-a84c-44de6d69b869/athhna-plateia-viktwrias-70000-37,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/0e6263cb-d964-4c13-8332-05d7398cd8fd/neos-voytzas-2300000-525,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,ependytiki.gr,https://www.ependytiki.gr/property/27875,http 404
+2027-01-01,realestateone.gr,https://realestateone.gr/el/property/1556310,redirects to https://realestateone.gr/el/404
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/520807,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/307363,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/401319,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/526416,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/536585,sold / not available
+2027-01-01,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=71811058-d49a-46c8-857c-32698dc8c258,redirects to https://bee-realestate.gr/errorPage
