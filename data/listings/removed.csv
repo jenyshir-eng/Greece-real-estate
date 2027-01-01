@@ -13199,3 +13199,21 @@ date,source_domain,url,reason
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/387345,sold / not available
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/387344,sold / not available
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/536076,sold / not available
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/a24e106c-edf6-4393-8f07-0667c90004bf/nikhth-190000-64,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b21f92bb-eaa7-484c-897d-c3ffeb8dcafe/kalamaria-250000-75,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/b7bde8c0-24db-4e29-b914-a239f6bc21f7/thessalonikh-kentro-190000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/bd9aead7-1474-4203-bd33-e691a5eebe28/neapolh-170000-95,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122045,http 404
+2027-01-01,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/122044,http 404
+2027-01-01,acb.gr,https://plrealestate.gr/property/7669,http 410
+2027-01-01,greenandgrey.gr,https://www.greenandgrey.gr/property/3472,http 410
+2027-01-01,georgakos.com,https://www.georgakos.com/property/40168,http 410
+2027-01-01,propertyexperts.gr,https://www.propertyexperts.gr/property/6171,http 410
+2027-01-01,progresorealestate.gr,https://www.progresorealestate.gr/property/4327,http 404
+2027-01-01,thehacienda.gr,https://www.thehacienda.gr/property/7373,http 404
+2027-01-01,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12349,http 410
+2027-01-01,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12350,http 410
+2027-01-01,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12373,http 410
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/520440,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/541699,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/522660,sold / not available
