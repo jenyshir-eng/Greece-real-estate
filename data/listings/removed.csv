@@ -13224,3 +13224,18 @@ date,source_domain,url,reason
 2027-01-01,pro-capital.gr,https://www.pro-capital.gr/property/7072,http 410
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/539689,sold / not available
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/542192,sold / not available
+2027-01-01,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/fdec3845-6dec-4f78-b915-a866d3da3c91/thessalonikh-ntepw-210000-64,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/133228e0-2555-431d-aea5-4e887943594f/kalamaria-3000-220,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/4454b8b7-dbeb-4d58-a0bf-6b381df34d79/thessalonikh-kentro-1000-100,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-epaggelmatikon-xoron/cb979c86-3afa-4041-859b-d92d64b05df5/thessalonikh-kentro-700-80,http 302 -> https://www.xe.gr/property/r/enoikiaseis-epaggelmatikon-xoron
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/13b255bd-237e-43ab-9ddc-2074b57c5ba3/thessalonikh-xhrokrhnh-450-30,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/19dcd78f-1230-42f2-a094-39f5cf7af7d4/thessalonikh-kentro-1600-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/23778544-a54b-409b-941c-d7f3d10753cb/thessalonikh-anw-toympa-430-55,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/506b7205-c2d5-4cc5-9796-a2b640d05423/thessalonikh-falhro-550-52,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/607d32e4-7fa9-404a-81c5-e8eab9a8a4ab/eleytherio-kordelio-520-78,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-01,lamprakirealestate.gr,https://lamprakirealestate.gr/property/14423,http 410
+2027-01-01,thessaloniki-realestate.gr,https://www.thessaloniki-realestate.gr/property/%ce%bf%ce%b9%ce%ba%cf%8c%cf%80%ce%b5%ce%b4%ce%bf-%cf%80%ce%bf%ce%bb%ce%af%cf%87%ce%bd%ce%b7-3-2681/,http 404
+2027-01-01,invista.gr,https://invista.gr/57757/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%91%CE%B3%CE%AF%CE%B1-%CE%A4%CF%81%CE%B9%CE%AC%CE%B4%CE%B1,http 404
+2027-01-01,invista.gr,https://invista.gr/57757/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%91%CE%B3%CE%AF%CE%B1-%CE%A4%CF%81%CE%B9%CE%AC%CE%B4%CE%B1?locale=en_US,http 404
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/543760,sold / not available
+2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/43658,sold / not available
