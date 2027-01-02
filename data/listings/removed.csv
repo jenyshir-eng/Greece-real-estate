@@ -13239,3 +13239,30 @@ date,source_domain,url,reason
 2027-01-01,invista.gr,https://invista.gr/57757/%CE%93%CE%BA%CE%B1%CF%81%CF%83%CE%BF%CE%BD%CE%B9%CE%AD%CF%81%CE%B1-%CE%91%CE%B3%CE%AF%CE%B1-%CE%A4%CF%81%CE%B9%CE%AC%CE%B4%CE%B1?locale=en_US,http 404
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/543760,sold / not available
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/43658,sold / not available
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/752b0dd2-e225-49d1-98fd-f07839714f00/thessalonikh-analhpsh-700-55,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/7845b8b7-7ac6-49de-8360-f0df1e5561c6/pylaia-350-25,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/78ffea4e-1ae7-43c5-bebf-48ae97b24353/thessalonikh-kentro-400-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/8c10ee86-7d5e-493c-9cbb-0d5ecea3aead/thessalonikh-ntepw-650-55,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/8e421b7a-082e-4b3c-a09a-8752bb87aaa4/peraia-450-55,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/946bbb25-b547-489e-aaf7-b691542777ad/thermh-1400-120,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9c80844f-b039-4896-8045-0e87a7b97a76/kalamaria-2500-120,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/9cfdf088-f8a4-4388-b34b-1dd038d0fe5f/thessalonikh-ntepw-850-100,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/a0a697cd-86e5-41f6-b517-894d406a33eb/thessalonikh-kentro-650-30,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/af92e1e4-35f7-4f6c-bdf2-dbbddf688c87/panorama-990-200,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b37d0219-8520-4c08-b661-072d2ed29db1/thessalonikh-anw-toympa-550-57,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/b678cc32-83a9-42d3-b0b9-df7fc63aac08/thessalonikh-katw-toympa-570-55,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/ba8cd4f1-69e6-4d20-96a7-ae88f6f5ff3f/thessalonikh-charilaoy-650-65,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/bc3224f5-e1f0-4f7b-962f-3e7a1389ca5f/thessalonikh-anw-polh-850-72,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/bc32325e-4f06-43b9-816c-7cfd9deca87b/thessalonikh-anw-polh-600-75,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/c7a6d894-6bef-4ec3-8423-2bb66ef8c226/thessalonikh-vardarh-650-85,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/cb27394a-79d5-454a-b703-20e0099b50a0/thessalonikh-dikasthria-450-34,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/enoikiaseis-katoikion/e901769c-1c01-42e5-b96a-2ea39b472fae/thessalonikh-anw-polh-350-45,http 302 -> https://www.xe.gr/property/r/enoikiaseis-katoikion
+2027-01-02,eliteps.gr,https://eliteps.gr/el/property/9808,http 404
+2027-01-02,eliteps.gr,https://eliteps.gr/sq/property/9808,http 404
+2027-01-02,arcusrealestate.gr,https://arcusrealestate.gr/el/properties/123307,http 404
+2027-01-02,zikashouse.gr,https://www.zikashouse.gr/property/312,http 410
+2027-01-02,nore.gr,https://nore.gr/property/19884,http 410
+2027-01-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12348,http 410
+2027-01-02,ependitikiaigaiou.gr,https://www.ependitikiaigaiou.gr/property/12351,http 410
+2027-01-02,skoreal.gr,https://skoreal.gr/property/23368,http 410
+2027-01-02,goldenhome.gr,https://goldenhome.gr/property/view/511525,sold / not available
