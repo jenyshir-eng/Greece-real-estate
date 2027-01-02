@@ -26050,6 +26050,7 @@ https://spitionline.gr/el/listings/1346227
 https://spitionline.gr/el/listings/1346379
 https://spitionline.gr/el/listings/1346406
 https://spitionline.gr/el/listings/1346647
+https://spitionline.gr/el/listings/1346797
 https://spitionline.gr/el/listings/255649
 https://spitionline.gr/el/listings/256174
 https://spitionline.gr/el/listings/256175
@@ -32595,6 +32596,7 @@ https://www.alphadeal.gr/el/properties/2837082
 https://www.alphadeal.gr/el/properties/2854140
 https://www.alphadeal.gr/el/properties/2857803
 https://www.alphadeal.gr/el/properties/2894276
+https://www.alphadeal.gr/el/properties/2897671
 https://www.ambassador.estate/property/1104
 https://www.ambassador.estate/property/1234/Diamerisma-Pagkrati
 https://www.ambassador.estate/property/1368
@@ -37757,6 +37759,14 @@ https://www.epreal.gr/el/properties/1478427
 https://www.epreal.gr/el/properties/1478836
 https://www.epreal.gr/el/properties/1479424
 https://www.epreal.gr/el/properties/1479708
+https://www.epreal.gr/el/properties/1479850
+https://www.epreal.gr/el/properties/1479851
+https://www.epreal.gr/el/properties/1479856
+https://www.epreal.gr/el/properties/1479857
+https://www.epreal.gr/el/properties/1479862
+https://www.epreal.gr/el/properties/1480131
+https://www.epreal.gr/el/properties/1480142
+https://www.epreal.gr/el/properties/1480147
 https://www.epreal.gr/el/properties/1483480
 https://www.epreal.gr/el/properties/1485889
 https://www.epreal.gr/el/properties/1485913
@@ -37999,6 +38009,7 @@ https://www.equalestate.gr/el/properties/2656695
 https://www.equalestate.gr/el/properties/2661788
 https://www.equalestate.gr/el/properties/2668346
 https://www.equalestate.gr/el/properties/2680324
+https://www.equalestate.gr/el/properties/2688645
 https://www.equalestate.gr/el/properties/2697898
 https://www.equalestate.gr/el/properties/2699500
 https://www.equalestate.gr/el/properties/2716386
@@ -38008,6 +38019,7 @@ https://www.equalestate.gr/el/properties/2721627
 https://www.equalestate.gr/el/properties/2722249
 https://www.equalestate.gr/el/properties/2741679
 https://www.equalestate.gr/el/properties/2741702
+https://www.equalestate.gr/el/properties/2742286
 https://www.equalestate.gr/el/properties/2754362
 https://www.equalestate.gr/el/properties/2834136
 https://www.equalestate.gr/el/properties/2836685
@@ -47195,6 +47207,7 @@ https://www.impr.gr/property/1136
 https://www.impr.gr/property/1142
 https://www.impr.gr/property/1143
 https://www.impr.gr/property/1164
+https://www.impr.gr/property/1212
 https://www.impr.gr/property/1215
 https://www.impr.gr/property/1244
 https://www.impr.gr/property/1245
@@ -47202,6 +47215,7 @@ https://www.impr.gr/property/131
 https://www.impr.gr/property/1329
 https://www.impr.gr/property/1525
 https://www.impr.gr/property/1666
+https://www.impr.gr/property/1839
 https://www.impr.gr/property/190/Oikopedo-Chalandri
 https://www.impr.gr/property/1903
 https://www.impr.gr/property/1997
@@ -47227,8 +47241,11 @@ https://www.impr.gr/property/2350
 https://www.impr.gr/property/2351
 https://www.impr.gr/property/2358
 https://www.impr.gr/property/2359
+https://www.impr.gr/property/2413
 https://www.impr.gr/property/2479
+https://www.impr.gr/property/2480
 https://www.impr.gr/property/2482
+https://www.impr.gr/property/2483
 https://www.impr.gr/property/2492
 https://www.impr.gr/property/2500
 https://www.impr.gr/property/2507
@@ -52678,16 +52695,23 @@ https://www.oikostegastiki.gr/property/305586
 https://www.oikostegastiki.gr/property/305587
 https://www.oikostegastiki.gr/property/310262
 https://www.oikostegastiki.gr/property/316978
+https://www.oikostegastiki.gr/property/319476
 https://www.oikostegastiki.gr/property/320024
 https://www.oikostegastiki.gr/property/320026
+https://www.oikostegastiki.gr/property/321838
 https://www.oikostegastiki.gr/property/322792
+https://www.oikostegastiki.gr/property/325993
+https://www.oikostegastiki.gr/property/327845
 https://www.oikostegastiki.gr/property/327854
 https://www.oikostegastiki.gr/property/328845
 https://www.oikostegastiki.gr/property/328859
 https://www.oikostegastiki.gr/property/328927
 https://www.oikostegastiki.gr/property/329523
+https://www.oikostegastiki.gr/property/334125
 https://www.oikostegastiki.gr/property/342256
 https://www.oikostegastiki.gr/property/342542
+https://www.oikostegastiki.gr/property/342784
+https://www.oikostegastiki.gr/property/342785
 https://www.oikostegastiki.gr/property/343045
 https://www.oikostegastiki.gr/property/343384
 https://www.oikostegastiki.gr/property/343665
@@ -73522,6 +73546,7 @@ https://www.spiti24.gr/akinito/21438643
 https://www.spiti24.gr/akinito/21438645
 https://www.spiti24.gr/akinito/21438649
 https://www.spiti24.gr/akinito/21438651
+https://www.spiti24.gr/akinito/21438654
 https://www.spiti24.gr/akinito/21446341
 https://www.spiti24.gr/akinito/21446343
 https://www.spiti24.gr/akinito/21446388
@@ -73670,6 +73695,7 @@ https://www.spiti24.gr/akinito/21462496
 https://www.spiti24.gr/akinito/21462509
 https://www.spiti24.gr/akinito/21462568
 https://www.spiti24.gr/akinito/21469800
+https://www.spiti24.gr/akinito/21469840
 https://www.spiti24.gr/akinito/21469845
 https://www.spiti24.gr/akinito/21469858
 https://www.spiti24.gr/akinito/21469875
@@ -73710,6 +73736,7 @@ https://www.spiti24.gr/akinito/21479912
 https://www.spiti24.gr/akinito/21479916
 https://www.spiti24.gr/akinito/21479955
 https://www.spiti24.gr/akinito/21479972
+https://www.spiti24.gr/akinito/21479978
 https://www.spiti24.gr/akinito/21479989
 https://www.spiti24.gr/akinito/21479997
 https://www.spiti24.gr/akinito/21480027
@@ -73770,6 +73797,7 @@ https://www.spiti24.gr/akinito/21487525
 https://www.spiti24.gr/akinito/21487526
 https://www.spiti24.gr/akinito/21487541
 https://www.spiti24.gr/akinito/21487547
+https://www.spiti24.gr/akinito/21487560
 https://www.spiti24.gr/akinito/21487568
 https://www.spiti24.gr/akinito/21487570
 https://www.spiti24.gr/akinito/21487612
@@ -74105,6 +74133,7 @@ https://www.spiti24.gr/akinito/21552808
 https://www.spiti24.gr/akinito/21552811
 https://www.spiti24.gr/akinito/21552905
 https://www.spiti24.gr/akinito/21552915
+https://www.spiti24.gr/akinito/21553032
 https://www.spiti24.gr/akinito/21553034
 https://www.spiti24.gr/akinito/21553074
 https://www.spiti24.gr/akinito/21553118
@@ -74285,6 +74314,7 @@ https://www.spiti24.gr/akinito/21576030
 https://www.spiti24.gr/akinito/21576033
 https://www.spiti24.gr/akinito/21576161
 https://www.spiti24.gr/akinito/21576230
+https://www.spiti24.gr/akinito/21576506
 https://www.spiti24.gr/akinito/21576932
 https://www.spiti24.gr/akinito/21577062
 https://www.spiti24.gr/akinito/21577099
@@ -74342,6 +74372,7 @@ https://www.spiti24.gr/akinito/21588834
 https://www.spiti24.gr/akinito/21588860
 https://www.spiti24.gr/akinito/21588881
 https://www.spiti24.gr/akinito/21588936
+https://www.spiti24.gr/akinito/21589008
 https://www.spiti24.gr/akinito/21589110
 https://www.spiti24.gr/akinito/21589156
 https://www.spiti24.gr/akinito/21589157
@@ -80176,6 +80207,7 @@ https://www.spitogatos.gr/aggelia/1121327284
 https://www.spitogatos.gr/aggelia/1121327294
 https://www.spitogatos.gr/aggelia/1121327384
 https://www.spitogatos.gr/aggelia/1121327544
+https://www.spitogatos.gr/aggelia/1121327557
 https://www.spitogatos.gr/aggelia/1121328330
 https://www.spitogatos.gr/aggelia/1121328697
 https://www.spitogatos.gr/aggelia/1121329275
@@ -81346,7 +81378,13 @@ https://www.spitogatos.gr/aggelia/1121430084
 https://www.spitogatos.gr/aggelia/1121430101
 https://www.spitogatos.gr/aggelia/1121430234
 https://www.spitogatos.gr/aggelia/1121430249
+https://www.spitogatos.gr/aggelia/1121430262
+https://www.spitogatos.gr/aggelia/1121430270
+https://www.spitogatos.gr/aggelia/1121430272
+https://www.spitogatos.gr/aggelia/1121430274
+https://www.spitogatos.gr/aggelia/1121430279
 https://www.spitogatos.gr/aggelia/1121430287
+https://www.spitogatos.gr/aggelia/1121430293
 https://www.spitogatos.gr/aggelia/1121431852
 https://www.spitogatos.gr/aggelia/1121431853
 https://www.spitogatos.gr/aggelia/1121431872
@@ -81358,9 +81396,12 @@ https://www.spitogatos.gr/aggelia/1121432104
 https://www.spitogatos.gr/aggelia/1121432118
 https://www.spitogatos.gr/aggelia/1121432119
 https://www.spitogatos.gr/aggelia/1121432120
+https://www.spitogatos.gr/aggelia/1121432155
 https://www.spitogatos.gr/aggelia/1121433573
 https://www.spitogatos.gr/aggelia/1121434516
+https://www.spitogatos.gr/aggelia/1121435155
 https://www.spitogatos.gr/aggelia/1121435201
+https://www.spitogatos.gr/aggelia/1121435270
 https://www.spitogatos.gr/aggelia/1121435378
 https://www.spitogatos.gr/aggelia/1121435390
 https://www.spitogatos.gr/aggelia/1121435435
@@ -81368,6 +81409,7 @@ https://www.spitogatos.gr/aggelia/1121435472
 https://www.spitogatos.gr/aggelia/1121435477
 https://www.spitogatos.gr/aggelia/1121435483
 https://www.spitogatos.gr/aggelia/1121435493
+https://www.spitogatos.gr/aggelia/1121435518
 https://www.spitogatos.gr/aggelia/1121435529
 https://www.spitogatos.gr/aggelia/1121435665
 https://www.spitogatos.gr/aggelia/1121435666
@@ -81393,6 +81435,7 @@ https://www.spitogatos.gr/aggelia/1121436251
 https://www.spitogatos.gr/aggelia/1121436269
 https://www.spitogatos.gr/aggelia/1121436372
 https://www.spitogatos.gr/aggelia/1121436425
+https://www.spitogatos.gr/aggelia/1121436555
 https://www.spitogatos.gr/aggelia/1121436567
 https://www.spitogatos.gr/aggelia/1121436739
 https://www.spitogatos.gr/aggelia/1121436769
@@ -81402,6 +81445,7 @@ https://www.spitogatos.gr/aggelia/1121436793
 https://www.spitogatos.gr/aggelia/1121436797
 https://www.spitogatos.gr/aggelia/1121436912
 https://www.spitogatos.gr/aggelia/1121436917
+https://www.spitogatos.gr/aggelia/1121436921
 https://www.spitogatos.gr/aggelia/1121437001
 https://www.spitogatos.gr/aggelia/1121437058
 https://www.spitogatos.gr/aggelia/1121437224
@@ -81409,6 +81453,7 @@ https://www.spitogatos.gr/aggelia/1121437258
 https://www.spitogatos.gr/aggelia/1121437278
 https://www.spitogatos.gr/aggelia/1121437353
 https://www.spitogatos.gr/aggelia/1121437387
+https://www.spitogatos.gr/aggelia/1121437503
 https://www.spitogatos.gr/aggelia/1121437505
 https://www.spitogatos.gr/aggelia/1121437544
 https://www.spitogatos.gr/aggelia/1121437545
@@ -81416,6 +81461,8 @@ https://www.spitogatos.gr/aggelia/1121437640
 https://www.spitogatos.gr/aggelia/1121437668
 https://www.spitogatos.gr/aggelia/1121437713
 https://www.spitogatos.gr/aggelia/1121437735
+https://www.spitogatos.gr/aggelia/1121437795
+https://www.spitogatos.gr/aggelia/1121437820
 https://www.spitogatos.gr/aggelia/1121437937
 https://www.spitogatos.gr/aggelia/1121438040
 https://www.spitogatos.gr/aggelia/1121438050
@@ -81477,6 +81524,7 @@ https://www.spitogatos.gr/aggelia/1121444874
 https://www.spitogatos.gr/aggelia/1121444960
 https://www.spitogatos.gr/aggelia/1121445002
 https://www.spitogatos.gr/aggelia/1121445020
+https://www.spitogatos.gr/aggelia/1121445024
 https://www.spitogatos.gr/aggelia/1121445047
 https://www.spitogatos.gr/aggelia/1121445183
 https://www.spitogatos.gr/aggelia/1121445193
@@ -81503,6 +81551,7 @@ https://www.spitogatos.gr/aggelia/1121446123
 https://www.spitogatos.gr/aggelia/1121446151
 https://www.spitogatos.gr/aggelia/1121446159
 https://www.spitogatos.gr/aggelia/1121446168
+https://www.spitogatos.gr/aggelia/1121446207
 https://www.spitogatos.gr/aggelia/1121446251
 https://www.spitogatos.gr/aggelia/1121446263
 https://www.spitogatos.gr/aggelia/1121446277
@@ -81609,6 +81658,7 @@ https://www.spitogatos.gr/aggelia/1121454685
 https://www.spitogatos.gr/aggelia/1121455947
 https://www.spitogatos.gr/aggelia/1121455956
 https://www.spitogatos.gr/aggelia/1121456129
+https://www.spitogatos.gr/aggelia/1121456149
 https://www.spitogatos.gr/aggelia/1121456216
 https://www.spitogatos.gr/aggelia/1121456271
 https://www.spitogatos.gr/aggelia/1121456335
@@ -81635,6 +81685,7 @@ https://www.spitogatos.gr/aggelia/1121456847
 https://www.spitogatos.gr/aggelia/1121456851
 https://www.spitogatos.gr/aggelia/1121456853
 https://www.spitogatos.gr/aggelia/1121456897
+https://www.spitogatos.gr/aggelia/1121456942
 https://www.spitogatos.gr/aggelia/1121456974
 https://www.spitogatos.gr/aggelia/1121456977
 https://www.spitogatos.gr/aggelia/1121456991
@@ -81705,6 +81756,7 @@ https://www.spitogatos.gr/aggelia/1121461918
 https://www.spitogatos.gr/aggelia/1121461919
 https://www.spitogatos.gr/aggelia/1121461976
 https://www.spitogatos.gr/aggelia/1121462015
+https://www.spitogatos.gr/aggelia/1121462117
 https://www.spitogatos.gr/aggelia/1121462212
 https://www.spitogatos.gr/aggelia/1121462215
 https://www.spitogatos.gr/aggelia/1121462218
@@ -81840,6 +81892,7 @@ https://www.spitogatos.gr/aggelia/1121478257
 https://www.spitogatos.gr/aggelia/1121478291
 https://www.spitogatos.gr/aggelia/1121478348
 https://www.spitogatos.gr/aggelia/1121478374
+https://www.spitogatos.gr/aggelia/1121478392
 https://www.spitogatos.gr/aggelia/1121478403
 https://www.spitogatos.gr/aggelia/1121478465
 https://www.spitogatos.gr/aggelia/1121478634
@@ -81864,6 +81917,7 @@ https://www.spitogatos.gr/aggelia/1121479810
 https://www.spitogatos.gr/aggelia/1121479912
 https://www.spitogatos.gr/aggelia/1121479972
 https://www.spitogatos.gr/aggelia/1121480143
+https://www.spitogatos.gr/aggelia/1121480149
 https://www.spitogatos.gr/aggelia/1121480153
 https://www.spitogatos.gr/aggelia/1121480286
 https://www.spitogatos.gr/aggelia/1121480405
@@ -81876,6 +81930,7 @@ https://www.spitogatos.gr/aggelia/1121480507
 https://www.spitogatos.gr/aggelia/1121480959
 https://www.spitogatos.gr/aggelia/1121481432
 https://www.spitogatos.gr/aggelia/1121482007
+https://www.spitogatos.gr/aggelia/1121483326
 https://www.spitogatos.gr/aggelia/1121483383
 https://www.spitogatos.gr/aggelia/1121484464
 https://www.spitogatos.gr/aggelia/1121484471
@@ -81895,6 +81950,7 @@ https://www.spitogatos.gr/aggelia/1121485066
 https://www.spitogatos.gr/aggelia/1121485160
 https://www.spitogatos.gr/aggelia/1121485178
 https://www.spitogatos.gr/aggelia/1121485202
+https://www.spitogatos.gr/aggelia/1121485211
 https://www.spitogatos.gr/aggelia/1121485246
 https://www.spitogatos.gr/aggelia/1121485249
 https://www.spitogatos.gr/aggelia/1121485256
@@ -81975,6 +82031,7 @@ https://www.spitogatos.gr/aggelia/1121492499
 https://www.spitogatos.gr/aggelia/1121492623
 https://www.spitogatos.gr/aggelia/1121492797
 https://www.spitogatos.gr/aggelia/1121492823
+https://www.spitogatos.gr/aggelia/1121492958
 https://www.spitogatos.gr/aggelia/1121492996
 https://www.spitogatos.gr/aggelia/1121493022
 https://www.spitogatos.gr/aggelia/1121493070
@@ -81986,6 +82043,7 @@ https://www.spitogatos.gr/aggelia/1121493574
 https://www.spitogatos.gr/aggelia/1121493612
 https://www.spitogatos.gr/aggelia/1121493649
 https://www.spitogatos.gr/aggelia/1121493655
+https://www.spitogatos.gr/aggelia/1121493674
 https://www.spitogatos.gr/aggelia/1121493717
 https://www.spitogatos.gr/aggelia/1121493783
 https://www.spitogatos.gr/aggelia/1121493815
@@ -82057,15 +82115,19 @@ https://www.spitogatos.gr/aggelia/1121498856
 https://www.spitogatos.gr/aggelia/1121498873
 https://www.spitogatos.gr/aggelia/1121498983
 https://www.spitogatos.gr/aggelia/1121499169
+https://www.spitogatos.gr/aggelia/1121499183
 https://www.spitogatos.gr/aggelia/1121499194
 https://www.spitogatos.gr/aggelia/1121499204
+https://www.spitogatos.gr/aggelia/1121499206
 https://www.spitogatos.gr/aggelia/1121499218
+https://www.spitogatos.gr/aggelia/1121499285
 https://www.spitogatos.gr/aggelia/1121499485
 https://www.spitogatos.gr/aggelia/1121499527
 https://www.spitogatos.gr/aggelia/1121499626
 https://www.spitogatos.gr/aggelia/1121499670
 https://www.spitogatos.gr/aggelia/1121499675
 https://www.spitogatos.gr/aggelia/1121499694
+https://www.spitogatos.gr/aggelia/1121500278
 https://www.spitogatos.gr/aggelia/1121500831
 https://www.spitogatos.gr/aggelia/1121500849
 https://www.spitogatos.gr/aggelia/1121500949
@@ -82250,6 +82312,7 @@ https://www.spitogatos.gr/aggelia/1121515429
 https://www.spitogatos.gr/aggelia/1121515435
 https://www.spitogatos.gr/aggelia/1121515607
 https://www.spitogatos.gr/aggelia/1121515610
+https://www.spitogatos.gr/aggelia/1121515670
 https://www.spitogatos.gr/aggelia/1121515702
 https://www.spitogatos.gr/aggelia/1121515706
 https://www.spitogatos.gr/aggelia/1121515735
@@ -82283,6 +82346,7 @@ https://www.spitogatos.gr/aggelia/1121517413
 https://www.spitogatos.gr/aggelia/1121517567
 https://www.spitogatos.gr/aggelia/1121517605
 https://www.spitogatos.gr/aggelia/1121518910
+https://www.spitogatos.gr/aggelia/1121518972
 https://www.spitogatos.gr/aggelia/1121518975
 https://www.spitogatos.gr/aggelia/1121519879
 https://www.spitogatos.gr/aggelia/1121519966
@@ -82323,6 +82387,7 @@ https://www.spitogatos.gr/aggelia/1121522806
 https://www.spitogatos.gr/aggelia/1121522838
 https://www.spitogatos.gr/aggelia/1121522896
 https://www.spitogatos.gr/aggelia/1121522913
+https://www.spitogatos.gr/aggelia/1121523030
 https://www.spitogatos.gr/aggelia/1121523121
 https://www.spitogatos.gr/aggelia/1121523133
 https://www.spitogatos.gr/aggelia/1121523151
@@ -82536,6 +82601,7 @@ https://www.spitogatos.gr/aggelia/1121543254
 https://www.spitogatos.gr/aggelia/1121543275
 https://www.spitogatos.gr/aggelia/1121543295
 https://www.spitogatos.gr/aggelia/1121543319
+https://www.spitogatos.gr/aggelia/1121543353
 https://www.spitogatos.gr/aggelia/1121543359
 https://www.spitogatos.gr/aggelia/1121543578
 https://www.spitogatos.gr/aggelia/1121543638
@@ -82654,6 +82720,7 @@ https://www.spitogatos.gr/aggelia/1121555968
 https://www.spitogatos.gr/aggelia/1121556015
 https://www.spitogatos.gr/aggelia/1121556063
 https://www.spitogatos.gr/aggelia/1121556073
+https://www.spitogatos.gr/aggelia/1121556135
 https://www.spitogatos.gr/aggelia/1121556216
 https://www.spitogatos.gr/aggelia/1121556227
 https://www.spitogatos.gr/aggelia/1121556416
@@ -82882,6 +82949,7 @@ https://www.spitogatos.gr/aggelia/1121583157
 https://www.spitogatos.gr/aggelia/1121583162
 https://www.spitogatos.gr/aggelia/1121583192
 https://www.spitogatos.gr/aggelia/1121585348
+https://www.spitogatos.gr/aggelia/1121586563
 https://www.spitogatos.gr/aggelia/1121586629
 https://www.spitogatos.gr/aggelia/1121586660
 https://www.spitogatos.gr/aggelia/1121586695
@@ -82998,6 +83066,7 @@ https://www.spitogatos.gr/aggelia/1121596310
 https://www.spitogatos.gr/aggelia/1121596317
 https://www.spitogatos.gr/aggelia/1121596337
 https://www.spitogatos.gr/aggelia/1121596342
+https://www.spitogatos.gr/aggelia/1121596445
 https://www.spitogatos.gr/aggelia/1121596530
 https://www.spitogatos.gr/aggelia/1121596533
 https://www.spitogatos.gr/aggelia/1121596540
@@ -83010,6 +83079,9 @@ https://www.spitogatos.gr/aggelia/1121596582
 https://www.spitogatos.gr/aggelia/1121596761
 https://www.spitogatos.gr/aggelia/1121597273
 https://www.spitogatos.gr/aggelia/1121597280
+https://www.spitogatos.gr/aggelia/1121598369
+https://www.spitogatos.gr/aggelia/1121598506
+https://www.spitogatos.gr/aggelia/1121598547
 https://www.spitogatos.gr/aggelia/116723414
 https://www.spitogatos.gr/aggelia/116817419
 https://www.spitogatos.gr/aggelia/117886889
@@ -83874,6 +83946,7 @@ https://www.spitogatos.gr/aggelia/2221445803
 https://www.spitogatos.gr/aggelia/2221445809
 https://www.spitogatos.gr/aggelia/2221445828
 https://www.spitogatos.gr/aggelia/2221446321
+https://www.spitogatos.gr/aggelia/2221449254
 https://www.spitogatos.gr/aggelia/2221449576
 https://www.spitogatos.gr/aggelia/2221450758
 https://www.spitogatos.gr/aggelia/2221454093
@@ -83918,6 +83991,7 @@ https://www.spitogatos.gr/aggelia/2221469670
 https://www.spitogatos.gr/aggelia/2221469675
 https://www.spitogatos.gr/aggelia/2221469873
 https://www.spitogatos.gr/aggelia/2221469879
+https://www.spitogatos.gr/aggelia/2221470417
 https://www.spitogatos.gr/aggelia/2221477396
 https://www.spitogatos.gr/aggelia/2221477603
 https://www.spitogatos.gr/aggelia/2221478318
@@ -83983,6 +84057,7 @@ https://www.spitogatos.gr/aggelia/2221543083
 https://www.spitogatos.gr/aggelia/2221543150
 https://www.spitogatos.gr/aggelia/2221543642
 https://www.spitogatos.gr/aggelia/2221546557
+https://www.spitogatos.gr/aggelia/2221548103
 https://www.spitogatos.gr/aggelia/2221548282
 https://www.spitogatos.gr/aggelia/2221548396
 https://www.spitogatos.gr/aggelia/2221548553
@@ -88863,12 +88938,14 @@ https://www.tospitimou.gr/akinito/21421473
 https://www.tospitimou.gr/akinito/21421499
 https://www.tospitimou.gr/akinito/21421518
 https://www.tospitimou.gr/akinito/21424253
+https://www.tospitimou.gr/akinito/21424294
 https://www.tospitimou.gr/akinito/21424633
 https://www.tospitimou.gr/akinito/21425935
 https://www.tospitimou.gr/akinito/21428736
 https://www.tospitimou.gr/akinito/21428828
 https://www.tospitimou.gr/akinito/21428835
 https://www.tospitimou.gr/akinito/21428848
+https://www.tospitimou.gr/akinito/21428851
 https://www.tospitimou.gr/akinito/21428854
 https://www.tospitimou.gr/akinito/21428968
 https://www.tospitimou.gr/akinito/21429166
@@ -88896,6 +88973,7 @@ https://www.tospitimou.gr/akinito/21429548
 https://www.tospitimou.gr/akinito/21429564
 https://www.tospitimou.gr/akinito/21429574
 https://www.tospitimou.gr/akinito/21429592
+https://www.tospitimou.gr/akinito/21429610
 https://www.tospitimou.gr/akinito/21429666
 https://www.tospitimou.gr/akinito/21429691
 https://www.tospitimou.gr/akinito/21429730
@@ -88938,6 +89016,7 @@ https://www.tospitimou.gr/akinito/21437744
 https://www.tospitimou.gr/akinito/21437750
 https://www.tospitimou.gr/akinito/21437759
 https://www.tospitimou.gr/akinito/21437795
+https://www.tospitimou.gr/akinito/21437907
 https://www.tospitimou.gr/akinito/21437951
 https://www.tospitimou.gr/akinito/21437982
 https://www.tospitimou.gr/akinito/21438040
@@ -88972,6 +89051,7 @@ https://www.tospitimou.gr/akinito/21438638
 https://www.tospitimou.gr/akinito/21438639
 https://www.tospitimou.gr/akinito/21438643
 https://www.tospitimou.gr/akinito/21438645
+https://www.tospitimou.gr/akinito/21438654
 https://www.tospitimou.gr/akinito/21441463
 https://www.tospitimou.gr/akinito/21441823
 https://www.tospitimou.gr/akinito/21442394
@@ -89042,6 +89122,7 @@ https://www.tospitimou.gr/akinito/21449569
 https://www.tospitimou.gr/akinito/21449726
 https://www.tospitimou.gr/akinito/21449828
 https://www.tospitimou.gr/akinito/21449910
+https://www.tospitimou.gr/akinito/21449924
 https://www.tospitimou.gr/akinito/21449980
 https://www.tospitimou.gr/akinito/21450000
 https://www.tospitimou.gr/akinito/21450177
@@ -89113,6 +89194,7 @@ https://www.tospitimou.gr/akinito/21454136
 https://www.tospitimou.gr/akinito/21454137
 https://www.tospitimou.gr/akinito/21454157
 https://www.tospitimou.gr/akinito/21454233
+https://www.tospitimou.gr/akinito/21454399
 https://www.tospitimou.gr/akinito/21454437
 https://www.tospitimou.gr/akinito/21454464
 https://www.tospitimou.gr/akinito/21454530
@@ -89140,11 +89222,13 @@ https://www.tospitimou.gr/akinito/21461542
 https://www.tospitimou.gr/akinito/21461551
 https://www.tospitimou.gr/akinito/21461708
 https://www.tospitimou.gr/akinito/21461710
+https://www.tospitimou.gr/akinito/21461711
 https://www.tospitimou.gr/akinito/21461715
 https://www.tospitimou.gr/akinito/21461738
 https://www.tospitimou.gr/akinito/21461775
 https://www.tospitimou.gr/akinito/21461795
 https://www.tospitimou.gr/akinito/21461819
+https://www.tospitimou.gr/akinito/21461824
 https://www.tospitimou.gr/akinito/21461841
 https://www.tospitimou.gr/akinito/21461858
 https://www.tospitimou.gr/akinito/21461874
@@ -89180,6 +89264,7 @@ https://www.tospitimou.gr/akinito/21465603
 https://www.tospitimou.gr/akinito/21468164
 https://www.tospitimou.gr/akinito/21468449
 https://www.tospitimou.gr/akinito/21468511
+https://www.tospitimou.gr/akinito/21468533
 https://www.tospitimou.gr/akinito/21468539
 https://www.tospitimou.gr/akinito/21468621
 https://www.tospitimou.gr/akinito/21468718
@@ -89199,6 +89284,7 @@ https://www.tospitimou.gr/akinito/21469755
 https://www.tospitimou.gr/akinito/21469766
 https://www.tospitimou.gr/akinito/21469776
 https://www.tospitimou.gr/akinito/21469800
+https://www.tospitimou.gr/akinito/21469840
 https://www.tospitimou.gr/akinito/21469845
 https://www.tospitimou.gr/akinito/21469858
 https://www.tospitimou.gr/akinito/21469875
@@ -89220,6 +89306,7 @@ https://www.tospitimou.gr/akinito/21470199
 https://www.tospitimou.gr/akinito/21470227
 https://www.tospitimou.gr/akinito/21470228
 https://www.tospitimou.gr/akinito/21470229
+https://www.tospitimou.gr/akinito/21470233
 https://www.tospitimou.gr/akinito/21470245
 https://www.tospitimou.gr/akinito/21470271
 https://www.tospitimou.gr/akinito/21470309
@@ -89265,6 +89352,7 @@ https://www.tospitimou.gr/akinito/21479902
 https://www.tospitimou.gr/akinito/21479912
 https://www.tospitimou.gr/akinito/21479916
 https://www.tospitimou.gr/akinito/21479972
+https://www.tospitimou.gr/akinito/21479978
 https://www.tospitimou.gr/akinito/21479989
 https://www.tospitimou.gr/akinito/21480027
 https://www.tospitimou.gr/akinito/21480087
@@ -89335,6 +89423,7 @@ https://www.tospitimou.gr/akinito/21487525
 https://www.tospitimou.gr/akinito/21487526
 https://www.tospitimou.gr/akinito/21487541
 https://www.tospitimou.gr/akinito/21487547
+https://www.tospitimou.gr/akinito/21487560
 https://www.tospitimou.gr/akinito/21487612
 https://www.tospitimou.gr/akinito/21487615
 https://www.tospitimou.gr/akinito/21489777
@@ -89605,6 +89694,7 @@ https://www.tospitimou.gr/akinito/21531853
 https://www.tospitimou.gr/akinito/21531885
 https://www.tospitimou.gr/akinito/21531968
 https://www.tospitimou.gr/akinito/21531974
+https://www.tospitimou.gr/akinito/21532036
 https://www.tospitimou.gr/akinito/21532040
 https://www.tospitimou.gr/akinito/21532098
 https://www.tospitimou.gr/akinito/21532225
@@ -89643,6 +89733,7 @@ https://www.tospitimou.gr/akinito/21538400
 https://www.tospitimou.gr/akinito/21538464
 https://www.tospitimou.gr/akinito/21538674
 https://www.tospitimou.gr/akinito/21538894
+https://www.tospitimou.gr/akinito/21539215
 https://www.tospitimou.gr/akinito/21539257
 https://www.tospitimou.gr/akinito/21539280
 https://www.tospitimou.gr/akinito/21539563
@@ -89738,6 +89829,7 @@ https://www.tospitimou.gr/akinito/21548912
 https://www.tospitimou.gr/akinito/21549408
 https://www.tospitimou.gr/akinito/21549432
 https://www.tospitimou.gr/akinito/21549498
+https://www.tospitimou.gr/akinito/21549670
 https://www.tospitimou.gr/akinito/21549779
 https://www.tospitimou.gr/akinito/21549815
 https://www.tospitimou.gr/akinito/21550363
@@ -89763,6 +89855,7 @@ https://www.tospitimou.gr/akinito/21552778
 https://www.tospitimou.gr/akinito/21552791
 https://www.tospitimou.gr/akinito/21552905
 https://www.tospitimou.gr/akinito/21552915
+https://www.tospitimou.gr/akinito/21553032
 https://www.tospitimou.gr/akinito/21553034
 https://www.tospitimou.gr/akinito/21553074
 https://www.tospitimou.gr/akinito/21553119
@@ -89960,6 +90053,7 @@ https://www.tospitimou.gr/akinito/21582580
 https://www.tospitimou.gr/akinito/21582604
 https://www.tospitimou.gr/akinito/21582693
 https://www.tospitimou.gr/akinito/21582783
+https://www.tospitimou.gr/akinito/21582807
 https://www.tospitimou.gr/akinito/21582870
 https://www.tospitimou.gr/akinito/21582997
 https://www.tospitimou.gr/akinito/21583008
@@ -97652,6 +97746,7 @@ https://www.xe.gr/property/d/enoikiaseis-katoikion/23f4b462-f7d4-4389-b86d-9a128
 https://www.xe.gr/property/d/enoikiaseis-katoikion/24067ddd-10b0-4c6c-abed-ef70cd5e37d1/cholargos-tsakos-800-65
 https://www.xe.gr/property/d/enoikiaseis-katoikion/240f131f-407e-4b31-a75d-19dca22602b1/glyfada-anw-glyfada-1400-68
 https://www.xe.gr/property/d/enoikiaseis-katoikion/2429fd38-7056-4f71-8d59-0637a6d98639/voyla-nea-kalymnos-2200-140
+https://www.xe.gr/property/d/enoikiaseis-katoikion/2431df1b-6c22-4ae4-836e-bed4517e3254/chalandri-katw-chalandri-2300-145
 https://www.xe.gr/property/d/enoikiaseis-katoikion/2435c695-4e78-4f48-90c0-eb9e8830dc14/athhna-koliatsoy-350-30
 https://www.xe.gr/property/d/enoikiaseis-katoikion/2445829b-f0b7-4e74-84a5-b0a6efb5d2fb/zwgrafoy-anw-ilisia-620-50
 https://www.xe.gr/property/d/enoikiaseis-katoikion/24492347-fd0f-46f3-95a9-39057a93b227/ilion-michelh-950-84
@@ -114398,6 +114493,7 @@ https://www.xe.gr/property/d/poliseis-katoikion/55d0f0c4-d78c-41cc-b692-b82226b7
 https://www.xe.gr/property/d/poliseis-katoikion/55d3dee1-121d-4702-9407-0c7ceed60b2a/athhna-kallirrohs-215000-82
 https://www.xe.gr/property/d/poliseis-katoikion/55d4e3c2-53f5-4e41-b896-6e017838cec9/agios-dhmhtrios-attikhs-anthewn-165000-68
 https://www.xe.gr/property/d/poliseis-katoikion/55d8826f-fdb2-44ff-ac38-ed0b23c31d6e/kallithea-chrysakh-450000-166
+https://www.xe.gr/property/d/poliseis-katoikion/55dd32cf-a85d-41af-9c77-ae33c1ec4da5/athhna-nea-kypselh-95000-37
 https://www.xe.gr/property/d/poliseis-katoikion/55e0f3b6-7fc5-464e-9f14-7c8122076e68/athhna-kolwnos-170000-70
 https://www.xe.gr/property/d/poliseis-katoikion/55e7009b-e1de-4add-b038-aadd52ac5475/athhna-kolwnaki-750000-107
 https://www.xe.gr/property/d/poliseis-katoikion/55ee64e0-ce65-4034-b048-7941663c988b/moschato-240000-66
@@ -117558,6 +117654,7 @@ https://www.xe.gr/property/d/poliseis-katoikion/b1254679-e8c3-40a1-a3ce-9efb73f6
 https://www.xe.gr/property/d/poliseis-katoikion/b128f2e5-1c5d-49ab-b166-2d2b5651d131/glyfada-kentro-280000-55
 https://www.xe.gr/property/d/poliseis-katoikion/b12a7f5b-fbf6-4e1e-be5d-0cd7a42010ec/kallithea-agia-eleoysa-280000-120
 https://www.xe.gr/property/d/poliseis-katoikion/b1341cab-e555-4311-a1fc-b9398e34666d/legrena-55000-50
+https://www.xe.gr/property/d/poliseis-katoikion/b137be85-630d-4589-acef-9d218019c79f/athhna-treis-gefyres-165000-72
 https://www.xe.gr/property/d/poliseis-katoikion/b13c61c2-cb06-47fb-b8ca-8d25d0a64990/athhna-kolwnos-420000-297
 https://www.xe.gr/property/d/poliseis-katoikion/b1404e88-6261-4bee-842f-54f9a0821673/athhna-makrygiannh-akropolh-358000-87
 https://www.xe.gr/property/d/poliseis-katoikion/b1530ddd-797c-4916-bcf3-6412408faceb/athhna-neos-kosmos-115000-37
@@ -119853,6 +119950,7 @@ https://www.xe.gr/property/d/poliseis-katoikion/f8bcafa6-c845-4fb7-a21f-7e4ccbd4
 https://www.xe.gr/property/d/poliseis-katoikion/f8c5dcab-992a-43a9-a54e-d3339c28417e/athhna-ampelokhpoi-200000-84
 https://www.xe.gr/property/d/poliseis-katoikion/f8cfcbb2-fe8a-471d-8459-f00bcd35f354/athhna-agia-paraskeyh-65000-48
 https://www.xe.gr/property/d/poliseis-katoikion/f8d13e2f-ca93-4945-9f1a-d6017f96ee2a/peiraias-pasalimani-marina-zeas-149000-80
+https://www.xe.gr/property/d/poliseis-katoikion/f8dff151-f655-4cd1-8618-9ae26fa7b604/agios-stefanos-kentro-340000-198
 https://www.xe.gr/property/d/poliseis-katoikion/f8e3f9ac-5c40-4946-872e-c29545944b35/hlioypolh-lofos-germanoy-280000-83
 https://www.xe.gr/property/d/poliseis-katoikion/f8e57eed-9f27-48c3-a854-e778062784f9/glyfada-paniwnia-430000-77
 https://www.xe.gr/property/d/poliseis-katoikion/f8e68d44-9e5c-4269-8bc7-a21dface217c/athhna-pagkrati-260000-70

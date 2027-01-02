@@ -10883,3 +10883,25 @@ date,source_domain,url,reason
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/526416,sold / not available
 2027-01-01,goldenhome.gr,https://goldenhome.gr/property/view/536585,sold / not available
 2027-01-01,bee-gate.gr,https://bee-realestate.gr/property?lang=el&id=71811058-d49a-46c8-857c-32698dc8c258,redirects to https://bee-realestate.gr/errorPage
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/1739d777-ebcd-4a76-95ad-bd02c56a7d6f/kallithea-tzitzifies-320000-72,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/176da38e-e1b1-41d0-8b4c-ae3c80d98bb8/athhna-anw-kypselh-95000-37,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/179e30e1-60ac-406c-b61e-452ec19df0cf/loytraki-145000-40,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/17d3cb67-2472-4dd7-87ac-6e14e43e1af4/mykonos-730000-133,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/239eee7d-1907-417d-898d-687069cee93a/hlioypolh-katw-hlioypolh-730000-175,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/29013629-419a-4ea1-8811-c92ab5410261/athhna-kolokynthoy-135000-55,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/292d8261-7fa7-4b1a-841e-75b65ae5434f/agia-paraskeyh-profhths-hlias-270000-100,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2b4919f9-782c-4535-b8be-70169992c58a/agia-varvara-polykatoikies-110000-91,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/2f549c01-8513-4701-9f05-b16a187294c3/zwgrafoy-147000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/380fef8f-8319-4faa-8338-d58e1ab88229/alimos-ektelwnistwn-eforiakwn-46000-16,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/3c088e94-6ba4-4e59-b6f6-e064d281164b/nea-smyrnh-kentro-395000-165,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/42c492b0-dd8a-4f93-ac4d-b75759fdd940/kallithea-tzitzifies-165000-72,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/57b59f56-f85b-4913-b8ca-bbed3793966a/athhna-polygwno-57000-34,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5b8adfba-bf26-43d3-8781-5c7324cd226c/cholargos-anw-cholargos-650000-169,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/5f8f62a1-0112-4447-a2ab-b12d3736b202/athhna-plateia-attikhs-70000-64,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/64eac98a-232e-4af5-bd05-347cd87f3a07/palaio-falhro-chrysakh-370000-120,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/68f27907-a699-4504-b28e-82add05f194b/khfisia-kefalari-850000-160,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/6ea0281d-f5b8-44f3-a7e4-9881df04c9e1/agios-stefanos-kentro-210000-96,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,goldenhome.gr,https://goldenhome.gr/property/view/502914,sold / not available
+2027-01-02,goldenhome.gr,https://goldenhome.gr/property/view/16539,sold / not available
+2027-01-02,goldenhome.gr,https://goldenhome.gr/property/view/522949,sold / not available
+2027-01-02,intercasa.gr,https://intercasa.gr/property/7775,http 410
