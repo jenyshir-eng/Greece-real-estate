@@ -10905,3 +10905,19 @@ date,source_domain,url,reason
 2027-01-02,goldenhome.gr,https://goldenhome.gr/property/view/16539,sold / not available
 2027-01-02,goldenhome.gr,https://goldenhome.gr/property/view/522949,sold / not available
 2027-01-02,intercasa.gr,https://intercasa.gr/property/7775,http 410
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/91007848-5187-40f5-825e-f97515e3cf17/peiraias-tampoyria-198000-80,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/953a090f-0785-49a9-abfc-f49e2b67e21a/athhna-neapolh-270000-120,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/971df341-e419-42d8-ac15-ab400da99538/voyla-nea-kalymnos-3900000-1430,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/a3d3253c-1b88-42b0-8902-0d52c0013404/peiraias-tampoyria-185000-75,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/aa38faf1-4daa-4c05-8d6c-e1452c2125ba/athhna-plateia-amerikhs-135000-72,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c060562c-f37f-4bef-97be-81834a2cd3c1/glyfada-gkolf-1150000-160,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/c7c91ac3-e970-43f7-989b-0289fe9fa653/alimos-kythhriwn-pani-198000-50,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,xe.gr,https://www.xe.gr/property/d/poliseis-katoikion/ca0f6ffd-fe70-43a9-b4d7-b76cd3e69342/athhna-exarcheia-220000-72,http 302 -> https://www.xe.gr/property/r/poliseis-katoikion
+2027-01-02,magnaestate.gr,https://www.magnaestate.gr/property/2186,sold / not available
+2027-01-02,magnaestate.gr,https://www.magnaestate.gr/property/2178,sold / not available
+2027-01-02,magnaestate.gr,https://www.magnaestate.gr/property/2164,sold / not available
+2027-01-02,magnaestate.gr,https://www.magnaestate.gr/property/2191?language=gr,sold / not available
+2027-01-02,magnaestate.gr,https://www.magnaestate.gr/property/2191?language=en,sold / not available
+2027-01-02,magnaestate.gr,https://www.magnaestate.gr/property/2170,sold / not available
+2027-01-02,goldenhome.gr,https://goldenhome.gr/property/view/521005,sold / not available
+2027-01-02,cityvalue.gr,https://cityvalue.gr/property/137432-2/,http 404
